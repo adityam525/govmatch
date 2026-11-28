@@ -107,7 +107,7 @@ const ages: Build = (r) => {
     family: 'ages', params: { k, h, p, d, z }, answer: a - z, decimals: 0, hard: true,
     text: 'The age of Akash ' + h + ' year' + (h > 1 ? 's' : '') + ' hence will be ' + (k === 2 ? 'half' : 'one-third') + ' of the present age of Ayush, and the present age of Akash is ' + p + '% less than the present age of Adarsh. If Adarsh is ' + d + ' years younger than Ayush, find the age of Akash ' + z + ' years ago.',
     wrong: [a, a + z, y, adarsh - z],
-    explanation: 'Let Ayush be y years. Akash = y/' + k + ' - ' + h + ' and Adarsh = y - ' + d + '. Akash is ' + q + '% of Adarsh, so y/' + k + ' - ' + h + ' = ' + q + '/100 x (y - ' + d + '). Solving gives y = ' + y + ', so Akash is ' + y + '/' + k + ' - ' + h + ' = ' + a + ' years now, and ' + (a - z) + ' years ' + z + ' years ago.',
+    explanation: 'Let Ayush be y years. Akash = y/' + k + ' - ' + h + ' and Adarsh = y - ' + d + '. Akash is ' + q + '% of Adarsh, so y/' + k + ' - ' + h + ' = ' + q + '/100 x (y - ' + d + '). Solving gives y = ' + y + ', so Akash is ' + y + '/' + k + ' - ' + h + ' = ' + a + ' years now, so ' + z + ' years ago he was ' + (a - z) + ' years old.',
   };
 };
 
@@ -143,7 +143,7 @@ const mixture: Build = (r) => {
     family: 'mixture', params: { m, n, R, M, m2, n2 }, answer: w, decimals: 0, hard: true,
     text: 'A vessel contains milk and water in the ratio of ' + m + ':' + n + ', respectively. If ' + R + ' litres of the mixture are taken out and ' + M + ' litres of milk are added to the rest, then the ratio of milk to water becomes ' + m2 + ':' + n2 + ', respectively. Find the initial quantity of water (in litres).',
     wrong: [m * u, (m + n) * u, w + n, Math.max(1, w - n)],
-    explanation: 'Let the initial water be w litres, so the milk is ' + m + 'w/' + n + '. Taking out ' + R + ' litres removes milk and water in the ratio ' + m + ':' + n + ': ' + R * m / (m + n) + ' litres of milk and ' + R * n / (m + n) + ' litres of water. After adding ' + M + ' litres of milk, milk : water = ' + m2 + ':' + n2 + '. Solving gives w = ' + w + '. Check: milk = ' + m * u + ', after taking out = ' + m * (u - j) + ', after adding = ' + milk2 + '; water left = ' + water2 + '; ' + milk2 + ':' + water2 + ' = ' + m2 + ':' + n2 + '.',
+    explanation: 'Let the initial water be w litres, so the milk is ' + (n === 1 ? m + 'w' : m + 'w/' + n) + '. Taking out ' + R + ' litres removes milk and water in the ratio ' + m + ':' + n + ': ' + R * m / (m + n) + ' litres of milk and ' + R * n / (m + n) + ' litres of water. After adding ' + M + ' litres of milk, milk : water = ' + m2 + ':' + n2 + '. Solving gives w = ' + w + '. Check: milk = ' + m * u + ', after taking out = ' + m * (u - j) + ', after adding = ' + milk2 + '; water left = ' + water2 + '; ' + milk2 + ':' + water2 + ' = ' + m2 + ':' + n2 + '.',
   };
 };
 

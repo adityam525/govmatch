@@ -35,7 +35,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 4:5. The marked price of the article is Rs 5400, and it is sold after allowing a discount of 40%. Find the profit (in Rs).",
@@ -64,7 +64,7 @@
    "10"
   ],
   "correctIndex": 2,
-  "explanation": "Let Ayush be y years. Akash = y/2 - 5 and Adarsh = y - 16. Akash is 80% of Adarsh, so y/2 - 5 = 80/100 x (y - 16). Solving gives y = 26, so Akash is 26/2 - 5 = 8 years now, and 6 years 2 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/2 - 5 and Adarsh = y - 16. Akash is 80% of Adarsh, so y/2 - 5 = 80/100 x (y - 16). Solving gives y = 26, so Akash is 26/2 - 5 = 8 years now, so 2 years ago he was 6 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -98,7 +98,7 @@
    "12"
   ],
   "correctIndex": 1,
-  "explanation": "Let the initial water be w litres, so the milk is 3w/1. Taking out 8 litres removes milk and water in the ratio 3:1: 6 litres of milk and 2 litres of water. After adding 3 litres of milk, milk : water = 9:2. Solving gives w = 4. Check: milk = 12, after taking out = 6, after adding = 9; water left = 2; 9:2 = 9:2.",
+  "explanation": "Let the initial water be w litres, so the milk is 3w. Taking out 8 litres removes milk and water in the ratio 3:1: 6 litres of milk and 2 litres of water. After adding 3 litres of milk, milk : water = 9:2. Solving gives w = 4. Check: milk = 12, after taking out = 6, after adding = 9; water left = 2; 9:2 = 9:2.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -171,7 +171,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 7:8. The marked price of the article is Rs 5400, and it is sold after allowing a discount of 20%. Find the profit (in Rs).",
@@ -200,7 +200,7 @@
    "5"
   ],
   "correctIndex": 1,
-  "explanation": "Let Ayush be y years. Akash = y/3 - 2 and Adarsh = y - 23. Akash is 90% of Adarsh, so y/3 - 2 = 90/100 x (y - 23). Solving gives y = 33, so Akash is 33/3 - 2 = 9 years now, and 4 years 5 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/3 - 2 and Adarsh = y - 23. Akash is 90% of Adarsh, so y/3 - 2 = 90/100 x (y - 23). Solving gives y = 33, so Akash is 33/3 - 2 = 9 years now, so 5 years ago he was 4 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -234,7 +234,7 @@
    "24"
   ],
   "correctIndex": 2,
-  "explanation": "Let the initial water be w litres, so the milk is 3w/1. Taking out 16 litres removes milk and water in the ratio 3:1: 12 litres of milk and 4 litres of water. After adding 5 litres of milk, milk : water = 17:4. Solving gives w = 8. Check: milk = 24, after taking out = 12, after adding = 17; water left = 4; 17:4 = 17:4.",
+  "explanation": "Let the initial water be w litres, so the milk is 3w. Taking out 16 litres removes milk and water in the ratio 3:1: 12 litres of milk and 4 litres of water. After adding 5 litres of milk, milk : water = 17:4. Solving gives w = 8. Check: milk = 24, after taking out = 12, after adding = 17; water left = 4; 17:4 = 17:4.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -307,7 +307,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 8:9. The marked price of the article is Rs 6600, and it is sold after allowing a discount of 40%. Find the profit (in Rs).",
@@ -336,7 +336,7 @@
    "36"
   ],
   "correctIndex": 3,
-  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 34. Akash is 90% of Adarsh, so y/2 - 1 = 90/100 x (y - 34). Solving gives y = 74, so Akash is 74/2 - 1 = 36 years now, and 30 years 6 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 34. Akash is 90% of Adarsh, so y/2 - 1 = 90/100 x (y - 34). Solving gives y = 74, so Akash is 74/2 - 1 = 36 years now, so 6 years ago he was 30 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -370,7 +370,7 @@
    "15"
   ],
   "correctIndex": 0,
-  "explanation": "Let the initial water be w litres, so the milk is 3w/1. Taking out 12 litres removes milk and water in the ratio 3:1: 9 litres of milk and 3 litres of water. After adding 3 litres of milk, milk : water = 9:2. Solving gives w = 5. Check: milk = 15, after taking out = 6, after adding = 9; water left = 2; 9:2 = 9:2.",
+  "explanation": "Let the initial water be w litres, so the milk is 3w. Taking out 12 litres removes milk and water in the ratio 3:1: 9 litres of milk and 3 litres of water. After adding 3 litres of milk, milk : water = 9:2. Solving gives w = 5. Check: milk = 15, after taking out = 6, after adding = 9; water left = 2; 9:2 = 9:2.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -443,7 +443,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 4:5. The marked price of the article is Rs 6100, and it is sold after allowing a discount of 50%. Find the profit (in Rs).",
@@ -472,7 +472,7 @@
    "46"
   ],
   "correctIndex": 2,
-  "explanation": "Let Ayush be y years. Akash = y/3 - 1 and Adarsh = y - 30. Akash is 50% of Adarsh, so y/3 - 1 = 50/100 x (y - 30). Solving gives y = 84, so Akash is 84/3 - 1 = 27 years now, and 19 years 8 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/3 - 1 and Adarsh = y - 30. Akash is 50% of Adarsh, so y/3 - 1 = 50/100 x (y - 30). Solving gives y = 84, so Akash is 84/3 - 1 = 27 years now, so 8 years ago he was 19 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -506,7 +506,7 @@
    "35"
   ],
   "correctIndex": 3,
-  "explanation": "Let the initial water be w litres, so the milk is 4w/1. Taking out 10 litres removes milk and water in the ratio 4:1: 8 litres of milk and 2 litres of water. After adding 2 litres of milk, milk : water = 22:5. Solving gives w = 7. Check: milk = 28, after taking out = 20, after adding = 22; water left = 5; 22:5 = 22:5.",
+  "explanation": "Let the initial water be w litres, so the milk is 4w. Taking out 10 litres removes milk and water in the ratio 4:1: 8 litres of milk and 2 litres of water. After adding 2 litres of milk, milk : water = 22:5. Solving gives w = 7. Check: milk = 28, after taking out = 20, after adding = 22; water left = 5; 22:5 = 22:5.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -579,7 +579,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 4:5. The marked price of the article is Rs 4800, and it is sold after allowing a discount of 50%. Find the profit (in Rs).",
@@ -608,7 +608,7 @@
    "8"
   ],
   "correctIndex": 4,
-  "explanation": "Let Ayush be y years. Akash = y/3 - 4 and Adarsh = y - 30. Akash is 50% of Adarsh, so y/3 - 4 = 50/100 x (y - 30). Solving gives y = 66, so Akash is 66/3 - 4 = 18 years now, and 8 years 10 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/3 - 4 and Adarsh = y - 30. Akash is 50% of Adarsh, so y/3 - 4 = 50/100 x (y - 30). Solving gives y = 66, so Akash is 66/3 - 4 = 18 years now, so 10 years ago he was 8 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -642,7 +642,7 @@
    "9"
   ],
   "correctIndex": 4,
-  "explanation": "Let the initial water be w litres, so the milk is 4w/1. Taking out 40 litres removes milk and water in the ratio 4:1: 32 litres of milk and 8 litres of water. After adding 6 litres of milk, milk : water = 10:1. Solving gives w = 9. Check: milk = 36, after taking out = 4, after adding = 10; water left = 1; 10:1 = 10:1.",
+  "explanation": "Let the initial water be w litres, so the milk is 4w. Taking out 40 litres removes milk and water in the ratio 4:1: 32 litres of milk and 8 litres of water. After adding 6 litres of milk, milk : water = 10:1. Solving gives w = 9. Check: milk = 36, after taking out = 4, after adding = 10; water left = 1; 10:1 = 10:1.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -715,7 +715,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 9:10. The marked price of the article is Rs 8000, and it is sold after allowing a discount of 25%. Find the profit (in Rs).",
@@ -744,7 +744,7 @@
    "5"
   ],
   "correctIndex": 4,
-  "explanation": "Let Ayush be y years. Akash = y/3 - 1 and Adarsh = y - 19. Akash is 60% of Adarsh, so y/3 - 1 = 60/100 x (y - 19). Solving gives y = 39, so Akash is 39/3 - 1 = 12 years now, and 5 years 7 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/3 - 1 and Adarsh = y - 19. Akash is 60% of Adarsh, so y/3 - 1 = 60/100 x (y - 19). Solving gives y = 39, so Akash is 39/3 - 1 = 12 years now, so 7 years ago he was 5 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -851,7 +851,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 9:10. The marked price of the article is Rs 3900, and it is sold after allowing a discount of 50%. Find the profit (in Rs).",
@@ -880,7 +880,7 @@
    "20"
   ],
   "correctIndex": 4,
-  "explanation": "Let Ayush be y years. Akash = y/3 - 3 and Adarsh = y - 37. Akash is 50% of Adarsh, so y/3 - 3 = 50/100 x (y - 37). Solving gives y = 93, so Akash is 93/3 - 3 = 28 years now, and 20 years 8 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/3 - 3 and Adarsh = y - 37. Akash is 50% of Adarsh, so y/3 - 3 = 50/100 x (y - 37). Solving gives y = 93, so Akash is 93/3 - 3 = 28 years now, so 8 years ago he was 20 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -987,7 +987,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 3:4. The marked price of the article is Rs 6900, and it is sold after allowing a discount of 20%. Find the profit (in Rs).",
@@ -1016,7 +1016,7 @@
    "43"
   ],
   "correctIndex": 3,
-  "explanation": "Let Ayush be y years. Akash = y/2 - 3 and Adarsh = y - 18. Akash is 60% of Adarsh, so y/2 - 3 = 60/100 x (y - 18). Solving gives y = 78, so Akash is 78/2 - 3 = 36 years now, and 29 years 7 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/2 - 3 and Adarsh = y - 18. Akash is 60% of Adarsh, so y/2 - 3 = 60/100 x (y - 18). Solving gives y = 78, so Akash is 78/2 - 3 = 36 years now, so 7 years ago he was 29 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -1123,7 +1123,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 9:10. The marked price of the article is Rs 6600, and it is sold after allowing a discount of 10%. Find the profit (in Rs).",
@@ -1152,7 +1152,7 @@
    "19"
   ],
   "correctIndex": 4,
-  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 20. Akash is 75% of Adarsh, so y/2 - 1 = 75/100 x (y - 20). Solving gives y = 56, so Akash is 56/2 - 1 = 27 years now, and 19 years 8 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 20. Akash is 75% of Adarsh, so y/2 - 1 = 75/100 x (y - 20). Solving gives y = 56, so Akash is 56/2 - 1 = 27 years now, so 8 years ago he was 19 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -1186,7 +1186,7 @@
    "9"
   ],
   "correctIndex": 4,
-  "explanation": "Let the initial water be w litres, so the milk is 2w/1. Taking out 15 litres removes milk and water in the ratio 2:1: 10 litres of milk and 5 litres of water. After adding 8 litres of milk, milk : water = 4:1. Solving gives w = 9. Check: milk = 18, after taking out = 8, after adding = 16; water left = 4; 16:4 = 4:1.",
+  "explanation": "Let the initial water be w litres, so the milk is 2w. Taking out 15 litres removes milk and water in the ratio 2:1: 10 litres of milk and 5 litres of water. After adding 8 litres of milk, milk : water = 4:1. Solving gives w = 9. Check: milk = 18, after taking out = 8, after adding = 16; water left = 4; 16:4 = 4:1.",
   "source": "generated, answer solved from the printed numbers"
  },
  {
@@ -1259,7 +1259,7 @@
  },
  {
   "chapter": "Profit and Loss",
-  "topic": "Discount",
+  "topic": "Discount and marked price",
   "difficulty": "MEDIUM",
   "seconds": 90,
   "text": "The ratio of the cost price to the selling price of an article is 4:5. The marked price of the article is Rs 7900, and it is sold after allowing a discount of 10%. Find the profit (in Rs).",
@@ -1288,7 +1288,7 @@
    "37"
   ],
   "correctIndex": 3,
-  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 24. Akash is 75% of Adarsh, so y/2 - 1 = 75/100 x (y - 24). Solving gives y = 68, so Akash is 68/2 - 1 = 33 years now, and 26 years 7 years ago.",
+  "explanation": "Let Ayush be y years. Akash = y/2 - 1 and Adarsh = y - 24. Akash is 75% of Adarsh, so y/2 - 1 = 75/100 x (y - 24). Solving gives y = 68, so Akash is 68/2 - 1 = 33 years now, so 7 years ago he was 26 years old.",
   "source": "generated, answer solved from the printed numbers"
  },
  {

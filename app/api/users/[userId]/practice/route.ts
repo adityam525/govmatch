@@ -62,7 +62,15 @@ export async function POST(request: Request, { params }: Params) {
     const mix: Partial<Record<Level, number>> = premium && body.mix && typeof body.mix === 'object'
       ? { EASY: num(body.mix.EASY, 0, 100, 0), MEDIUM: num(body.mix.MEDIUM, 0, 100, 0), HARD: num(body.mix.HARD, 0, 100, 0) }
       : DEFAULT_MIX;
+    const past = await prisma.mockTest.findMany({
+      where: { userId, source: 'PRACTICE' },
+      orderBy: { createdAt: 'desc' }, take: 60,
+      select: { sections: { select: { questions: { select: { templateId: true } } } } },
+    });
+    const seenIds = new Set<string>();
+    for (const t of past) for (const sec of t.sections) for (const q of sec.questions) if (q.templateId) seenIds.add(q.templateId);
     const result = composeTest(pool, {
+      seenIds,
       count, mix,
       marks: premium ? num(body.marks, 0.25, 10, 1) : 1,
       negativeMarks: premium ? num(body.negativeMarks, 0, 5, 0.25) : 0.25,
