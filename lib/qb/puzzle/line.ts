@@ -143,8 +143,8 @@ export function lineQuestions(p: LinePuzzle, seed: string): GenQ[] {
   const label = (i: number) => (stack ? 'Box ' + nm[i] : nm[i]);
   const order = (stack ? 'From the top the order is ' : 'From the tallest to the shortest the order is ') + arr.map((x) => nm[x]).join(', ') + '.';
   const build = (r: () => number, text: string, answer: string, wrong: string[], why: string): GenQ | null => {
-    const pool = shuffle(Array.from(new Set(wrong.filter((w) => w !== answer))), r).slice(0, 3);
-    if (pool.length < 3) return null;
+    const pool = shuffle(Array.from(new Set(wrong.filter((w) => w !== answer))), r).slice(0, 4);
+    if (pool.length < 4) return null;
     const options = shuffle([answer, ...pool], r);
     return { text, options, correctIndex: options.indexOf(answer), explanation: order + ' ' + why };
   };
