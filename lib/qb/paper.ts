@@ -1,9 +1,9 @@
 import { rng, shuffle } from './random';
 import { makePuzzle, questionsFor, stem as rowStem } from './puzzle/linear';
 import { makeLine, lineQuestions, lineStem } from './puzzle/line';
-import { makeCirc, circQuestions, circStem } from './puzzle/circle';
 import { oddLetters } from './puzzle/odd';
 import { makeDesig, desigStem, desigQuestions } from './puzzle/desig';
+import { makeFacing, facingStem, facingQuestions } from './puzzle/facing';
 import { makeWalk, dirQuestions, walkText } from './direction/walk';
 import { makeIneq, ineqStem, ineqExplain, VERDICT_LABELS } from './choice/inequality';
 import { makeSyllogism, syllStem, syllExplain, SYLL_LABELS } from './choice/syllogism';
@@ -73,7 +73,7 @@ const SLOTS: Slot[] = [
   } },
   ineqSlot('ineq-b', 0, 3, 'stands in for the family-tree set'),
   oddSlot('odd-b', 2, 'one is the real odd-one-out item, one stands in for a digit question'),
-  { id: 'circle', section: 0, count: 5, set: true, substitute: 'the real set also has people facing outside', make: (s) => { const p = makeCirc(8, s); return p ? setOf(circStem(p), circQuestions(p, s), 5, s) : null; } },
+  { id: 'facing', section: 0, count: 5, set: true, make: (s) => { const p = makeFacing(s); return p ? setOf(facingStem(p), facingQuestions(p, s), 5, s) : null; } },
   ineqSlot('ineq-c', 0, 1, 'stands in for the word-letter question'),
 
   { id: 'table', section: 1, count: 5, set: true, substitute: 'the real paper has six questions on its table', make: (s) => {
