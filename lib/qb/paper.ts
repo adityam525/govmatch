@@ -3,6 +3,7 @@ import { makePuzzle, questionsFor, stem as rowStem } from './puzzle/linear';
 import { makeLine, lineQuestions, lineStem } from './puzzle/line';
 import { makeCirc, circQuestions, circStem } from './puzzle/circle';
 import { oddLetters } from './puzzle/odd';
+import { makeDesig, desigStem, desigQuestions } from './puzzle/desig';
 import { makeWalk, dirQuestions, walkText } from './direction/walk';
 import { makeIneq, ineqStem, ineqExplain, VERDICT_LABELS } from './choice/inequality';
 import { makeSyllogism, syllStem, syllExplain, SYLL_LABELS } from './choice/syllogism';
@@ -64,7 +65,7 @@ const SLOTS: Slot[] = [
   oddSlot('odd-a', 1, 'stands in for a digit-pair question'),
   ineqSlot('ineq-a', 0, 3),
   { id: 'stack', section: 0, count: 5, set: true, make: (s, n) => { const p = makeLine('stack', n, s); return p ? setOf(lineStem(p), lineQuestions(p, s), 5, s) : null; } },
-  { id: 'row7', section: 0, count: 5, set: true, substitute: 'stands in for the 7-person designation and item puzzle', make: (s) => { const p = makePuzzle(7, s); return p ? setOf(rowStem(p), questionsFor(p, s), 5, s) : null; } },
+  { id: 'desig', section: 0, count: 5, set: true, make: (s) => { const p = makeDesig(s); return p ? setOf(desigStem(p), desigQuestions(p, s), 5, s) : null; } },
   { id: 'walk', section: 0, count: 3, set: true, make: (s) => { const w = makeWalk(s); return w ? setOf(walkText(w), dirQuestions(w, s), 3, s) : null; } },
   { id: 'syllogism', section: 0, count: 4, set: false, make: (s) => {
     const t = shuffle([0, 1, 2, 3, 4], rng(s)).slice(0, 4);
