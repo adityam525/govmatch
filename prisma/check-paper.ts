@@ -2,6 +2,7 @@ import { buildPaper, toImport } from '../lib/qb/paper';
 import { oddLetters } from '../lib/qb/puzzle/odd';
 import { normalizeImport } from '../lib/mock-test-json';
 import { validateTest } from '../lib/mock-test';
+import { splitStem } from '../lib/split-stem';
 
 const results: [string, boolean][] = [];
 const check = (n: string, ok: boolean) => { results.push([n, ok]); };
@@ -31,6 +32,17 @@ check('the same seed gives the same paper', JSON.stringify(buildPaper('paper-che
 check('a different seed gives a different paper', JSON.stringify(buildPaper('paper-check-2', { size: 7 }).sections) !== JSON.stringify(paper.sections));
 check('the import file passes the importer checks', (() => { const n = normalizeImport(toImport(paper, 'check')); if ('error' in n) return false; return !('error' in validateTest(n.payload)); })());
 check('the manifest marks at least five stand-in slots', paper.slots.filter((s) => s.substitute).length >= 5);
+
+check('a set question keeps its setup and its question apart, and the importer keeps the blank line', (() => {
+  const n = normalizeImport(toImport(paper, 'check')); if ('error' in n) return false;
+  const v: any = validateTest(n.payload); if (!v.data) return false;
+  const t: string = v.data.sections[0].questions[0].text;
+  const parts = splitStem(t);
+  return parts.stem !== null && parts.stem.length > 40 && parts.body.length > 5;
+})());
+check('a short first paragraph is not treated as a setup', splitStem('Short line\n\nWhat is it?').stem === null);
+check('text with no blank line is left alone', splitStem('Just one question here, with nothing more to say about it at all.').stem === null);
+check('a blank question part is not split off', splitStem('A'.repeat(60) + '\n\n   ').stem === null);
 
 let failed = 0;
 for (const [n, pass] of results) { if (!pass) failed++; console.log((pass ? 'PASS' : 'FAIL') + '  ' + n); }

@@ -19,7 +19,7 @@ export interface SlotInfo { id: string; section: number; from: number; to: numbe
 export interface Paper { seed: string; sections: { name: string; questions: PQ[] }[]; slots: SlotInfo[] }
 interface Slot { id: string; section: number; count: number; set: boolean; substitute?: string; make: (seed: string, size: number) => PQ[] | null }
 
-const withStem = (stem: string, qs: PQ[]): PQ[] => qs.map((q) => ({ text: stem + ' ' + q.text, options: q.options, correctIndex: q.correctIndex, explanation: q.explanation }));
+const withStem = (stem: string, qs: PQ[]): PQ[] => qs.map((q) => ({ text: stem + '\n\n' + q.text, options: q.options, correctIndex: q.correctIndex, explanation: q.explanation }));
 
 function pickSome<T>(qs: T[], count: number, seed: string): T[] {
   if (qs.length <= count) return qs.slice();
