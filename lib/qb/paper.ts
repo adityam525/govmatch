@@ -4,6 +4,7 @@ import { makeLine, lineQuestions, lineStem } from './puzzle/line';
 import { oddLetters } from './puzzle/odd';
 import { makeDesig, desigStem, desigQuestions } from './puzzle/desig';
 import { makeFacing, facingStem, facingQuestions } from './puzzle/facing';
+import { makeFamily, familyStem, familyQuestions } from './puzzle/family';
 import { makeWalk, dirQuestions, walkText } from './direction/walk';
 import { makeIneq, ineqStem, ineqExplain, VERDICT_LABELS } from './choice/inequality';
 import { makeSyllogism, syllStem, syllExplain, SYLL_LABELS } from './choice/syllogism';
@@ -71,7 +72,7 @@ const SLOTS: Slot[] = [
     const t = shuffle([0, 1, 2, 3, 4], rng(s)).slice(0, 4);
     return many(4, (x, i) => { const p = makeSyllogism(x, t[i]); return p ? { text: syllStem(p), options: SYLL_LABELS.slice(), correctIndex: p.verdict, explanation: syllExplain(p) } : null; })(s);
   } },
-  ineqSlot('ineq-b', 0, 3, 'stands in for the family-tree set'),
+  { id: 'family', section: 0, count: 3, set: true, make: (s) => { const p = makeFamily(s); return p ? setOf(familyStem(p), familyQuestions(p, s), 3, s) : null; } },
   oddSlot('odd-b', 2, 'one is the real odd-one-out item, one stands in for a digit question'),
   { id: 'facing', section: 0, count: 5, set: true, make: (s) => { const p = makeFacing(s); return p ? setOf(facingStem(p), facingQuestions(p, s), 5, s) : null; } },
   ineqSlot('ineq-c', 0, 1, 'stands in for the word-letter question'),
