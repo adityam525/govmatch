@@ -43,7 +43,7 @@ export const LEVELS: Record<string, 'EASY' | 'MEDIUM' | 'HARD'> = {
   'age-father-future': 'MEDIUM',
   'election-total-votes': 'MEDIUM',
   'weighted-average-sections': 'MEDIUM',
-  'clock-angle': 'HARD',
+  'clock-angle': 'MEDIUM',
   'rank-from-bottom': 'EASY',
   'direction-distance': 'MEDIUM',
   'speed-kmph-to-ms': 'EASY',

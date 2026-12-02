@@ -6,7 +6,7 @@ import type { TemplateDef } from '../lib/qb/template';
 
 type Level = 'EASY' | 'MEDIUM' | 'HARD';
 // Add a slug here to overrule the rule for it, for example 'identity-x-plus-inverse': 'MEDIUM'.
-const MANUAL: Record<string, Level> = {};
+const MANUAL: Record<string, Level> = { 'clock-angle': 'MEDIUM' };
 
 const apply = process.argv.includes('--apply');
 // How much work the solver does: arithmetic operations and function calls in the answer formula.
