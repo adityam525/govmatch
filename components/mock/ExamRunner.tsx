@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/features/auth/hooks';
 import { paletteStatus, type AnswerState, type PaletteStatus } from '@/lib/mock-test';
 import ExamResult from './ExamResult';
+import QuestionText from './QuestionText';
 import type { ExamData } from './exam-types';
 
 const EMPTY: AnswerState = { selected: null, marked: false, visited: false, timeSec: 0 };
@@ -189,7 +190,7 @@ export default function ExamRunner({ attemptId }: { attemptId: string }) {
             <span className="font-semibold">Question {qi + 1} of {sec.questions.length}</span>
             <span>Marks: +{q.marks}{q.negativeMarks ? ` / -${q.negativeMarks}` : ''}</span>
           </div>
-          <p className="mt-3 whitespace-pre-wrap text-base text-neutral-900">{q.text}</p>
+          <div className="mt-3"><QuestionText text={q.text} /></div>
           <div className="mt-4 space-y-2">
             {q.options.map((o, oi) => (
               <label key={oi} className={`flex cursor-pointer items-start gap-3 rounded-lg border p-3 text-sm ${cur.selected === oi ? 'border-primary-500 bg-primary-50' : 'border-neutral-200 hover:bg-neutral-50'}`}>

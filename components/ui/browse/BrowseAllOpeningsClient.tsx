@@ -127,7 +127,7 @@ export default function BrowseAllOpeningsClient({
                 return (
                   <div
                     key={item.id}
-                    className="grid grid-cols-1 gap-3 px-4 py-4 transition-colors hover:bg-neutral-50/70 sm:px-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.4fr)_100px] md:items-center md:gap-5"
+                    className="grid grid-cols-[minmax(0,1fr)_auto] gap-3 px-4 py-4 transition-colors hover:bg-neutral-50/70 sm:px-5 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.4fr)_100px] md:items-center md:gap-5"
                   >
                     {/* Icon and Title */}
                     <a
@@ -142,7 +142,12 @@ export default function BrowseAllOpeningsClient({
                           size={36}
                         />
                       ) : (
-                        <div className={"flex h-9 w-9 shrink-0 items-center justify-center rounded-xl " + (item.iconBg ?? "bg-slate-500")}>
+                        <div
+                          className={
+                            "flex h-9 w-9 shrink-0 items-center justify-center rounded-xl " +
+                            (item.iconBg ?? "bg-slate-500")
+                          }
+                        >
                           <Icon
                             size={18}
                             className="text-white"
@@ -156,13 +161,13 @@ export default function BrowseAllOpeningsClient({
                       </span>
                     </a>
 
-                    {/* Description */}
-                    <p className="min-w-0 break-words text-sm leading-5 text-neutral-500 md:line-clamp-2">
+                    {/* Description - Full width on mobile */}
+                    <p className="col-span-2 min-w-0 w-full break-words text-xs leading-4 text-neutral-500 md:col-span-1 md:text-sm md:leading-5 md:line-clamp-2">
                       {item.description}
                     </p>
 
                     {/* Action */}
-                    <div className="flex items-center md:justify-end">
+                    <div className="col-start-2 row-start-1 flex items-center justify-end md:col-start-auto md:row-start-auto">
                       <a
                         href={item.href}
                         className="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 transition-colors hover:text-blue-800 hover:underline"

@@ -1,0 +1,512 @@
+[
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the mother of V. O is the brother-in-law of X. Z is the son of I. W is the daughter of I. I is the father of Z. X is the husband of W. How is Z related to X?",
+  "options": [
+   "Husband",
+   "Sister-in-law",
+   "Brother",
+   "Uncle",
+   "Brother-in-law"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: L (female) and I (male) are married, and their children are Z (male), W (female), O (male). Z (male) and N (female) are married, and their child is V (male). W (female) and X (male) are married. So Z is the brother-in-law of X.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the mother of V. O is the brother-in-law of X. Z is the son of I. W is the daughter of I. I is the father of Z. X is the husband of W. How is O related to Z?",
+  "options": [
+   "Sister",
+   "Grandfather",
+   "Father",
+   "Brother",
+   "Cannot be determined"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: L (female) and I (male) are married, and their children are Z (male), W (female), O (male). Z (male) and N (female) are married, and their child is V (male). W (female) and X (male) are married. So O is the brother of Z.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the mother of V. O is the brother-in-law of X. Z is the son of I. W is the daughter of I. I is the father of Z. X is the husband of W. How is L related to N?",
+  "options": [
+   "Mother-in-law",
+   "Father-in-law",
+   "Mother",
+   "Uncle",
+   "Niece"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: L (female) and I (male) are married, and their children are Z (male), W (female), O (male). Z (male) and N (female) are married, and their child is V (male). W (female) and X (male) are married. So L is the mother-in-law of N.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the wife of M. R is the husband of Y. Y is the mother of Z. Z is the aunt of D. Z does not have a brother. L is the brother of D. How is R related to M?",
+  "options": [
+   "Mother-in-law",
+   "Wife",
+   "Father-in-law",
+   "Sister",
+   "Cannot be determined"
+  ],
+  "correctIndex": 2,
+  "explanation": "The family is: Y (female) and R (male) are married, and their children are T (female), Z (female). T (female) and M (male) are married, and their children are L (male), D (male). N (male) is the brother of Y (female). So R is the father-in-law of M.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the wife of M. R is the husband of Y. Y is the mother of Z. Z is the aunt of D. Z does not have a brother. L is the brother of D. How is L related to R?",
+  "options": [
+   "Brother-in-law",
+   "Mother",
+   "Granddaughter",
+   "Mother-in-law",
+   "Grandson"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: Y (female) and R (male) are married, and their children are T (female), Z (female). T (female) and M (male) are married, and their children are L (male), D (male). N (male) is the brother of Y (female). So L is the grandson of R.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the wife of M. R is the husband of Y. Y is the mother of Z. Z is the aunt of D. Z does not have a brother. L is the brother of D. How is Z related to L?",
+  "options": [
+   "Uncle",
+   "Aunt",
+   "Father",
+   "Sister-in-law",
+   "Cannot be determined"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: Y (female) and R (male) are married, and their children are T (female), Z (female). T (female) and M (male) are married, and their children are L (male), D (male). N (male) is the brother of Y (female). So Z is the aunt of L.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the sister of T. T is the daughter of I. H is the daughter-in-law of D. T is the daughter of A. D is the father-in-law of A. B is the brother-in-law of A. How is B related to I?",
+  "options": [
+   "Sister",
+   "Brother",
+   "Mother-in-law",
+   "Niece",
+   "Brother-in-law"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: D (male) and P (female) are married, and their children are I (female), B (male). I (female) and A (male) are married, and their children are R (female), T (female). B (male) and H (female) are married. So B is the brother of I.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the sister of T. T is the daughter of I. H is the daughter-in-law of D. T is the daughter of A. D is the father-in-law of A. B is the brother-in-law of A. How is P related to A?",
+  "options": [
+   "Niece",
+   "Son-in-law",
+   "Nephew",
+   "Father-in-law",
+   "Mother-in-law"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: D (male) and P (female) are married, and their children are I (female), B (male). I (female) and A (male) are married, and their children are R (female), T (female). B (male) and H (female) are married. So P is the mother-in-law of A.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the sister of T. T is the daughter of I. H is the daughter-in-law of D. T is the daughter of A. D is the father-in-law of A. B is the brother-in-law of A. How is T related to H?",
+  "options": [
+   "Son-in-law",
+   "Aunt",
+   "Husband",
+   "Niece",
+   "Nephew"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: D (male) and P (female) are married, and their children are I (female), B (male). I (female) and A (male) are married, and their children are R (female), T (female). B (male) and H (female) are married. So T is the niece of H.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. G is the son of W. A has two children. H does not have a brother. L is the father of R. K is the daughter-in-law of A. R is not married. R is the brother-in-law of K. How is A related to H?",
+  "options": [
+   "Nephew",
+   "Brother",
+   "Sister-in-law",
+   "Mother",
+   "Sister"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: A (female) and L (male) are married, and their children are W (male), R (male). W (male) and K (female) are married, and their children are G (male), O (female). H (male) is the brother of A (female). So A is the sister of H.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. G is the son of W. A has two children. H does not have a brother. L is the father of R. K is the daughter-in-law of A. R is not married. R is the brother-in-law of K. How is K related to O?",
+  "options": [
+   "Mother",
+   "Cannot be determined",
+   "Brother-in-law",
+   "Father",
+   "Sister"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: A (female) and L (male) are married, and their children are W (male), R (male). W (male) and K (female) are married, and their children are G (male), O (female). H (male) is the brother of A (female). So K is the mother of O.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. G is the son of W. A has two children. H does not have a brother. L is the father of R. K is the daughter-in-law of A. R is not married. R is the brother-in-law of K. How is R related to H?",
+  "options": [
+   "Nephew",
+   "Niece",
+   "Father",
+   "Grandson",
+   "Sister-in-law"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: A (female) and L (male) are married, and their children are W (male), R (male). W (male) and K (female) are married, and their children are G (male), O (female). H (male) is the brother of A (female). So R is the nephew of H.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. S is the brother-in-law of T. L is the daughter of H. H is the husband of A. S is the husband of G. G is the daughter of A. G does not have a brother. How is T related to H?",
+  "options": [
+   "Father",
+   "Wife",
+   "Cannot be determined",
+   "Daughter",
+   "Son"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: H (male) and A (female) are married, and their children are G (female), T (female), L (female). G (female) and S (male) are married, and their child is Y (female). T (female) and F (male) are married. So T is the daughter of H.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. S is the brother-in-law of T. L is the daughter of H. H is the husband of A. S is the husband of G. G is the daughter of A. G does not have a brother. How is A related to L?",
+  "options": [
+   "Sister",
+   "Mother",
+   "Daughter-in-law",
+   "Son-in-law",
+   "Father"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: H (male) and A (female) are married, and their children are G (female), T (female), L (female). G (female) and S (male) are married, and their child is Y (female). T (female) and F (male) are married. So A is the mother of L.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. S is the brother-in-law of T. L is the daughter of H. H is the husband of A. S is the husband of G. G is the daughter of A. G does not have a brother. How is L related to S?",
+  "options": [
+   "Father",
+   "Nephew",
+   "Brother-in-law",
+   "Mother",
+   "Sister-in-law"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: H (male) and A (female) are married, and their children are G (female), T (female), L (female). G (female) and S (male) are married, and their child is Y (female). T (female) and F (male) are married. So L is the sister-in-law of S.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the father-in-law of D. L is the brother of N. N has two children. H is the daughter of T. Z is the daughter of N. C is the son of N. How is W related to L?",
+  "options": [
+   "Daughter",
+   "Brother",
+   "Grandson",
+   "Sister-in-law",
+   "Brother-in-law"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: N (male) and W (female) are married, and their children are C (male), Z (female). C (male) and T (female) are married, and their child is H (female). Z (female) and D (male) are married. L (male) is the brother of N (male). So W is the sister-in-law of L.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the father-in-law of D. L is the brother of N. N has two children. H is the daughter of T. Z is the daughter of N. C is the son of N. How is H related to D?",
+  "options": [
+   "Niece",
+   "Nephew",
+   "Cannot be determined",
+   "Aunt",
+   "Son-in-law"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: N (male) and W (female) are married, and their children are C (male), Z (female). C (male) and T (female) are married, and their child is H (female). Z (female) and D (male) are married. L (male) is the brother of N (male). So H is the niece of D.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. N is the father-in-law of D. L is the brother of N. N has two children. H is the daughter of T. Z is the daughter of N. C is the son of N. How is L related to Z?",
+  "options": [
+   "Daughter-in-law",
+   "Uncle",
+   "Aunt",
+   "Husband",
+   "Brother"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: N (male) and W (female) are married, and their children are C (male), Z (female). C (male) and T (female) are married, and their child is H (female). Z (female) and D (male) are married. L (male) is the brother of N (male). So L is the uncle of Z.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. E is the sister of K. E is the mother of H. D is the wife of G. K is the daughter of G. J is the son of E. H is the nephew of M. How is L related to E?",
+  "options": [
+   "Husband",
+   "Daughter",
+   "Wife",
+   "Son",
+   "Mother"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: G (male) and D (female) are married, and their children are E (female), M (female), K (female). E (female) and L (male) are married, and their children are H (male), J (male). So L is the husband of E.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. E is the sister of K. E is the mother of H. D is the wife of G. K is the daughter of G. J is the son of E. H is the nephew of M. How is L related to G?",
+  "options": [
+   "Father-in-law",
+   "Grandson",
+   "Daughter",
+   "Son-in-law",
+   "Daughter-in-law"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: G (male) and D (female) are married, and their children are E (female), M (female), K (female). E (female) and L (male) are married, and their children are H (male), J (male). So L is the son-in-law of G.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. E is the sister of K. E is the mother of H. D is the wife of G. K is the daughter of G. J is the son of E. H is the nephew of M. How is K related to H?",
+  "options": [
+   "Son",
+   "Father",
+   "Husband",
+   "Aunt",
+   "Uncle"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: G (male) and D (female) are married, and their children are E (female), M (female), K (female). E (female) and L (male) are married, and their children are H (male), J (male). So K is the aunt of H.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. O is the mother of S. X is the brother of V. D is the husband of O. D is the son of J. J is the mother of V. X is the nephew of U. How is I related to O?",
+  "options": [
+   "Aunt",
+   "Father-in-law",
+   "Mother-in-law",
+   "Daughter",
+   "Father"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: I (male) and J (female) are married, and their children are D (male), V (female), X (male). D (male) and O (female) are married, and their child is S (male). U (female) is the sister of I (male). So I is the father-in-law of O.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. O is the mother of S. X is the brother of V. D is the husband of O. D is the son of J. J is the mother of V. X is the nephew of U. How is J related to X?",
+  "options": [
+   "Brother",
+   "Father-in-law",
+   "Cannot be determined",
+   "Mother",
+   "Father"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: I (male) and J (female) are married, and their children are D (male), V (female), X (male). D (male) and O (female) are married, and their child is S (male). U (female) is the sister of I (male). So J is the mother of X.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. O is the mother of S. X is the brother of V. D is the husband of O. D is the son of J. J is the mother of V. X is the nephew of U. How is I related to V?",
+  "options": [
+   "Father",
+   "Daughter-in-law",
+   "Son-in-law",
+   "Mother",
+   "Mother-in-law"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: I (male) and J (female) are married, and their children are D (male), V (female), X (male). D (male) and O (female) are married, and their child is S (male). U (female) is the sister of I (male). So I is the father of V.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the son of T. J is the wife of T. Y is the son of N. E is the daughter of T. B is the husband of E. V is the daughter of R. How is N related to J?",
+  "options": [
+   "Son-in-law",
+   "Daughter-in-law",
+   "Cannot be determined",
+   "Brother-in-law",
+   "Father"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: T (male) and J (female) are married, and their children are R (male), E (female). R (male) and N (female) are married, and their children are Y (male), V (female). E (female) and B (male) are married. So N is the daughter-in-law of J.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the son of T. J is the wife of T. Y is the son of N. E is the daughter of T. B is the husband of E. V is the daughter of R. If the number of male and female members of the family are equal, then how is B related to T?",
+  "options": [
+   "Daughter-in-law",
+   "Son-in-law",
+   "Grandmother",
+   "Son",
+   "Husband"
+  ],
+  "correctIndex": 1,
+  "explanation": "With four males and four females the unknown genders are fixed. The family is: T (male) and J (female) are married, and their children are R (male), E (female). R (male) and N (female) are married, and their children are Y (male), V (female). E (female) and B (male) are married. So B is the son-in-law of T.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. R is the son of T. J is the wife of T. Y is the son of N. E is the daughter of T. B is the husband of E. V is the daughter of R. How is B related to R?",
+  "options": [
+   "Brother-in-law",
+   "Son",
+   "Father",
+   "Sister-in-law",
+   "Mother-in-law"
+  ],
+  "correctIndex": 0,
+  "explanation": "The family is: T (male) and J (female) are married, and their children are R (male), E (female). R (male) and N (female) are married, and their children are Y (male), V (female). E (female) and B (male) are married. So B is the brother-in-law of R.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. V has one child. B is the sister-in-law of R. P is the daughter of F. P does not have a sister. P is the daughter of B. F is the father of Z. F has two children. V is the father of J. How is P related to J?",
+  "options": [
+   "Father",
+   "Mother",
+   "Cannot be determined",
+   "Grandmother",
+   "Cousin"
+  ],
+  "correctIndex": 1,
+  "explanation": "The family is: F (male) and B (female) are married, and their children are P (female), Z (male). P (female) and V (male) are married, and their child is J (male). Z (male) and N (female) are married. R (female) is the sister of F (male). So P is the mother of J.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. V has one child. B is the sister-in-law of R. P is the daughter of F. P does not have a sister. P is the daughter of B. F is the father of Z. F has two children. V is the father of J. How is B related to N?",
+  "options": [
+   "Father-in-law",
+   "Niece",
+   "Son",
+   "Mother-in-law",
+   "Brother"
+  ],
+  "correctIndex": 3,
+  "explanation": "The family is: F (male) and B (female) are married, and their children are P (female), Z (male). P (female) and V (male) are married, and their child is J (male). Z (male) and N (female) are married. R (female) is the sister of F (male). So B is the mother-in-law of N.",
+  "source": "generated family, answers settled over every family shape"
+ },
+ {
+  "chapter": "Relations and Direction",
+  "topic": "Blood relations",
+  "difficulty": "HARD",
+  "seconds": 90,
+  "text": "There are eight members in a three-generation family. No single parent is there in the family. V has one child. B is the sister-in-law of R. P is the daughter of F. P does not have a sister. P is the daughter of B. F is the father of Z. F has two children. V is the father of J. How is B related to F?",
+  "options": [
+   "Aunt",
+   "Daughter-in-law",
+   "Husband",
+   "Niece",
+   "Wife"
+  ],
+  "correctIndex": 4,
+  "explanation": "The family is: F (male) and B (female) are married, and their children are P (female), Z (male). P (female) and V (male) are married, and their child is J (male). Z (male) and N (female) are married. R (female) is the sister of F (male). So B is the wife of F.",
+  "source": "generated family, answers settled over every family shape"
+ }
+]

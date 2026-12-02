@@ -16,7 +16,7 @@ export function coerceDefinition(raw: unknown): { error: string } | { def: Templ
   // A fixed-text question: no variables or formulas.
   if (r.fixed && typeof r.fixed === 'object' && !Array.isArray(r.fixed)) {
     const f = r.fixed as Record<string, unknown>;
-    const fixed = { text: str(f.text), options: list(f.options).map(str), correctIndex: Number(f.correctIndex), explanation: str(f.explanation), ...(str(f.source) ? { source: str(f.source) } : {}) };
+    const fixed = { text: str(f.text), options: list(f.options).map(str), correctIndex: Number(f.correctIndex), explanation: str(f.explanation), ...(str(f.source) ? { source: str(f.source) } : {}), ...(f.ordered === true ? { ordered: true } : {}) };
     return { def: { fixed } as unknown as TemplateDef };
   }
 
@@ -59,7 +59,7 @@ export function coerceDefinition(raw: unknown): { error: string } | { def: Templ
   const decimals = num(a.decimals);
   const def: TemplateDef = {
     text, variables, derived, constraints,
-    answer: { expr: str(a.expr), decimals: decimals === undefined ? 0 : decimals, allowNegative: a.allowNegative === true, ...(str(a.unit) ? { unit: str(a.unit) } : {}) },
+    answer: { expr: str(a.expr), decimals: decimals === undefined ? 0 : decimals, allowNegative: a.allowNegative === true, ...(str(a.unit) ? { unit: str(a.unit) } : {}), ...(Number.isFinite(num(a.min)) ? { min: num(a.min) as number } : {}), ...(Number.isFinite(num(a.max)) ? { max: num(a.max) as number } : {}) },
     distractors, explanation,
   };
   return { def };

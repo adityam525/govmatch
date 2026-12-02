@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { ExamData } from './exam-types';
 import ReportQuestion from './ReportQuestion';
+import QuestionText from './QuestionText';
 
 export default function ExamResult({ data }: { data: ExamData }) {
   const [practice, setPractice] = useState(false);
@@ -64,7 +65,7 @@ export default function ExamResult({ data }: { data: ExamData }) {
                       <span>Question {i + 1}</span>
                       <span className="font-semibold">{st ? (st.earned > 0 ? `+${st.earned}` : st.earned) : 0} marks</span>
                     </div>
-                    <p className="mt-1 whitespace-pre-wrap text-sm font-medium text-neutral-900">{q.text}</p>
+                    <div className="mt-1"><QuestionText text={q.text} size="sm" /></div>
                     <ul className="mt-2 space-y-1">
                       {q.options.map((o, oi) => {
                         const right = q.correctIndex === oi;

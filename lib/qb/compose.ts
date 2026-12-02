@@ -1,6 +1,7 @@
 import { type TemplateDef } from './template';
 import { generateAny as generate } from './generate-any';
 import { rng, shuffle } from './random';
+import { isFixed } from './fixed';
 
 export type Level = 'EASY' | 'MEDIUM' | 'HARD';
 const LEVELS: Level[] = ['EASY', 'MEDIUM', 'HARD'];
@@ -13,6 +14,7 @@ export interface ComposeConfig {
   negativeMarks: number;
   durationMinutes?: number | null;
   seed: string;
+  seenIds?: Set<string>;
 }
 export interface ComposedQuestion {
   id: string; text: string; options: string[]; correctIndex: number; marks: number; negativeMarks: number;
@@ -44,6 +46,9 @@ export function composeTest(pool: PoolTemplate[], cfg: ComposeConfig): ComposeRe
   if (pool.length === 0) return { ok: false, reason: 'No published questions match these choices.' };
 
   const r = rng(cfg.seed);
+  // Fixed questions never change, so offer a learner ones they have not seen before ones they have.
+  const stale = (t: PoolTemplate) => isFixed(t.def as unknown) && !!cfg.seenIds?.has(t.id);
+  const freshFirst = (list: PoolTemplate[]) => [...list.filter((t) => !stale(t)), ...list.filter((t) => stale(t))];
   const byLevel = new Map<Level, PoolTemplate[]>();
   for (const t of pool) {
     const level = (LEVELS as string[]).includes(t.difficulty) ? (t.difficulty as Level) : 'MEDIUM';
@@ -72,11 +77,11 @@ export function composeTest(pool: PoolTemplate[], cfg: ComposeConfig): ComposeRe
   };
 
   for (const l of available) {
-    const order = shuffle(byLevel.get(l) as PoolTemplate[], r);
+    const order = freshFirst(shuffle(byLevel.get(l) as PoolTemplate[], r));
     for (let i = 0; i < counts[l]; i++) add(order[i % order.length], l + ':' + i);
   }
   // Top up from any level if some draws were duplicates.
-  const everything = shuffle(pool, r);
+  const everything = freshFirst(shuffle(pool, r));
   for (let i = 0; made.length < count && i < count * 4; i++) add(everything[i % everything.length], 'fill:' + i);
 
   if (made.length === 0) return { ok: false, reason: 'Could not generate questions from the selected templates.' };
