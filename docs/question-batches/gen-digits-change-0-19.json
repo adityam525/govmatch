@@ -1,0 +1,342 @@
+[
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '308838142', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1, 2 and 5",
+   "0, 5 and 7",
+   "2, 7 and 9",
+   "0, 2 and 7",
+   "0, 1 and 9"
+  ],
+  "correctIndex": 1,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 308838142 becomes 217929051. Counting the digits: 0 appears 1 time, 1 appears 2 times, 2 appears 2 times, 5 appears 1 time, 7 appears 1 time, 9 appears 2 times. Only 0, 5 and 7 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '203535458', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 6",
+   "6",
+   "1, 2 and 3",
+   "2, 6 and 7",
+   "3 and 7"
+  ],
+  "correctIndex": 4,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 203535458 becomes 112626367. Counting the digits: 1 appears 2 times, 2 appears 2 times, 3 appears 1 time, 6 appears 3 times, 7 appears 1 time. Only 3 and 7 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '268846504', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "3 and 9",
+   "3 and 4",
+   "7 and 9",
+   "1",
+   "4 and 9"
+  ],
+  "correctIndex": 4,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 268846504 becomes 177937413. Counting the digits: 1 appears 2 times, 3 appears 2 times, 4 appears 1 time, 7 appears 3 times, 9 appears 1 time. Only 4 and 9 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '134537921', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "2, 6 and 8",
+   "2",
+   "2, 4 and 6",
+   "2 and 6",
+   "2 and 8"
+  ],
+  "correctIndex": 2,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 134537921 becomes 043628830. Counting the digits: 0 appears 2 times, 2 appears 1 time, 3 appears 2 times, 4 appears 1 time, 6 appears 1 time, 8 appears 2 times. Only 2, 4 and 6 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '564145368', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "2, 6 and 7",
+   "4 and 6",
+   "2, 3 and 4",
+   "2 and 4",
+   "3"
+  ],
+  "correctIndex": 1,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 564145368 becomes 473236277. Counting the digits: 2 appears 2 times, 3 appears 2 times, 4 appears 1 time, 6 appears 1 time, 7 appears 3 times. Only 4 and 6 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '412148113', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "9",
+   "0, 2 and 9",
+   "0, 1 and 9",
+   "0, 1 and 3",
+   "1 and 9"
+  ],
+  "correctIndex": 2,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 412148113 becomes 321239022. Counting the digits: 0 appears 1 time, 1 appears 1 time, 2 appears 4 times, 3 appears 2 times, 9 appears 1 time. Only 0, 1 and 9 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '312161466', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "3",
+   "1 and 3",
+   "1, 2 and 5",
+   "1, 3 and 7",
+   "1, 5 and 7"
+  ],
+  "correctIndex": 3,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 312161466 becomes 221252375. Counting the digits: 1 appears 1 time, 2 appears 4 times, 3 appears 1 time, 5 appears 2 times, 7 appears 1 time. Only 1, 3 and 7 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '916067454', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 8",
+   "2, 3 and 8",
+   "3",
+   "1, 2 and 6",
+   "1, 3 and 6"
+  ],
+  "correctIndex": 3,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 916067454 becomes 825158363. Counting the digits: 1 appears 1 time, 2 appears 1 time, 3 appears 2 times, 5 appears 2 times, 6 appears 1 time, 8 appears 2 times. Only 1, 2 and 6 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '589358245', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 8",
+   "5 and 8",
+   "1, 5 and 8",
+   "5",
+   "1, 4 and 9"
+  ],
+  "correctIndex": 2,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 589358245 becomes 498449154. Counting the digits: 1 appears 1 time, 4 appears 4 times, 5 appears 1 time, 8 appears 1 time, 9 appears 2 times. Only 1, 5 and 8 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '624767822', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 7",
+   "3 and 5",
+   "3, 7 and 8",
+   "5",
+   "3, 5 and 8"
+  ],
+  "correctIndex": 0,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 624767822 becomes 533858731. Counting the digits: 1 appears 1 time, 3 appears 3 times, 5 appears 2 times, 7 appears 1 time, 8 appears 2 times. Only 1 and 7 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '902161379', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1, 2 and 8",
+   "2",
+   "5",
+   "2 and 8",
+   "1 and 8"
+  ],
+  "correctIndex": 2,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 902161379 becomes 811252288. Counting the digits: 1 appears 2 times, 2 appears 3 times, 5 appears 1 time, 8 appears 3 times. Only 5 appears once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '322035744', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 6",
+   "2 and 3",
+   "5 and 6",
+   "2 and 5",
+   "5"
+  ],
+  "correctIndex": 4,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 322035744 becomes 231126653. Counting the digits: 1 appears 2 times, 2 appears 2 times, 3 appears 2 times, 5 appears 1 time, 6 appears 2 times. Only 5 appears once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '648468312', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "7 and 9",
+   "2 and 5",
+   "1, 7 and 9",
+   "1, 2 and 9",
+   "2"
+  ],
+  "correctIndex": 2,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 648468312 becomes 557559221. Counting the digits: 1 appears 1 time, 2 appears 2 times, 5 appears 4 times, 7 appears 1 time, 9 appears 1 time. Only 1, 7 and 9 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '727326574', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "6 and 7",
+   "3, 4 and 7",
+   "3, 4 and 6",
+   "1, 7 and 8",
+   "1, 3 and 4"
+  ],
+  "correctIndex": 3,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 727326574 becomes 636417483. Counting the digits: 1 appears 1 time, 3 appears 2 times, 4 appears 2 times, 6 appears 2 times, 7 appears 1 time, 8 appears 1 time. Only 1, 7 and 8 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '175011355', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "6",
+   "1, 6 and 8",
+   "2, 4 and 6",
+   "2 and 8",
+   "4, 6 and 8"
+  ],
+  "correctIndex": 1,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 175011355 becomes 084102264. Counting the digits: 0 appears 2 times, 1 appears 1 time, 2 appears 2 times, 4 appears 2 times, 6 appears 1 time, 8 appears 1 time. Only 1, 6 and 8 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '843245845', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "2 and 4",
+   "2, 4 and 6",
+   "4 and 6",
+   "2, 3 and 6",
+   "2, 6 and 7"
+  ],
+  "correctIndex": 1,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 843245845 becomes 752336754. Counting the digits: 2 appears 1 time, 3 appears 2 times, 4 appears 1 time, 5 appears 2 times, 6 appears 1 time, 7 appears 2 times. Only 2, 4 and 6 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '208285456', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1 and 3",
+   "5",
+   "1 and 5",
+   "1 and 6",
+   "1, 3 and 7"
+  ],
+  "correctIndex": 1,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 208285456 becomes 117376365. Counting the digits: 1 appears 2 times, 3 appears 2 times, 5 appears 1 time, 6 appears 2 times, 7 appears 2 times. Only 5 appears once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '222864388', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "2, 3 and 7",
+   "1, 2 and 3",
+   "1 and 2",
+   "2, 5 and 9",
+   "3 and 7"
+  ],
+  "correctIndex": 0,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 222864388 becomes 131955297. Counting the digits: 1 appears 2 times, 2 appears 1 time, 3 appears 1 time, 5 appears 2 times, 7 appears 1 time, 9 appears 2 times. Only 2, 3 and 7 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '181352102', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "1, 4 and 9",
+   "1, 3 and 9",
+   "3",
+   "3 and 9",
+   "4"
+  ],
+  "correctIndex": 3,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 181352102 becomes 090443011. Counting the digits: 0 appears 3 times, 1 appears 2 times, 3 appears 1 time, 4 appears 2 times, 9 appears 1 time. Only 3 and 9 appear once.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "In the number '827594242', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+  "options": [
+   "3, 7 and 8",
+   "7 and 8",
+   "6 and 8",
+   "3, 6 and 7",
+   "1, 3 and 6"
+  ],
+  "correctIndex": 0,
+  "explanation": "Odd places go down by 1 and even places go up by 1, so 827594242 becomes 736685151. Counting the digits: 1 appears 2 times, 3 appears 1 time, 5 appears 2 times, 6 appears 2 times, 7 appears 1 time, 8 appears 1 time. Only 3, 7 and 8 appear once.",
+  "source": "generated, answer recomputed separately"
+ }
+]

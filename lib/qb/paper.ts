@@ -2,6 +2,8 @@ import { rng, shuffle } from './random';
 import { makePuzzle, questionsFor, stem as rowStem } from './puzzle/linear';
 import { makeLine, lineQuestions, lineStem } from './puzzle/line';
 import { oddLetters } from './puzzle/odd';
+import { digitPairQ, digitChangeQ } from './puzzle/digits';
+import { wordLetterQ } from './puzzle/wordletter';
 import { makeDesig, desigStem, desigQuestions } from './puzzle/desig';
 import { makeFacing, facingStem, facingQuestions } from './puzzle/facing';
 import { makeFamily, familyStem, familyQuestions } from './puzzle/family';
@@ -54,16 +56,12 @@ const wordSlot = (id: string, families: Family[]): Slot => ({
   make: (seed) => many(families.length, (s, i) => { const q = makeWord(s, families[i]); return q ? { text: q.text, options: q.options, correctIndex: q.correctIndex, explanation: q.explanation } : null; })(seed),
 });
 
-const oddSlot = (id: string, count: number, substitute: string): Slot => ({
-  id, section: 0, count, set: false, substitute,
-  make: many(count, (s) => oddLetters(s)),
-});
 
 // In the order of the real paper. Reasoning first, then Quantitative.
 const SLOTS: Slot[] = [
   { id: 'row', section: 0, count: 5, set: true, make: (s, n) => { const p = makePuzzle(n, s); return p ? setOf(rowStem(p), questionsFor(p, s), 5, s) : null; } },
   { id: 'height', section: 0, count: 3, set: true, make: (s) => { const p = makeLine('height', 6, s); return p ? setOf(lineStem(p), lineQuestions(p, s), 3, s) : null; } },
-  oddSlot('odd-a', 1, 'stands in for a digit-pair question'),
+  { id: 'digit-pairs', section: 0, count: 1, set: false, make: (s) => { const q = digitPairQ(s); return q ? [q] : null; } },
   ineqSlot('ineq-a', 0, 3),
   { id: 'stack', section: 0, count: 5, set: true, make: (s, n) => { const p = makeLine('stack', n, s); return p ? setOf(lineStem(p), lineQuestions(p, s), 5, s) : null; } },
   { id: 'desig', section: 0, count: 5, set: true, make: (s) => { const p = makeDesig(s); return p ? setOf(desigStem(p), desigQuestions(p, s), 5, s) : null; } },
@@ -73,9 +71,10 @@ const SLOTS: Slot[] = [
     return many(4, (x, i) => { const p = makeSyllogism(x, t[i]); return p ? { text: syllStem(p), options: SYLL_LABELS.slice(), correctIndex: p.verdict, explanation: syllExplain(p) } : null; })(s);
   } },
   { id: 'family', section: 0, count: 3, set: true, make: (s) => { const p = makeFamily(s); return p ? setOf(familyStem(p), familyQuestions(p, s), 3, s) : null; } },
-  oddSlot('odd-b', 2, 'one is the real odd-one-out item, one stands in for a digit question'),
+  { id: 'odd-b', section: 0, count: 1, set: false, make: (s) => { const q = oddLetters(s); return q ? [q] : null; } },
+  { id: 'digit-change', section: 0, count: 1, set: false, make: (s) => { const q = digitChangeQ(s); return q ? [q] : null; } },
   { id: 'facing', section: 0, count: 5, set: true, make: (s) => { const p = makeFacing(s); return p ? setOf(facingStem(p), facingQuestions(p, s), 5, s) : null; } },
-  ineqSlot('ineq-c', 0, 1, 'stands in for the word-letter question'),
+  { id: 'word-letter', section: 0, count: 1, set: false, make: (s) => { const q = wordLetterQ(s); return q ? [q] : null; } },
 
   { id: 'table', section: 1, count: 5, set: true, substitute: 'the real paper has six questions on its table', make: (s) => {
     const ds = makeTable(s); if (!ds) return null;
