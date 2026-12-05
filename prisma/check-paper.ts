@@ -31,7 +31,7 @@ check('each puzzle set keeps its questions together and shares one setup', paper
 check('the same seed gives the same paper', JSON.stringify(buildPaper('paper-check', { size: 7 })) === JSON.stringify(paper));
 check('a different seed gives a different paper', JSON.stringify(buildPaper('paper-check-2', { size: 7 }).sections) !== JSON.stringify(paper.sections));
 check('the import file passes the importer checks', (() => { const n = normalizeImport(toImport(paper, 'check')); if ('error' in n) return false; return !('error' in validateTest(n.payload)); })());
-check('the manifest marks at least five stand-in slots', paper.slots.filter((s) => s.substitute).length >= 5);
+check('the manifest marks exactly the two slots whose size differs from the real paper', paper.slots.filter((s) => s.substitute).length === 2);
 
 check('a set question keeps its setup and its question apart, and the importer keeps the blank line', (() => {
   const n = normalizeImport(toImport(paper, 'check')); if ('error' in n) return false;
