@@ -174,23 +174,6 @@
   "topic": "Letter and number arrangement",
   "difficulty": "MEDIUM",
   "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 4th, 5th, 7th and 8th letters from the left end of the word 'CALENDAR', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "N",
-   "Z",
-   "X",
-   "A",
-   "R"
-  ],
-  "correctIndex": 1,
-  "explanation": "The 4th, 5th, 7th, 8th letters of CALENDAR are E, N, A, R. Rearranged, the letters make more than one word (EARN, NEAR), so the answer is Z.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
   "text": "If we form a four-letter meaningful word using the 1st, 4th, 6th and 8th letters from the left end of the word 'DISCOVER', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
   "options": [
    "X",
@@ -310,23 +293,6 @@
   "topic": "Letter and number arrangement",
   "difficulty": "MEDIUM",
   "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 1st, 4th, 6th and 8th letters from the left end of the word 'COMPUTER', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "C",
-   "P",
-   "X",
-   "T",
-   "Z"
-  ],
-  "correctIndex": 2,
-  "explanation": "The 1st, 4th, 6th, 8th letters of COMPUTER are C, P, T, R. No arrangement of these letters makes a common English word, so the answer is X.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
   "text": "If we form a four-letter meaningful word using the 1st, 4th, 6th and 7th letters from the left end of the word 'HOSPITAL', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
   "options": [
    "A",
@@ -337,23 +303,6 @@
   ],
   "correctIndex": 0,
   "explanation": "The 1st, 4th, 6th, 7th letters of HOSPITAL are H, P, T, A. The only word these letters make is PATH, and its second letter is A.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 1st, 6th, 7th and 8th letters from the left end of the word 'PLEASURE', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "P",
-   "R",
-   "U",
-   "X",
-   "Z"
-  ],
-  "correctIndex": 2,
-  "explanation": "The 1st, 6th, 7th, 8th letters of PLEASURE are P, U, R, E. The only word these letters make is PURE, and its second letter is U.",
   "source": "generated, answer recomputed separately"
  },
  {
@@ -395,23 +344,6 @@
   "topic": "Letter and number arrangement",
   "difficulty": "MEDIUM",
   "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 4th, 6th, 7th and 8th letters from the left end of the word 'FOOTBALL', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "T",
-   "X",
-   "L",
-   "Z",
-   "A"
-  ],
-  "correctIndex": 4,
-  "explanation": "The 4th, 6th, 7th, 8th letters of FOOTBALL are T, A, L, L. The only word these letters make is TALL, and its second letter is A.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
   "text": "If we form a four-letter meaningful word using the 2nd, 5th, 6th and 8th letters from the left end of the word 'TREASURE', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
   "options": [
    "Z",
@@ -446,23 +378,6 @@
   "topic": "Letter and number arrangement",
   "difficulty": "MEDIUM",
   "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 5th, 6th, 7th and 8th letters from the left end of the word 'TREASURE', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "R",
-   "X",
-   "S",
-   "U",
-   "Z"
-  ],
-  "correctIndex": 4,
-  "explanation": "The 5th, 6th, 7th, 8th letters of TREASURE are S, U, R, E. Rearranged, the letters make more than one word (SURE, USER), so the answer is Z.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
   "text": "If we form a four-letter meaningful word using the 2nd, 3rd, 4th and 8th letters from the left end of the word 'PRACTICE', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
   "options": [
    "R",
@@ -480,23 +395,6 @@
   "topic": "Letter and number arrangement",
   "difficulty": "MEDIUM",
   "seconds": 60,
-  "text": "If we form a four-letter meaningful word using the 2nd, 3rd, 5th and 6th letters from the left end of the word 'GARDENER', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
-  "options": [
-   "X",
-   "Z",
-   "N",
-   "E",
-   "R"
-  ],
-  "correctIndex": 1,
-  "explanation": "The 2nd, 3rd, 5th, 6th letters of GARDENER are A, R, E, N. Rearranged, the letters make more than one word (EARN, NEAR), so the answer is Z.",
-  "source": "generated, answer recomputed separately"
- },
- {
-  "chapter": "Verbal Reasoning",
-  "topic": "Letter and number arrangement",
-  "difficulty": "MEDIUM",
-  "seconds": 60,
   "text": "If we form a four-letter meaningful word using the 5th, 6th, 7th and 8th letters from the left end of the word 'NOTEBOOK', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
   "options": [
    "Z",
@@ -507,6 +405,108 @@
   ],
   "correctIndex": 4,
   "explanation": "The 5th, 6th, 7th, 8th letters of NOTEBOOK are B, O, O, K. The only word these letters make is BOOK, and its second letter is O.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 2nd, 3rd, 4th and 5th letters from the left end of the word 'ELEPHANT', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "X",
+   "L",
+   "E",
+   "P",
+   "Z"
+  ],
+  "correctIndex": 2,
+  "explanation": "The 2nd, 3rd, 4th, 5th letters of ELEPHANT are L, E, P, H. The only word these letters make is HELP, and its second letter is E.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 3rd, 5th, 6th and 7th letters from the left end of the word 'BIRTHDAY', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "H",
+   "A",
+   "R",
+   "Z",
+   "X"
+  ],
+  "correctIndex": 1,
+  "explanation": "The 3rd, 5th, 6th, 7th letters of BIRTHDAY are R, H, D, A. The only word these letters make is HARD, and its second letter is A.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 3rd, 5th, 6th and 7th letters from the left end of the word 'CALENDAR', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "N",
+   "A",
+   "L",
+   "Z",
+   "X"
+  ],
+  "correctIndex": 1,
+  "explanation": "The 3rd, 5th, 6th, 7th letters of CALENDAR are L, N, D, A. The only word these letters make is LAND, and its second letter is A.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 2nd, 4th, 6th and 7th letters from the left end of the word 'ELEPHANT', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "Z",
+   "N",
+   "X",
+   "L",
+   "P"
+  ],
+  "correctIndex": 3,
+  "explanation": "The 2nd, 4th, 6th, 7th letters of ELEPHANT are L, P, A, N. The only word these letters make is PLAN, and its second letter is L.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 1st, 3rd, 4th and 6th letters from the left end of the word 'BIRTHDAY', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "R",
+   "Z",
+   "D",
+   "X",
+   "B"
+  ],
+  "correctIndex": 3,
+  "explanation": "The 1st, 3rd, 4th, 6th letters of BIRTHDAY are B, R, T, D. No arrangement of these letters makes a common English word, so the answer is X.",
+  "source": "generated, answer recomputed separately"
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "MEDIUM",
+  "seconds": 60,
+  "text": "If we form a four-letter meaningful word using the 2nd, 5th, 6th and 8th letters from the left end of the word 'HIERARCHY', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+  "options": [
+   "X",
+   "R",
+   "A",
+   "Z",
+   "I"
+  ],
+  "correctIndex": 2,
+  "explanation": "The 2nd, 5th, 6th, 8th letters of HIERARCHY are I, A, R, H. The only word these letters make is HAIR, and its second letter is A.",
   "source": "generated, answer recomputed separately"
  }
 ]
