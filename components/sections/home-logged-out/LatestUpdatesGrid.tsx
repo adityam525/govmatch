@@ -1,76 +1,65 @@
-import { CalendarDays, Trophy, FileCheck2, KeyRound, FileText, GraduationCap } from 'lucide-react';
-import InfoListCard from '@/components/shared/InfoListCard';
+import { CalendarDays, Trophy, FileCheck2, KeyRound } from "lucide-react";
 
-function toItems(records: any[], titleKey: string, dateKey: string, hrefBuilder: (r: any) => string) {
-  return records.slice(0, 4).map((r) => ({
-    id: r.id,
-    title: r[titleKey],
-    subtitle: r.notification?.title ?? '',
-    date: r[dateKey] ? new Date(r[dateKey]).toLocaleDateString('en-IN') : 'TBA',
-    href: hrefBuilder(r),
-  }));
-}
+import SectionHeader from "@/components/ui/SectionHeader";
+import InfoListCard from "@/components/shared/InfoListCard";
 
-interface LatestUpdatesGridProps {
-  notifications: any[];
-  admitCards: any[];
-  results: any[];
-  answerKeys: any[];
-  documents: any[];
-}
+import {
+  getUpcomingExamRows,
+  getAdmitCardRows,
+  getResultRows,
+  getAnswerKeyRows,
+} from "@/lib/job-queries";
 
-export default function LatestUpdatesGrid({
-  notifications,
-  admitCards,
-  results,
-  answerKeys,
-  documents,
-}: LatestUpdatesGridProps) {
-  const examItems = notifications
-    .filter((n) => n.examDate)
-    .slice(0, 4)
-    .map((n) => ({
-      id: n.id,
-      title: n.title,
-      subtitle: n.organization?.name ?? '',
-      date: new Date(n.examDate).toLocaleDateString('en-IN'),
-      href: `/exams/${n.slug}`,
-    }));
+export default async function LatestUpdatesGrid(
+  _props: Record<string, unknown>,
+) {
+  const [exams, admitCards, results, answerKeys] = await Promise.all([
+    getUpcomingExamRows(5),
+    getAdmitCardRows(5),
+    getResultRows(5),
+    getAnswerKeyRows(5),
+  ]);
 
   return (
-    <section>
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <InfoListCard title="Upcoming Exams" icon={CalendarDays} items={examItems} viewAllHref="/exams" />
+    <section className="min-w-0">
+      {/* Section Header */}
+      <SectionHeader
+        title="Latest Government Updates"
+        description="Stay updated with the latest examination notifications, admit cards, results and answer key releases"
+      />
+
+      {/* Update Cards */}
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:gap-6">
+        <InfoListCard
+          title="Upcoming Exams"
+          icon={CalendarDays}
+          items={exams}
+          viewAllHref="/jobs?updates=exams"
+          emptyMessage="No exams scheduled right now"
+        />
+
         <InfoListCard
           title="Admit Cards"
           icon={FileCheck2}
-          items={toItems(admitCards, 'title', 'releaseDate', (r) => r.downloadLink)}
-          viewAllHref="/admit-cards"
+          items={admitCards}
+          viewAllHref="/jobs?updates=admit-cards"
+          emptyMessage="No admit cards available right now"
         />
+
         <InfoListCard
           title="Results"
           icon={Trophy}
-          items={toItems(results, 'title', 'releaseDate', (r) => r.resultLink)}
-          viewAllHref="/results"
+          items={results}
+          viewAllHref="/jobs?updates=results"
+          emptyMessage="No results declared yet"
         />
+
         <InfoListCard
           title="Answer Keys"
           icon={KeyRound}
-          items={toItems(answerKeys, 'title', 'releaseDate', (r) => r.downloadLink)}
-          viewAllHref="/answer-key"
-        />
-        <InfoListCard
-          title="Documents"
-          icon={FileText}
-          items={toItems(documents, 'title', 'createdAt', (r) => r.fileUrl)}
-          viewAllHref="/resources"
-        />
-        <InfoListCard
-          title="Admission"
-          icon={GraduationCap}
-          items={[]}
-          emptyMessage="No admission notices published yet"
-          viewAllHref="/admission"
+          items={answerKeys}
+          viewAllHref="/jobs?updates=answer-keys"
+          emptyMessage="No answer keys released yet"
         />
       </div>
     </section>

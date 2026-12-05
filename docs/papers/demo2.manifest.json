@@ -1,0 +1,182 @@
+[
+ {
+  "id": "row",
+  "section": 0,
+  "from": 1,
+  "to": 5,
+  "count": 5,
+  "set": true,
+  "substitute": null
+ },
+ {
+  "id": "height",
+  "section": 0,
+  "from": 6,
+  "to": 8,
+  "count": 3,
+  "set": true,
+  "substitute": null
+ },
+ {
+  "id": "odd-a",
+  "section": 0,
+  "from": 9,
+  "to": 9,
+  "count": 1,
+  "set": false,
+  "substitute": "stands in for a digit-pair question"
+ },
+ {
+  "id": "ineq-a",
+  "section": 0,
+  "from": 10,
+  "to": 12,
+  "count": 3,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "stack",
+  "section": 0,
+  "from": 13,
+  "to": 17,
+  "count": 5,
+  "set": true,
+  "substitute": null
+ },
+ {
+  "id": "row7",
+  "section": 0,
+  "from": 18,
+  "to": 22,
+  "count": 5,
+  "set": true,
+  "substitute": "stands in for the 7-person designation and item puzzle"
+ },
+ {
+  "id": "walk",
+  "section": 0,
+  "from": 23,
+  "to": 25,
+  "count": 3,
+  "set": true,
+  "substitute": null
+ },
+ {
+  "id": "syllogism",
+  "section": 0,
+  "from": 26,
+  "to": 29,
+  "count": 4,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "ineq-b",
+  "section": 0,
+  "from": 30,
+  "to": 32,
+  "count": 3,
+  "set": false,
+  "substitute": "stands in for the family-tree set"
+ },
+ {
+  "id": "odd-b",
+  "section": 0,
+  "from": 33,
+  "to": 34,
+  "count": 2,
+  "set": false,
+  "substitute": "one is the real odd-one-out item, one stands in for a digit question"
+ },
+ {
+  "id": "circle",
+  "section": 0,
+  "from": 35,
+  "to": 39,
+  "count": 5,
+  "set": true,
+  "substitute": "the real set also has people facing outside"
+ },
+ {
+  "id": "ineq-c",
+  "section": 0,
+  "from": 40,
+  "to": 40,
+  "count": 1,
+  "set": false,
+  "substitute": "stands in for the word-letter question"
+ },
+ {
+  "id": "table",
+  "section": 1,
+  "from": 41,
+  "to": 45,
+  "count": 5,
+  "set": true,
+  "substitute": "the real paper has six questions on its table"
+ },
+ {
+  "id": "series",
+  "section": 1,
+  "from": 46,
+  "to": 50,
+  "count": 5,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "approx",
+  "section": 1,
+  "from": 51,
+  "to": 56,
+  "count": 6,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "word-a",
+  "section": 1,
+  "from": 57,
+  "to": 61,
+  "count": 5,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "quadratic",
+  "section": 1,
+  "from": 62,
+  "to": 66,
+  "count": 5,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "caselet",
+  "section": 1,
+  "from": 67,
+  "to": 70,
+  "count": 4,
+  "set": true,
+  "substitute": "the real paper has three questions on its caselet"
+ },
+ {
+  "id": "word-b",
+  "section": 1,
+  "from": 71,
+  "to": 75,
+  "count": 5,
+  "set": false,
+  "substitute": null
+ },
+ {
+  "id": "pie",
+  "section": 1,
+  "from": 76,
+  "to": 80,
+  "count": 5,
+  "set": true,
+  "substitute": null
+ }
+]

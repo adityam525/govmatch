@@ -1,34 +1,38 @@
 import Link from 'next/link';
-import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
 
 interface ProfileStrengthCardProps {
   strength: number;
+  /** What the profile still lacks, most important first. */
+  missing?: string[];
 }
 
-export default function ProfileStrengthCard({ strength }: ProfileStrengthCardProps) {
+export default function ProfileStrengthCard({ strength, missing = [] }: ProfileStrengthCardProps) {
   const radius = 28;
   const circumference = 2 * Math.PI * radius;
   const offset = circumference - (strength / 100) * circumference;
+  const next = missing[0];
 
   return (
-    <Card padding="lg">
+    <div className="rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm">
       <div className="flex items-center gap-4">
-        <div>
+        <div className="min-w-0 flex-1">
           <p className="text-sm font-bold text-neutral-900">Profile Strength</p>
-          <p className="text-xs text-neutral-600 mt-1">
-            Complete your profile to get better job matches
+          <p className="mt-1 text-xs text-neutral-600">
+            {next
+              ? `Next: add your ${next}${missing.length > 1 ? ` (+${missing.length - 1} more)` : ''}`
+              : 'Complete your profile to get better job matches'}
           </p>
         </div>
-        <div className="relative w-16 h-16 shrink-0">
-          <svg className="w-full h-full -rotate-90" viewBox="0 0 64 64">
-            <circle cx="32" cy="32" r={radius} fill="none" stroke="#e2e8f0" strokeWidth="6" />
+        <div className="relative h-16 w-16 shrink-0">
+          <svg className="h-full w-full -rotate-90" viewBox="0 0 64 64">
+            <circle cx="32" cy="32" r={radius} fill="none" stroke="var(--color-neutral-200)" strokeWidth="6" />
             <circle
               cx="32"
               cy="32"
               r={radius}
               fill="none"
-              stroke="#2563eb"
+              stroke="var(--color-primary-600)"
               strokeWidth="6"
               strokeDasharray={circumference}
               strokeDashoffset={offset}
@@ -45,6 +49,6 @@ export default function ProfileStrengthCard({ strength }: ProfileStrengthCardPro
           Complete Profile
         </Button>
       </Link>
-    </Card>
+    </div>
   );
 }

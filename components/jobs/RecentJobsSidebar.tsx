@@ -2,19 +2,14 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Crown, TrainFront, Landmark, Shield, Building2 } from 'lucide-react';
-import Card from '@/components/ui/Card';
-
-const iconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
-  crown: Crown,
-  train: TrainFront,
-  landmark: Landmark,
-  shield: Shield,
-};
+import OrgLogo from '@/components/shared/OrgLogo';
 
 interface RecentJobsSidebarProps {
   excludeSlug?: string;
 }
+
+const MAX_ROWS = 40;
+const MAX_POSTS_PER_NOTICE = 5;
 
 export default function RecentJobsSidebar({ excludeSlug }: RecentJobsSidebarProps) {
   const [notifications, setNotifications] = useState<any[]>([]);
@@ -28,46 +23,45 @@ export default function RecentJobsSidebar({ excludeSlug }: RecentJobsSidebarProp
       .finally(() => setLoading(false));
   }, []);
 
-  const recentJobs = notifications
-    .filter((n) => n.slug !== excludeSlug)
-    .slice(0, 8);
+  const rows = notifications
+    .filter((n) => n.published && n.slug !== excludeSlug)
+    .filter((n) => {
+      if (n.status === 'CLOSED' || n.status === 'CANCELLED') return false;
+      if (!n.applicationEndDate) return true;
+      return new Date(n.applicationEndDate).getTime() >= Date.now() - 1000 * 60 * 60 * 24;
+    })
+    .flatMap((job) => {
+      const posts: any[] = Array.isArray(job.posts) ? job.posts : [];
+      if (posts.length === 0) return [{ key: job.id, job, heading: job.title as string, notice: null as string | null }];
+      return posts.slice(0, MAX_POSTS_PER_NOTICE).map((post) => ({ key: job.id + ':' + post.id, job, heading: post.title as string, notice: job.title as string }));
+    })
+    .slice(0, MAX_ROWS);
 
   return (
-    <Card padding="lg">
-      <h2 className="text-sm font-bold text-neutral-900 mb-4">Recently Posted Jobs</h2>
+    <section className="flex flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm lg:h-[calc(100dvh-8.5rem)] lg:max-h-[60rem]">
+      <h2 className="shrink-0 border-b border-neutral-100 px-4 py-3 text-sm font-bold text-neutral-900">Recently Posted Jobs</h2>
 
-      {loading ? (
-        <p className="text-xs text-neutral-400 py-4 text-center">Loading...</p>
-      ) : recentJobs.length === 0 ? (
-        <p className="text-xs text-neutral-400 py-4 text-center">No other jobs available.</p>
-      ) : (
-        <div className="space-y-1">
-          {recentJobs.map((job) => {
-            const orgIconMap: Record<string, string> = {
-              SSC: 'crown', RRB: 'train', IBPS: 'landmark', UPSC: 'crown',
-              IAF: 'shield', NAVY: 'shield', DSSSB: 'landmark', ISRO: 'shield', IOCL: 'shield',
-            };
-            const iconKey = orgIconMap[job.organization?.shortName] ?? 'shield';
-            const Icon = iconMap[iconKey] ?? Building2;
-
-            return (
-              <Link
-                key={job.id}
-                href={`/jobs/${job.slug}`}
-                className="flex items-start gap-2.5 p-2.5 rounded-md hover:bg-neutral-50 transition-colors"
-              >
-                <div className="w-8 h-8 rounded-md bg-neutral-100 flex items-center justify-center shrink-0">
-                  <Icon size={16} className="text-neutral-600" />
-                </div>
+      <div className="min-h-0 flex-1 lg:overflow-y-auto lg:overscroll-contain">
+        {loading ? (
+          <p className="py-6 text-center text-xs text-neutral-500">Loading...</p>
+        ) : rows.length === 0 ? (
+          <p className="px-4 py-6 text-center text-xs text-neutral-500">No other jobs available.</p>
+        ) : (
+          <div className="divide-y divide-neutral-100">
+            {rows.map(({ key, job, heading, notice }, i) => (
+              <Link key={key} href={`/jobs/${job.slug}`} className={"items-start gap-2.5 px-4 py-3 transition-colors hover:bg-neutral-50 " + (i >= 6 ? "hidden lg:flex" : "flex")}>
+                <OrgLogo name={job.organization?.name ?? 'Organization'} shortName={job.organization?.shortName} logoUrl={job.organization?.logoUrl} size={32} />
                 <div className="min-w-0">
-                  <p className="text-xs font-semibold text-neutral-900 leading-tight line-clamp-2">{job.title}</p>
-                  <p className="text-[10px] text-neutral-400 mt-1">{job.organization?.name}</p>
+                  <p className="line-clamp-2 text-xs font-semibold leading-tight text-neutral-900">{heading}</p>
+                  <p className="mt-1 truncate text-3xs text-neutral-500">{[notice, job.organization?.name].filter(Boolean).join(' · ')}</p>
                 </div>
               </Link>
-            );
-          })}
-        </div>
-      )}
-    </Card>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <Link href="/jobs" className="shrink-0 border-t border-neutral-100 px-4 py-3 text-center text-xs font-medium text-primary-600 hover:underline">View all jobs</Link>
+    </section>
   );
 }

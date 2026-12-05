@@ -5,7 +5,7 @@ import { useAuth } from '@/features/auth/hooks';
 import Card from '@/components/ui/Card';
 import SectionHeader from '@/components/ui/SectionHeader';
 import JobListItem from '@/components/jobs/JobListItem';
-import { notificationToJobs } from '@/features/jobs/adapters';
+import { notificationToPostJobs } from '@/features/jobs/adapters';
 
 export default function SavedJobsPage() {
   const { user, isLoggedIn, loading: authLoading } = useAuth();
@@ -21,19 +21,19 @@ export default function SavedJobsPage() {
       .finally(() => setLoading(false));
   }, [user?.id]);
 
-  if (authLoading) return <div className="max-w-4xl mx-auto px-6 py-8 text-sm text-neutral-600">Loading...</div>;
+  if (authLoading) return <div className="page-x mx-auto w-full max-w-4xl py-8 text-sm text-neutral-600">Loading...</div>;
   if (!isLoggedIn) {
     return (
-      <div className="max-w-4xl mx-auto px-6 py-8">
+      <div className="page-x mx-auto w-full max-w-4xl py-8">
         <Card padding="lg"><p className="text-sm text-neutral-600">Please log in to view saved jobs.</p></Card>
       </div>
     );
   }
 
-  const jobs = notifications.flatMap(notificationToJobs);
+  const jobs = notifications.flatMap(notificationToPostJobs);
 
   return (
-    <div className="max-w-4xl mx-auto px-6 py-8">
+    <div className="page-x mx-auto w-full max-w-4xl py-8">
       <Card padding="lg">
         <SectionHeader title="Saved Jobs" />
         {loading ? (

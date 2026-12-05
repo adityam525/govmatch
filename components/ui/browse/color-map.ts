@@ -1,0 +1,20 @@
+// Solid icon backgrounds by key. Full class names so Tailwind can see them.
+export const accentColorMap = {
+  amber: "bg-amber-600",
+  red: "bg-red-600",
+  sky: "bg-sky-600",
+  purple: "bg-purple-600",
+  green: "bg-green-600",
+  orange: "bg-orange-600",
+  slate: "bg-slate-600",
+  indigo: "bg-indigo-600",
+  pink: "bg-pink-600",
+  blue: "bg-blue-600",
+  emerald: "bg-emerald-600",
+  cyan: "bg-cyan-600",
+  rose: "bg-rose-600",
+  lime: "bg-lime-600",
+  teal: "bg-teal-600",
+  stone: "bg-stone-600",
+  violet: "bg-violet-600",
+} satisfies Record<string, string>;

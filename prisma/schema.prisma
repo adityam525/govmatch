@@ -12,19 +12,23 @@ datasource db {
 // ---------------- LOOKUP TABLES ----------------
 
 model Organization {
-  id         String   @id @default(cuid())
+  id         String    @id @default(cuid())
   name       String
-  shortName  String   @unique
+  shortName  String    @unique
+  slug       String    @unique
   logoUrl    String?
   website    String?
   categoryId String?
   category   Category? @relation(fields: [categoryId], references: [id])
-  createdAt  DateTime @default(now())
-  updatedAt  DateTime @updatedAt
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
 
   notifications Notification[]
 
   @@index([categoryId])
+  mockPatterns MockPattern[]
+  qbExams QbExam[]
+  qbTemplates QbTemplate[]
 }
 
 model State {
@@ -33,6 +37,7 @@ model State {
   code String @unique
 
   notifications Notification[] @relation("NotificationStates")
+  logoUrl String?
 }
 
 // Sector / recruiting-body category — e.g. SSC, Railway, Banking, UPSC,
@@ -40,9 +45,9 @@ model State {
 // Judiciary & Law, Agriculture. Drivesrganization.category and lets
 // admins add new sectors without a code deploy.
 model Category {
-  id   String @id @default(cuid())
-  name String @unique
-  slug String @unique
+  id   String  @id @default(cuid())
+  name String  @unique
+  slug String  @unique
   icon String?
 
   organizations Organization[]
@@ -52,16 +57,29 @@ model Category {
 // Education level — 10th, 12th, ITI, Diploma, Graduate, Post Graduate.
 // `level` is used for ordering AND for eligibility comparison
 // (user's level must be >= post's required level).
+model QualificationCategory {
+  id    String @id @default(cuid())
+  name  String @unique
+  slug  String @unique
+  order Int    @default(0)
+
+  qualifications Qualification[]
+}
+
 model Qualification {
   id    String @id @default(cuid())
   name  String @unique
   slug  String @unique
   level Int
 
+  categories   QualificationCategory[]
+  branches     Branch[]
   posts        Post[]
+  postsMultiQual Post[]         @relation("PostQualifications")
   userProfiles UserProfile[]
 
   @@index([level])
+  educations UserEducation[]
 }
 
 // Branch/stream WITHIN a qualification level — e.g. Computer Science,
@@ -69,13 +87,19 @@ model Qualification {
 // B.Com, BCA (under Graduate). Independent of Qualification so a Post
 // can require "Graduate + Computer Science" as two separate facts.
 model Branch {
-  id             String   @id @default(cuid())
-  name           String   @unique
-  slug           String   @unique
+  id                 String @id @default(cuid())
+  name               String @unique
+  slug               String @unique
   qualificationGroup String // e.g. "Engineering", "Medical", "Graduate" - for UI grouping only
 
-  posts        Post[]           @relation("PostBranches")
+  qualificationId String
+  qualification   Qualification @relation(fields: [qualificationId], references: [id])
+
+  posts        Post[]        @relation("PostBranches")
   userProfiles UserProfile[]
+
+  @@index([qualificationId])
+  educations UserEducation[]
 }
 
 // What the job actually IS — Clerk, Officer, Engineer, Teacher, Doctor,
@@ -86,21 +110,22 @@ model Role {
   name String @unique
   slug String @unique
 
-  posts             Post[]        @relation("PostRoles")
-  preferredByUsers  UserProfile[] @relation("PreferredRoles")
+  posts            Post[]        @relation("PostRoles")
+  preferredByUsers UserProfile[] @relation("PreferredRoles")
 }
 
 // ---------------- CORE ENTITIES ----------------
 
 model Notification {
-  id             String   @id @default(cuid())
+  id             String       @id @default(cuid())
   title          String
-  slug           String   @unique
+  slug           String       @unique
+  published      Boolean      @default(false)
   organizationId String
   organization   Organization @relation(fields: [organizationId], references: [id])
 
   advertisementNo String?
-  totalVacancies  Int      @default(0)
+  totalVacancies  Int             @default(0)
   applicationMode ApplicationMode @default(ONLINE)
   officialLink    String
 
@@ -108,6 +133,7 @@ model Notification {
   applicationFeeScSt    String?
   selectionProcess      String[] @default([])
   howToApply            String?
+  directEligibility     String?
 
   notificationDate     DateTime?
   applicationStartDate DateTime?
@@ -115,17 +141,21 @@ model Notification {
   examDate             DateTime?
 
   status     NotificationStatus @default(LIVE)
-  isFeatured Boolean @default(false)
+  isFeatured Boolean            @default(false)
 
   categories Category[] @relation("NotificationCategories")
   states     State[]    @relation("NotificationStates")
 
-  posts      Post[]
-  admitCards AdmitCard[]
-  results    Result[]
-  answerKeys AnswerKey[]
-  documents  Document[]
-  links      NotificationLink[]
+  posts           Post[]
+  admitCards      AdmitCard[]
+  results         Result[]
+  answerKeys      AnswerKey[]
+  documents       Document[]
+  links           NotificationLink[]
+  importantDates  ImportantDate[]
+  faqs            NotificationFAQ[]
+  examLevels      ExamLevel[]
+  applicationFees ApplicationFee[]
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -134,6 +164,8 @@ model Notification {
   @@index([status])
   @@index([organizationId])
   @@index([isFeatured])
+  scheduleEvents ScheduleEvent[]
+  mockTests MockTest[]
 }
 
 enum ApplicationMode {
@@ -159,9 +191,12 @@ enum EmploymentType {
 }
 
 model Post {
-  id             String   @id @default(cuid())
+  id             String @id @default(cuid())
   notificationId String
-  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  payScaleMin  Int?
+  payScaleMax  Int?
+  notification Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
 
   title     String
   vacancies Int    @default(0)
@@ -176,15 +211,18 @@ model Post {
   // What this post actually is - used for soft role-preference matching.
   roles Role[] @relation("PostRoles")
 
+  // New multi-qualification support - being migrated from single qualificationId above.
+  qualifications Qualification[] @relation("PostQualifications")
+
   employmentType EmploymentType @default(PERMANENT)
 
-  minAge Int?
-  maxAge Int?
+  minAge             Float?
+  maxAge             Float?
   ageRelaxationNotes String?
   ageRelaxation      Json?
   physicalCriteria   Json?
   educationDetails   String?
-  payScale String?
+  payScale           String?
 
   categoryWiseVacancies Json?
 
@@ -192,34 +230,54 @@ model Post {
   updatedAt DateTime @updatedAt
 
   @@index([notificationId])
-  @@index([qualificationId])
+  pwdTypes        String[] @default([])
+  relaxationRules Json?
+  genderRestriction      String?
+  minExperienceYears     Int?
+  requiredCertifications String[] @default([])
+  domicileStateCode      String?
+  minHeightCm            Int?
+  minChestCm             Int?
+  ageCutoffDate DateTime?
+  qualificationRules PostQualificationRule[]
+  minMarksPercent    Float?
+  minMarksByCategory Json?
+  typingOptions      Json?
+  maxQualificationLevel Int?
+  shorthandWpm Int?
+  minDrivingYears Int?
+  pwdVacancies Json?
 }
 
 model AdmitCard {
-  id             String   @id @default(cuid())
+  id             String       @id @default(cuid())
   notificationId String
   notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+  examLevelId    String?
+  examLevel      ExamLevel?   @relation(fields: [examLevelId], references: [id])
 
   title        String
   releaseDate  DateTime?
   examDate     DateTime?
   downloadLink String
-  createdAt    DateTime @default(now())
+  createdAt    DateTime  @default(now())
 
   @@index([notificationId])
   @@index([releaseDate])
 }
 
 model Result {
-  id             String   @id @default(cuid())
+  id             String       @id @default(cuid())
   notificationId String
   notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+  examLevelId    String?
+  examLevel      ExamLevel?   @relation(fields: [examLevelId], references: [id])
 
   title       String
   resultType  ResultType @default(FINAL)
   releaseDate DateTime?
   resultLink  String
-  createdAt   DateTime @default(now())
+  createdAt   DateTime   @default(now())
 
   @@index([notificationId])
   @@index([releaseDate])
@@ -234,16 +292,18 @@ enum ResultType {
 }
 
 model AnswerKey {
-  id               String   @id @default(cuid())
-  notificationId   String
-  notification     Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+  examLevelId    String?
+  examLevel      ExamLevel?   @relation(fields: [examLevelId], references: [id])
 
   title            String
   keyType          AnswerKeyType @default(PROVISIONAL)
   releaseDate      DateTime?
   downloadLink     String
   objectionEndDate DateTime?
-  createdAt        DateTime @default(now())
+  createdAt        DateTime      @default(now())
 
   @@index([notificationId])
 }
@@ -254,14 +314,14 @@ enum AnswerKeyType {
 }
 
 model Document {
-  id             String   @id @default(cuid())
+  id             String        @id @default(cuid())
   notificationId String?
   notification   Notification? @relation(fields: [notificationId], references: [id], onDelete: SetNull)
 
   title     String
   docType   DocumentType
   fileUrl   String
-  createdAt DateTime @default(now())
+  createdAt DateTime     @default(now())
 
   @@index([docType])
 }
@@ -278,15 +338,18 @@ enum DocumentType {
 // ---------------- USER-SIDE ENTITIES ----------------
 
 model User {
-  id           String   @id @default(cuid())
-  email        String   @unique
+  id           String       @id @default(cuid())
+  email        String       @unique
   name         String?
   avatarUrl    String?
   authProvider AuthProvider @default(EMAIL)
   passwordHash String?
+  role         UserRole     @default(ASPIRANT)
+  isActive     Boolean      @default(true)
 
-  accounts     Account[]
-  sessions     Session[]
+  accounts Account[]
+  sessions Session[]
+  subscription Subscription?
 
   profile      UserProfile?
   savedJobs    SavedJob[]
@@ -294,6 +357,11 @@ model User {
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+  educations UserEducation[]
+  mockTests    MockTest[]
+  mockAttempts MockAttempt[]
+  passwordResetTokens PasswordResetToken[]
+  questionReports QuestionReport[]
 }
 
 enum AuthProvider {
@@ -308,6 +376,7 @@ model UserProfile {
 
   dateOfBirth DateTime?
   gender      String?
+  phoneNumber String?
   category    String?
   stateId     String?
 
@@ -317,20 +386,35 @@ model UserProfile {
   branchId String?
   branch   Branch? @relation(fields: [branchId], references: [id])
 
-  preferredRoles Role[] @relation("PreferredRoles")
+  preferredRoles           Role[]           @relation("PreferredRoles")
   preferredEmploymentTypes EmploymentType[] @default([])
 
-  degreeName      String?
-  yearOfPassing   Int?
-  percentage      Float?
+  degreeName    String?
+  yearOfPassing Int?
+  percentage    Float?
 
   resumeUrl       String?
-  profileStrength Int    @default(0)
+  profileStrength Int     @default(0)
 
   updatedAt DateTime @updatedAt
 
-  @@index([qualificationId])
   @@index([branchId])
+  disabilityTypes   String[] @default([])
+  disabilityPercent Int?
+  specialStatuses   String[] @default([])
+  domicileStateCode   String?
+  preferredStateCodes String[] @default([])
+  experienceYears     Int?
+  certifications      String[] @default([])
+  heightCm            Int?
+  chestCm             Int?
+  preferredSectorSlugs       String[] @default([])
+  preferredOrganizationSlugs String[] @default([])
+  typingEnglishWpm Int?
+  typingHindiWpm   Int?
+  shorthandEnglishWpm Int?
+  drivingExperienceYears Int?
+  obcLayer String?
 }
 
 model SavedJob {
@@ -344,14 +428,14 @@ model SavedJob {
 }
 
 model Application {
-  id             String   @id @default(cuid())
+  id             String @id @default(cuid())
   userId         String
-  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user           User   @relation(fields: [userId], references: [id], onDelete: Cascade)
   notificationId String
 
   status    ApplicationStatus @default(APPLIED)
-  appliedAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  appliedAt DateTime          @default(now())
+  updatedAt DateTime          @updatedAt
 
   @@unique([userId, notificationId])
   @@index([status])
@@ -401,7 +485,7 @@ model VerificationToken {
 }
 
 model NotificationLink {
-  id             String   @id @default(cuid())
+  id             String       @id @default(cuid())
   notificationId String
   notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
 
@@ -424,4 +508,428 @@ enum LinkType {
   SYLLABUS
   SHORT_NOTICE
   OTHER
+}
+
+model ImportantDate {
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  label String // "Application Start", "Pre-Exam Training", "Main Exam Date", etc.
+  date  DateTime
+  order Int      @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([notificationId])
+}
+
+model NotificationFAQ {
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  question String
+  answer   String
+  order    Int    @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([notificationId])
+}
+
+model ExamLevel {
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  name  String
+  order Int    @default(0)
+
+  admitCards AdmitCard[]
+  results    Result[]
+  answerKeys AnswerKey[]
+
+  createdAt DateTime @default(now())
+
+  @@index([notificationId])
+  mockTests MockTest[]
+}
+
+model ApplicationFee {
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  categoryLabel String
+  amount        String
+  order         Int    @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([notificationId])
+}
+
+enum UserRole {
+  ASPIRANT
+  ADMIN
+}
+
+enum SubscriptionPlan {
+  FREE
+  PREMIUM
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  EXPIRED
+  CANCELLED
+}
+
+model Subscription {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan      SubscriptionPlan @default(FREE)
+  status    SubscriptionStatus @default(ACTIVE)
+  startedAt DateTime @default(now())
+  expiresAt DateTime?
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String?
+  category  String   @default("General Inquiry")
+  message   String
+  resolved  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([resolved])
+  @@index([createdAt])
+}
+
+// One row per qualification a user holds. Several rows can share a level
+// (two M.A degrees in different subjects, for example).
+model UserEducation {
+  id              String        @id @default(cuid())
+  userId          String
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  qualificationId String
+  qualification   Qualification @relation(fields: [qualificationId], references: [id])
+  branchId        String?
+  branch          Branch?       @relation(fields: [branchId], references: [id])
+
+  subject       String?
+  institution   String?
+  yearOfPassing Int?
+  percentage    Float?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([qualificationId])
+}
+
+// One dated step of a recruitment: applications open, applications close, an admit card,
+// an exam stage, a result. `at` is an exact moment; when `timeKnown` is false only the
+// calendar day is meaningful and the event counts as the end of that day in IST.
+model ScheduleEvent {
+  id             String       @id @default(cuid())
+  notificationId String
+  notification   Notification @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+
+  kind  String // APPLICATION_OPEN | APPLICATION_CLOSE | ADMIT_CARD | EXAM | RESULT | OTHER
+  label String
+
+  at        DateTime? // null = date not announced yet (for example "postponed, new date awaited")
+  timeKnown Boolean   @default(false)
+  order     Int       @default(0)
+
+  history ScheduleChange[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([notificationId])
+}
+
+// One row per change: the first announcement, then every postponement or advance.
+model ScheduleChange {
+  id      String        @id @default(cuid())
+  eventId String
+  event   ScheduleEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+
+  kind String // ANNOUNCED | POSTPONED | PREPONED | TIME_ADDED | CANCELLED
+
+  oldAt        DateTime?
+  oldTimeKnown Boolean   @default(false)
+  newAt        DateTime?
+  newTimeKnown Boolean   @default(false)
+
+  reason    String?
+  createdAt DateTime @default(now())
+
+  @@index([eventId])
+  @@index([createdAt])
+}
+
+// One accepted qualification of a post, with the branches that qualification is limited to.
+// An empty branch list means any branch of that qualification.
+model PostQualificationRule {
+  id              String   @id @default(cuid())
+  postId          String
+  post            Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  qualificationId String
+  branchIds       String[] @default([])
+
+  @@index([postId])
+}
+
+// A blog article. `content` is sanitized HTML from the rich-text editor.
+model BlogPost {
+  id              String    @id @default(cuid())
+  slug            String    @unique
+  title           String
+  excerpt         String    @default("")
+  content         String
+  coverImageUrl   String?
+  coverImageAlt   String?
+  authorName      String    @default("GovMatch Team")
+  tags            String[]  @default([])
+  metaTitle       String?
+  metaDescription String?
+  readMinutes     Int       @default(1)
+  published       Boolean   @default(false)
+  publishedAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([published, publishedAt])
+}
+
+// A mock test a user built for themselves. Private to the owner.
+model MockTest {
+  id              String        @id @default(cuid())
+  userId          String?
+  user            User?          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title           String
+  description     String?
+  examStyle       String        @default("SSC")
+  durationMinutes Int
+  sections        MockSection[]
+  attempts        MockAttempt[]
+  published Boolean @default(false)
+  source String @default("USER")
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  @@index([userId])
+  notificationId String?
+  notification   Notification? @relation(fields: [notificationId], references: [id], onDelete: SetNull)
+  examLevelId    String?
+  examLevel      ExamLevel?    @relation(fields: [examLevelId], references: [id], onDelete: SetNull)
+  difficulty String?
+}
+
+model MockSection {
+  id        String         @id @default(cuid())
+  testId    String
+  test      MockTest       @relation(fields: [testId], references: [id], onDelete: Cascade)
+  name      String
+  order     Int
+  questions MockQuestion[]
+
+  @@index([testId])
+  durationMinutes Int?
+}
+
+model MockQuestion {
+  id            String      @id @default(cuid())
+  sectionId     String
+  section       MockSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  order         Int
+  text          String
+  options       String[]
+  correctIndex  Int
+  marks         Float       @default(1)
+  negativeMarks Float       @default(0)
+  explanation   String?
+
+  @@index([sectionId])
+  templateId    String?
+}
+
+// One sitting. `snapshot` keeps the questions (with answers) as they were when it started.
+model MockAttempt {
+  id          String    @id @default(cuid())
+  testId      String
+  test        MockTest  @relation(fields: [testId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  startedAt   DateTime  @default(now())
+  expiresAt   DateTime
+  submittedAt DateTime?
+  snapshot    Json
+  answers     Json      @default("{}")
+  result      Json?
+
+  @@index([userId, testId])
+}
+
+// A reusable exam layout (for example "SSC CGL Tier 1") that pre-fills the test builder.
+// `sections` is a list of { name, questionCount, marks, negativeMarks, durationMinutes? }.
+model MockPattern {
+  id             String       @id @default(cuid())
+  name           String
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  totalMinutes   Int
+  sections       Json
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@index([organizationId])
+}
+
+// Question bank: subject > chapter > topic. Exams pick topics through QbExamTopic.
+model QbSubject {
+  id       String      @id @default(cuid())
+  name     String      @unique
+  slug     String      @unique
+  order    Int         @default(0)
+  chapters QbChapter[]
+}
+
+model QbChapter {
+  id        String    @id @default(cuid())
+  subjectId String
+  subject   QbSubject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  name      String
+  slug      String
+  order     Int       @default(0)
+  topics    QbTopic[]
+
+  @@unique([subjectId, slug])
+}
+
+model QbTopic {
+  id        String          @id @default(cuid())
+  chapterId String
+  chapter   QbChapter       @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  name      String
+  slug      String
+  order     Int             @default(0)
+  exams     QbExamTopic[]
+
+  @@unique([chapterId, slug])
+  templates QbTemplate[]
+}
+
+// An exam and stage, such as "IBPS PO Prelims". Its syllabus is the set of topics linked to it.
+model QbExam {
+  id             String        @id @default(cuid())
+  slug           String        @unique
+  name           String
+  stage          String?
+  organizationId String?
+  organization   Organization? @relation(fields: [organizationId], references: [id], onDelete: SetNull)
+  topics         QbExamTopic[]
+
+  @@index([organizationId])
+  templates QbTemplate[]
+}
+
+model QbExamTopic {
+  id      String  @id @default(cuid())
+  examId  String
+  exam    QbExam  @relation(fields: [examId], references: [id], onDelete: Cascade)
+  topicId String
+  topic   QbTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  weight  Int     @default(1)
+
+  @@unique([examId, topicId])
+}
+
+// A question template. `definition` is the JSON that lib/qb/template.ts validates and draws from.
+model QbTemplate {
+  id              String   @id @default(cuid())
+  slug            String   @unique
+  title           String
+  topicId         String
+  topic           QbTopic  @relation(fields: [topicId], references: [id], onDelete: Restrict)
+  difficulty      String   @default("MEDIUM")
+  expectedSeconds Int      @default(60)
+  definition      Json
+  published       Boolean  @default(false)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([topicId, published])
+  organizationId String?
+  organization   Organization? @relation(fields: [organizationId], references: [id], onDelete: SetNull)
+  examId         String?
+  exam           QbExam?       @relation(fields: [examId], references: [id], onDelete: SetNull)
+}
+
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model AppSetting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+model QuestionReport {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId   String?
+  templateId   String?
+  reason       String
+  comment      String?
+  text         String
+  options      Json
+  correctIndex Int
+  status       String   @default("OPEN")
+  adminNote    String?
+  createdAt    DateTime @default(now())
+
+  @@index([status, createdAt])
+  @@index([templateId])
+}
+
+model AdminAccount {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String
+  passwordHash   String
+  isActive       Boolean   @default(true)
+  failedAttempts Int       @default(0)
+  lockedUntil    DateTime?
+  lastLoginAt    DateTime?
+  createdAt      DateTime  @default(now())
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  adminId    String?
+  adminEmail String?
+  action     String
+  detail     String?
+  ip         String?
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
 }

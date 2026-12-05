@@ -2,30 +2,21 @@
 
 import { usePathname } from "next/navigation";
 import AdminSidebar from "@/components/admin/AdminSidebar";
+import AppShell from "@/components/layout/AppShell";
 import Footer from "@/components/layout/Footer/Footer";
 import Navbar from "@/components/layout/Navbar/Navbar";
 
-export default function AdminLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isLoginPage = pathname === "/admin/login";
 
-  if (isLoginPage) {
+  if (pathname === "/admin/login") {
     return <>{children}</>;
   }
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex min-h-screen flex-col">
       <Navbar />
-      <div className="flex flex-1 justify-center">
-        <div className="min-h-screen bg-neutral-50 flex">
-          <AdminSidebar />
-          <div className="flex-1">{children}</div>
-        </div>
-      </div>
+      <AppShell nav={<AdminSidebar />}>{children}</AppShell>
       <Footer />
     </div>
   );

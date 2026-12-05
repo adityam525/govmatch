@@ -1,16 +1,5 @@
-import Navbar from "@/components/layout/Navbar/Navbar";
-import Footer from "@/components/layout/Footer/Footer";
+import SiteShell from "@/components/layout/SiteShell";
 
-export default function PublicDataLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <Navbar />
-      <main>{children}</main>
-      <Footer />
-    </>
-  );
+export default function PublicDataLayout({ children }: { children: React.ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }
