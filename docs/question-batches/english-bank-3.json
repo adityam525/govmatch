@@ -106,7 +106,7 @@
   "topic": "Para jumbles",
   "difficulty": "HARD",
   "seconds": 75,
-  "text": "A. Hence, once a price cut erodes that exclusivity, sales of luxury goods can fall instead of rising. B. Consider a handbag marked down to a fraction of its former price: it may suddenly seem less desirable to the very buyers who prized it. C. Economists have long assumed that a lower price always increases demand for a product. D. Part of what such buyers pay for is exclusivity, and a falling price destroys it. E. Luxury goods, however, often behave in the opposite way.\n\nRearrange the five sentences into a meaningful paragraph. Which of the following is the correct order?",
+  "text": "A. Hence, once a price cut erodes that exclusivity, sales of luxury goods can fall instead of rising. B. Consider a handbag marked down to a fraction of its former price: it may suddenly seem less desirable to the very buyers who prized it. C. Economists have long assumed that a lower price always increases demand for a product. D. That reaction has a simple explanation: part of what such buyers pay for is exclusivity, and a falling price destroys it. E. Luxury goods, however, often behave in the opposite way.\n\nRearrange the five sentences into a meaningful paragraph. Which of the following is the correct order?",
   "options": [
    "CEBDA",
    "CEBAD",
@@ -115,7 +115,7 @@
    "CEDBA"
   ],
   "correctIndex": 0,
-  "explanation": "C states the common assumption and E (however) contrasts it for luxury goods. B (Consider a handbag) illustrates E, D (such buyers) refers to the buyers in B, and A (that exclusivity) refers to the exclusivity in D, so it comes last.",
+  "explanation": "C states the common assumption and E (however) contrasts it for luxury goods. B (Consider a handbag) illustrates E, D (That reaction) explains the reaction described in B, and A (that exclusivity) refers to the exclusivity in D, so it comes last.",
   "source": "original, bank-exam style, not yet calibrated against a real paper"
  },
  {
