@@ -1,0 +1,362 @@
+[
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '3175254', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Two",
+   "One",
+   "Three",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 1 and 5 (places 2 and 6: 3 digits between them in the number and 3 in the series); 2 and 4 (places 5 and 7: 1 digits between them in the number and 1 in the series); 5 and 4 (places 6 and 7: 0 digits between them in the number and 0 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '3397717', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Three",
+   "Two",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 2,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 3 and 7 (places 1 and 5: 3 digits between them in the number and 3 in the series); 9 and 7 (places 3 and 5: 1 digits between them in the number and 1 in the series). That makes 2 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '3543176', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Two",
+   "Three",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 4,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 5 and 4 (places 2 and 3: 0 digits between them in the number and 0 in the series); 5 and 3 (places 2 and 4: 1 digits between them in the number and 1 in the series); 4 and 3 (places 3 and 4: 0 digits between them in the number and 0 in the series); 4 and 7 (places 3 and 6: 2 digits between them in the number and 2 in the series); 3 and 6 (places 4 and 7: 2 digits between them in the number and 2 in the series); 7 and 6 (places 6 and 7: 0 digits between them in the number and 0 in the series). That makes 6 pairs, which is more than four.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '6213483', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "Four",
+   "One",
+   "Three",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 6 and 3 (places 1 and 4: 2 digits between them in the number and 2 in the series); 2 and 1 (places 2 and 3: 0 digits between them in the number and 0 in the series); 3 and 4 (places 4 and 5: 0 digits between them in the number and 0 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '9337735', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Three",
+   "Four",
+   "Two",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 7 and 5 (places 5 and 7: 1 digits between them in the number and 1 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '3415717', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "One",
+   "Three",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 3 and 4 (places 1 and 2: 0 digits between them in the number and 0 in the series); 3 and 1 (places 1 and 3: 1 digits between them in the number and 1 in the series); 3 and 7 (places 1 and 5: 3 digits between them in the number and 3 in the series); 4 and 7 (places 2 and 5: 2 digits between them in the number and 2 in the series). That makes 4 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '7586541', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Two",
+   "Three",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 0,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 7 and 1 (places 1 and 7: 5 digits between them in the number and 5 in the series); 6 and 5 (places 4 and 5: 0 digits between them in the number and 0 in the series); 6 and 4 (places 4 and 6: 1 digits between them in the number and 1 in the series); 5 and 4 (places 5 and 6: 0 digits between them in the number and 0 in the series). That makes 4 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '8117788', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Two",
+   "One",
+   "Three",
+   "More than four"
+  ],
+  "correctIndex": 2,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 7 and 8 (places 5 and 6: 0 digits between them in the number and 0 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '3825621', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Three",
+   "Two",
+   "One",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 1,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 5 and 6 (places 4 and 5: 0 digits between them in the number and 0 in the series); 2 and 1 (places 6 and 7: 0 digits between them in the number and 0 in the series). That makes 2 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '1871148', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Three",
+   "Two",
+   "Four",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 0,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 8 and 7 (places 2 and 3: 0 digits between them in the number and 0 in the series); 8 and 4 (places 2 and 6: 3 digits between them in the number and 3 in the series); 7 and 4 (places 3 and 6: 2 digits between them in the number and 2 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '1957281', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Three",
+   "One",
+   "Two",
+   "More than four"
+  ],
+  "correctIndex": 1,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 9 and 7 (places 2 and 4: 1 digits between them in the number and 1 in the series); 5 and 8 (places 3 and 6: 2 digits between them in the number and 2 in the series); 5 and 1 (places 3 and 7: 3 digits between them in the number and 3 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '7383594', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "Four",
+   "Three",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 8 and 4 (places 3 and 7: 3 digits between them in the number and 3 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '7271895', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "One",
+   "Three",
+   "Two",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 0,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 8 and 9 (places 5 and 6: 0 digits between them in the number and 0 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '8681886', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Three",
+   "Two",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 8 and 6 (places 5 and 7: 1 digits between them in the number and 1 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '5177272', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Three",
+   "Four",
+   "Two",
+   "One",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 5 and 7 (places 1 and 3: 1 digits between them in the number and 1 in the series). That makes 1 pair.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '2476691', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Four",
+   "Three",
+   "One",
+   "Two",
+   "More than four"
+  ],
+  "correctIndex": 1,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 2 and 6 (places 1 and 5: 3 digits between them in the number and 3 in the series); 4 and 6 (places 2 and 4: 1 digits between them in the number and 1 in the series); 7 and 6 (places 3 and 4: 0 digits between them in the number and 0 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '7233651', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "One",
+   "Three",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 7 and 1 (places 1 and 7: 5 digits between them in the number and 5 in the series); 2 and 3 (places 2 and 3: 0 digits between them in the number and 0 in the series); 3 and 5 (places 4 and 6: 1 digits between them in the number and 1 in the series); 6 and 5 (places 5 and 6: 0 digits between them in the number and 0 in the series). That makes 4 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '9851441', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "Three",
+   "One",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 9 and 8 (places 1 and 2: 0 digits between them in the number and 0 in the series); 9 and 4 (places 1 and 6: 4 digits between them in the number and 4 in the series); 8 and 4 (places 2 and 6: 3 digits between them in the number and 3 in the series); 5 and 1 (places 3 and 7: 3 digits between them in the number and 3 in the series). That makes 4 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '9564373', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Two",
+   "One",
+   "Four",
+   "Three",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 9 and 3 (places 1 and 7: 5 digits between them in the number and 5 in the series); 5 and 6 (places 2 and 3: 0 digits between them in the number and 0 in the series); 4 and 3 (places 4 and 5: 0 digits between them in the number and 0 in the series). That makes 3 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ },
+ {
+  "chapter": "Verbal Reasoning",
+  "topic": "Letter and number arrangement",
+  "difficulty": "HARD",
+  "seconds": 60,
+  "text": "In the number '1447897', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+  "options": [
+   "Three",
+   "One",
+   "Two",
+   "Four",
+   "More than four"
+  ],
+  "correctIndex": 3,
+  "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 1 and 7 (places 1 and 7: 5 digits between them in the number and 5 in the series); 7 and 8 (places 4 and 5: 0 digits between them in the number and 0 in the series); 7 and 9 (places 4 and 6: 1 digits between them in the number and 1 in the series); 8 and 9 (places 5 and 6: 0 digits between them in the number and 0 in the series). That makes 4 pairs.",
+  "source": "generated, answer recomputed separately",
+  "ordered": true
+ }
+]

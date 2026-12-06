@@ -1,0 +1,978 @@
+{
+ "title": "Practice paper demo6",
+ "durationMinutes": 45,
+ "marks": 1,
+ "negativeMarks": 0.25,
+ "sections": [
+  {
+   "name": "Reasoning Ability",
+   "questions": [
+    {
+     "text": "Nine persons A, B, C, D, E, F, G, H and I sit in a row facing north but not in the same order as given. I sits fourth to the right of G. D sits second to the left of C. One person sits between C and H. One person sits between B and E. D sits immediately to the right of A. B sits third to the left of A.\n\nWhat is the position of A with respect to E?",
+     "options": [
+      "Immediate right",
+      "Third to the left",
+      "Third to the right",
+      "Second to the left",
+      "Fifth to the right"
+     ],
+     "answer": "A",
+     "explanation": "Left to right the order is B, G, E, A, D, I, C, F, H. A is at immediate right of E."
+    },
+    {
+     "text": "Nine persons A, B, C, D, E, F, G, H and I sit in a row facing north but not in the same order as given. I sits fourth to the right of G. D sits second to the left of C. One person sits between C and H. One person sits between B and E. D sits immediately to the right of A. B sits third to the left of A.\n\nHow many persons sit to the left of I?",
+     "options": [
+      "Two",
+      "Six",
+      "Three",
+      "Five",
+      "Four"
+     ],
+     "answer": "D",
+     "explanation": "Left to right the order is B, G, E, A, D, I, C, F, H. I is in seat 6 from the left, so 5 persons are to the left."
+    },
+    {
+     "text": "Nine persons A, B, C, D, E, F, G, H and I sit in a row facing north but not in the same order as given. I sits fourth to the right of G. D sits second to the left of C. One person sits between C and H. One person sits between B and E. D sits immediately to the right of A. B sits third to the left of A.\n\nWho among the following sits second to the left of D?",
+     "options": [
+      "E",
+      "B",
+      "H",
+      "I",
+      "F"
+     ],
+     "answer": "A",
+     "explanation": "Left to right the order is B, G, E, A, D, I, C, F, H. Counting 2 seats to the left of D gives E."
+    },
+    {
+     "text": "Nine persons A, B, C, D, E, F, G, H and I sit in a row facing north but not in the same order as given. I sits fourth to the right of G. D sits second to the left of C. One person sits between C and H. One person sits between B and E. D sits immediately to the right of A. B sits third to the left of A.\n\nHow many persons sit between B and D?",
+     "options": [
+      "None",
+      "Two",
+      "Three",
+      "One",
+      "Five"
+     ],
+     "answer": "C",
+     "explanation": "Left to right the order is B, G, E, A, D, I, C, F, H. B and D are 4 seats apart, so 3 persons sit between them."
+    },
+    {
+     "text": "Nine persons A, B, C, D, E, F, G, H and I sit in a row facing north but not in the same order as given. I sits fourth to the right of G. D sits second to the left of C. One person sits between C and H. One person sits between B and E. D sits immediately to the right of A. B sits third to the left of A.\n\nWhich of the following statements is correct? I. I sits at one of the extreme ends. II. I sits to the left of H. III. Two persons sit between E and G.",
+     "options": [
+      "Only II",
+      "Only II and III",
+      "Only III",
+      "Only I",
+      "All of I, II and III"
+     ],
+     "answer": "A",
+     "explanation": "Left to right the order is B, G, E, A, D, I, C, F, H. Check each statement against the order: I is false, II is true, III is false."
+    },
+    {
+     "text": "Six persons A, B, C, D, E and F of a group have different heights. Less than two persons are shorter than F. Less than three persons are shorter than E. Three persons are in between A and C. Four persons are in between A and D.\n\nWho among the following is immediately shorter than C?",
+     "options": [
+      "D",
+      "B",
+      "A",
+      "E",
+      "F"
+     ],
+     "answer": "B",
+     "explanation": "From the tallest to the shortest the order is D, C, B, E, F, A. The person just after C in height order is B."
+    },
+    {
+     "text": "Six persons A, B, C, D, E and F of a group have different heights. Less than two persons are shorter than F. Less than three persons are shorter than E. Three persons are in between A and C. Four persons are in between A and D.\n\nHow many persons are in between A and B in height?",
+     "options": [
+      "Four",
+      "Three",
+      "One",
+      "None",
+      "Two"
+     ],
+     "answer": "E",
+     "explanation": "From the tallest to the shortest the order is D, C, B, E, F, A. A and B are 3 places apart, so 2 persons are in between."
+    },
+    {
+     "text": "Six persons A, B, C, D, E and F of a group have different heights. Less than two persons are shorter than F. Less than three persons are shorter than E. Three persons are in between A and C. Four persons are in between A and D.\n\nHow many persons are shorter than F?",
+     "options": [
+      "None",
+      "Three",
+      "Two",
+      "One",
+      "Four"
+     ],
+     "answer": "D",
+     "explanation": "From the tallest to the shortest the order is D, C, B, E, F, A. 1 persons come after F in height order, so 1 are shorter."
+    },
+    {
+     "text": "In the number '8223865', how many pairs of digits have the same number of digits between them in the number as they have between them in the series 1 2 3 4 5 6 7 8 9 (counted in either direction)?",
+     "options": [
+      "Four",
+      "One",
+      "Two",
+      "Three",
+      "More than four"
+     ],
+     "answer": "D",
+     "explanation": "A pair counts when the distance between its two places in the number equals the difference between the two digits. The pairs are: 2 and 6 (places 2 and 6: 3 digits between them in the number and 3 in the series); 2 and 3 (places 3 and 4: 0 digits between them in the number and 0 in the series); 6 and 5 (places 6 and 7: 0 digits between them in the number and 0 in the series). That makes 3 pairs."
+    },
+    {
+     "text": "Statements: K ≥ Q ≥ S = P ≤ Y; J > F ≤ X < Q ≤ U. Conclusions: I. F ≥ U  II. S ≥ J. Study the conclusions based on the statements and select the appropriate answer.",
+     "options": [
+      "If only conclusion I is true",
+      "If only conclusion II is true",
+      "If either conclusion I or II is true",
+      "If neither conclusion I nor II is true",
+      "If both conclusions I and II are true"
+     ],
+     "answer": "D",
+     "explanation": "Conclusion I (F ≥ U): U ≥ Q > X ≥ F, so U > F. It is false. Conclusion II (S ≥ J): the statements do not link these two letters, so nothing can be said. It is not certain."
+    },
+    {
+     "text": "Statements: A > N ≤ J ≤ B = Y; U > P > E ≥ A. Conclusions: I. U > E  II. B > E. Study the conclusions based on the statements and select the appropriate answer.",
+     "options": [
+      "If only conclusion I is true",
+      "If only conclusion II is true",
+      "If either conclusion I or II is true",
+      "If neither conclusion I nor II is true",
+      "If both conclusions I and II are true"
+     ],
+     "answer": "A",
+     "explanation": "Conclusion I (U > E): U > P > E, so U > E. It is true. Conclusion II (B > E): the statements do not link these two letters, so nothing can be said. It is not certain."
+    },
+    {
+     "text": "Statements: P > O > K ≥ M; L > M > F < N < A. Conclusions: I. A > O  II. A ≤ O. Study the conclusions based on the statements and select the appropriate answer.",
+     "options": [
+      "If only conclusion I is true",
+      "If only conclusion II is true",
+      "If either conclusion I or II is true",
+      "If neither conclusion I nor II is true",
+      "If both conclusions I and II are true"
+     ],
+     "answer": "C",
+     "explanation": "Conclusion I (A > O): the statements do not link these two letters, so nothing can be said. It is not certain. Conclusion II (A ≤ O): the statements do not link these two letters, so nothing can be said. It is not certain. Neither is certain, but they are exact opposites, so one of them must be true: either I or II is true."
+    },
+    {
+     "text": "Nine boxes A, B, C, D, E, F, G, H and I are placed one above another in a stack but not in the same order as given. Box C is placed immediately below box E. Box I is placed two boxes below box A. Box A is placed immediately below box C. Box D is placed four boxes above box G. Two boxes are placed between box D and box F. Box C is placed four boxes below box B.\n\nWhich of the following boxes is placed just below box B?",
+     "options": [
+      "Box I",
+      "Box H",
+      "Box F",
+      "Box G",
+      "Box D"
+     ],
+     "answer": "B",
+     "explanation": "From the top the order is F, B, H, D, E, C, A, G, I. The box just below B is H."
+    },
+    {
+     "text": "Nine boxes A, B, C, D, E, F, G, H and I are placed one above another in a stack but not in the same order as given. Box C is placed immediately below box E. Box I is placed two boxes below box A. Box A is placed immediately below box C. Box D is placed four boxes above box G. Two boxes are placed between box D and box F. Box C is placed four boxes below box B.\n\nHow many boxes are placed between box G and box H?",
+     "options": [
+      "Five",
+      "Seven",
+      "Two",
+      "Six",
+      "Four"
+     ],
+     "answer": "E",
+     "explanation": "From the top the order is F, B, H, D, E, C, A, G, I. Box G and box H are 5 places apart, so 4 boxes are between them."
+    },
+    {
+     "text": "Nine boxes A, B, C, D, E, F, G, H and I are placed one above another in a stack but not in the same order as given. Box C is placed immediately below box E. Box I is placed two boxes below box A. Box A is placed immediately below box C. Box D is placed four boxes above box G. Two boxes are placed between box D and box F. Box C is placed four boxes below box B.\n\nWhat is the position of box I with respect to box D?",
+     "options": [
+      "Three boxes above",
+      "Five boxes below",
+      "Four boxes above",
+      "Five boxes above",
+      "Four boxes below"
+     ],
+     "answer": "B",
+     "explanation": "From the top the order is F, B, H, D, E, C, A, G, I. Box I is five boxes below box D."
+    },
+    {
+     "text": "Nine boxes A, B, C, D, E, F, G, H and I are placed one above another in a stack but not in the same order as given. Box C is placed immediately below box E. Box I is placed two boxes below box A. Box A is placed immediately below box C. Box D is placed four boxes above box G. Two boxes are placed between box D and box F. Box C is placed four boxes below box B.\n\nIf all the boxes are arranged in alphabetical order from top to bottom, how many boxes will remain unchanged at their position?",
+     "options": [
+      "Four",
+      "Three",
+      "Two",
+      "None",
+      "Five"
+     ],
+     "answer": "A",
+     "explanation": "From the top the order is F, B, H, D, E, C, A, G, I. In alphabetical order box A is first, B second, and so on. Boxes already in their alphabetical place: B, D, E, I."
+    },
+    {
+     "text": "Nine boxes A, B, C, D, E, F, G, H and I are placed one above another in a stack but not in the same order as given. Box C is placed immediately below box E. Box I is placed two boxes below box A. Box A is placed immediately below box C. Box D is placed four boxes above box G. Two boxes are placed between box D and box F. Box C is placed four boxes below box B.\n\nWhich of the following boxes is placed third from the bottom?",
+     "options": [
+      "Box B",
+      "Box A",
+      "Box H",
+      "Box E",
+      "Box G"
+     ],
+     "answer": "B",
+     "explanation": "From the top the order is F, B, H, D, E, C, A, G, I. Counting 3 places from the bottom gives box A."
+    },
+    {
+     "text": "Seven persons C, D, E, F, G, H and I have different designations: CEO, COO, AM, GM, AGM, Manager and Clerk, from the most senior to the most junior. They also like different items: fruit, paper, color, toy, coin, rubber and brush. The statements are not in the order of the persons or items listed. I likes coin. E is immediately senior to the one who likes fruit. F is immediately senior to the one who likes paper. G is two designations senior to the one who likes fruit. Two persons are designated between D and the one who likes brush. H is five designations junior to the one who likes rubber. C is four designations senior to F. Two persons are designated between the one who likes toy and the one who likes rubber.\n\nWhat is the designation of H?",
+     "options": [
+      "Clerk",
+      "AGM",
+      "COO",
+      "CEO",
+      "AM"
+     ],
+     "answer": "A",
+     "explanation": "Using all the statements there is only one arrangement. From the most senior to the most junior it is: CEO D (color), COO C (rubber), AM I (coin), GM G (brush), AGM E (toy), Manager F (fruit), Clerk H (paper). H is the Clerk."
+    },
+    {
+     "text": "Seven persons C, D, E, F, G, H and I have different designations: CEO, COO, AM, GM, AGM, Manager and Clerk, from the most senior to the most junior. They also like different items: fruit, paper, color, toy, coin, rubber and brush. The statements are not in the order of the persons or items listed. I likes coin. E is immediately senior to the one who likes fruit. F is immediately senior to the one who likes paper. G is two designations senior to the one who likes fruit. Two persons are designated between D and the one who likes brush. H is five designations junior to the one who likes rubber. C is four designations senior to F. Two persons are designated between the one who likes toy and the one who likes rubber.\n\nThe one who is Clerk likes which item?",
+     "options": [
+      "coin",
+      "paper",
+      "toy",
+      "fruit",
+      "brush"
+     ],
+     "answer": "B",
+     "explanation": "Using all the statements there is only one arrangement. From the most senior to the most junior it is: CEO D (color), COO C (rubber), AM I (coin), GM G (brush), AGM E (toy), Manager F (fruit), Clerk H (paper). The Clerk is H, who likes paper."
+    },
+    {
+     "text": "Seven persons C, D, E, F, G, H and I have different designations: CEO, COO, AM, GM, AGM, Manager and Clerk, from the most senior to the most junior. They also like different items: fruit, paper, color, toy, coin, rubber and brush. The statements are not in the order of the persons or items listed. I likes coin. E is immediately senior to the one who likes fruit. F is immediately senior to the one who likes paper. G is two designations senior to the one who likes fruit. Two persons are designated between D and the one who likes brush. H is five designations junior to the one who likes rubber. C is four designations senior to F. Two persons are designated between the one who likes toy and the one who likes rubber.\n\nWhich of the following combinations is correct?",
+     "options": [
+      "Clerk - rubber",
+      "AGM - I",
+      "E - rubber",
+      "GM - F",
+      "G - brush"
+     ],
+     "answer": "E",
+     "explanation": "Using all the statements there is only one arrangement. From the most senior to the most junior it is: CEO D (color), COO C (rubber), AM I (coin), GM G (brush), AGM E (toy), Manager F (fruit), Clerk H (paper). Checking each option against the arrangement, only G - brush is true."
+    },
+    {
+     "text": "Seven persons C, D, E, F, G, H and I have different designations: CEO, COO, AM, GM, AGM, Manager and Clerk, from the most senior to the most junior. They also like different items: fruit, paper, color, toy, coin, rubber and brush. The statements are not in the order of the persons or items listed. I likes coin. E is immediately senior to the one who likes fruit. F is immediately senior to the one who likes paper. G is two designations senior to the one who likes fruit. Two persons are designated between D and the one who likes brush. H is five designations junior to the one who likes rubber. C is four designations senior to F. Two persons are designated between the one who likes toy and the one who likes rubber.\n\nWho among the following is three designations senior to the one who likes paper?",
+     "options": [
+      "F",
+      "G",
+      "E",
+      "D",
+      "I"
+     ],
+     "answer": "B",
+     "explanation": "Using all the statements there is only one arrangement. From the most senior to the most junior it is: CEO D (color), COO C (rubber), AM I (coin), GM G (brush), AGM E (toy), Manager F (fruit), Clerk H (paper). The one who likes paper is the Clerk. The person 3 places above is G (GM)."
+    },
+    {
+     "text": "Seven persons C, D, E, F, G, H and I have different designations: CEO, COO, AM, GM, AGM, Manager and Clerk, from the most senior to the most junior. They also like different items: fruit, paper, color, toy, coin, rubber and brush. The statements are not in the order of the persons or items listed. I likes coin. E is immediately senior to the one who likes fruit. F is immediately senior to the one who likes paper. G is two designations senior to the one who likes fruit. Two persons are designated between D and the one who likes brush. H is five designations junior to the one who likes rubber. C is four designations senior to F. Two persons are designated between the one who likes toy and the one who likes rubber.\n\nHow many persons are designated senior to F?",
+     "options": [
+      "Six",
+      "None",
+      "One",
+      "Three",
+      "Five"
+     ],
+     "answer": "E",
+     "explanation": "Using all the statements there is only one arrangement. From the most senior to the most junior it is: CEO D (color), COO C (rubber), AM I (coin), GM G (brush), AGM E (toy), Manager F (fruit), Clerk H (paper). F is the Manager, so 5 persons are senior."
+    },
+    {
+     "text": "A person starts walking from his office and walks 6 m in the south direction and reaches point P. From point P, he takes a left turn and walks 10 m to reach point Q. From point Q, he takes a right turn and walks 7 m to reach point R. From point R, he takes a right turn and walks 8 m to reach point S.\n\nWhat is the direction of point S with respect to the office?",
+     "options": [
+      "North",
+      "North-west",
+      "South",
+      "South-east",
+      "North-east"
+     ],
+     "answer": "D",
+     "explanation": "Take the office as (0, 0), east as the x direction and north as the y direction. The points are office (0, 0), P (0, -6), Q (10, -6), R (10, -13), S (2, -13). Point S is 2 m east and 13 m south of the office, so it is to the south-east."
+    },
+    {
+     "text": "A person starts walking from his office and walks 6 m in the south direction and reaches point P. From point P, he takes a left turn and walks 10 m to reach point Q. From point Q, he takes a right turn and walks 7 m to reach point R. From point R, he takes a right turn and walks 8 m to reach point S.\n\nIf point G is 19 m west of point S, then what is the shortest distance between point R and point G?",
+     "options": [
+      "27 m",
+      "31 m",
+      "25 m",
+      "29 m",
+      "30 m"
+     ],
+     "answer": "A",
+     "explanation": "Take the office as (0, 0), east as the x direction and north as the y direction. The points are office (0, 0), P (0, -6), Q (10, -6), R (10, -13), S (2, -13). Point G is 19 m west of point S, so G is at (-17, -13). From point R the straight-line gap is 27 m across and 0 m up or down, so the distance is the square root of (27^2 + 0^2) = 27 m."
+    },
+    {
+     "text": "A person starts walking from his office and walks 6 m in the south direction and reaches point P. From point P, he takes a left turn and walks 10 m to reach point Q. From point Q, he takes a right turn and walks 7 m to reach point R. From point R, he takes a right turn and walks 8 m to reach point S.\n\nIf the office is 14 m west of point M, then in which direction is point Q with respect to point M?",
+     "options": [
+      "North",
+      "South-west",
+      "South",
+      "East",
+      "South-east"
+     ],
+     "answer": "B",
+     "explanation": "Take the office as (0, 0), east as the x direction and north as the y direction. The points are office (0, 0), P (0, -6), Q (10, -6), R (10, -13), S (2, -13). The office is 14 m west of M, so M is at (14, 0). Point Q is at (10, -6), which is -4 across and -6 up from M, so it is to the south-west of M."
+    },
+    {
+     "text": "Statements: Some walls are trees. Some walls are clocks.  Conclusions: I. All walls are clocks.  II. Some walls are not clocks.  Take the statements to be true even if they disagree with commonly known facts, and decide which conclusions follow.",
+     "options": [
+      "If only conclusion I follows",
+      "If only conclusion II follows",
+      "If either conclusion I or II follows",
+      "If neither conclusion I nor II follows",
+      "If both conclusions I and II follow"
+     ],
+     "answer": "C",
+     "explanation": "Conclusion I (All walls are clocks) does not follow: it can be false, for example if there are some things that are trees, walls, not clocks; some things that are not trees, walls, clocks. Conclusion II (Some walls are not clocks) does not follow: it can be false, for example if there are some things that are trees, walls, clocks. Neither is certain, but exactly one of them is true in every arrangement, so either I or II follows."
+    },
+    {
+     "text": "Statements: Only a few rivers are boats. Only a few roads are boats. Only a few roads are chairs.  Conclusions: I. All boats are chairs.  II. Some boats are not rivers.  Take the statements to be true even if they disagree with commonly known facts, and decide which conclusions follow.",
+     "options": [
+      "If only conclusion I follows",
+      "If only conclusion II follows",
+      "If either conclusion I or II follows",
+      "If neither conclusion I nor II follows",
+      "If both conclusions I and II follow"
+     ],
+     "answer": "D",
+     "explanation": "Conclusion I (All boats are chairs) does not follow: it can be false, for example if there are some things that are rivers, boats, roads, not chairs; some things that are rivers, not boats, roads, chairs. Conclusion II (Some boats are not rivers) does not follow: it can be false, for example if there are some things that are rivers, boats, roads, not chairs; some things that are rivers, not boats, roads, chairs."
+    },
+    {
+     "text": "Statements: Some chairs are nests. Only a few boats are nests. No boats are doors.  Conclusions: I. All chairs being doors is a possibility.  II. Some chairs being boats is a possibility.  Take the statements to be true even if they disagree with commonly known facts, and decide which conclusions follow.",
+     "options": [
+      "If only conclusion I follows",
+      "If only conclusion II follows",
+      "If either conclusion I or II follows",
+      "If neither conclusion I nor II follows",
+      "If both conclusions I and II follow"
+     ],
+     "answer": "E",
+     "explanation": "Conclusion I (All chairs being doors is a possibility) follows: it is possible, for example if there are some things that are not chairs, not nests, boats, not doors; some things that are not chairs, nests, boats, not doors; some things that are chairs, nests, not boats, doors. Conclusion II (Some chairs being boats is a possibility) follows: it is possible, for example if there are some things that are not chairs, not nests, boats, not doors; some things that are chairs, nests, boats, not doors; some things that are not chairs, not nests, not boats, doors."
+    },
+    {
+     "text": "Statements: Some kites are tables. Some nests are not tables. Only a few kites are nests.  Conclusions: I. No tables are kites.  II. Some kites being tables is a possibility.  Take the statements to be true even if they disagree with commonly known facts, and decide which conclusions follow.",
+     "options": [
+      "If only conclusion I follows",
+      "If only conclusion II follows",
+      "If either conclusion I or II follows",
+      "If neither conclusion I nor II follows",
+      "If both conclusions I and II follow"
+     ],
+     "answer": "B",
+     "explanation": "Conclusion I (No tables are kites) does not follow: it can be false, for example if there are some things that are kites, tables, not nests; some things that are kites, not tables, nests. Conclusion II (Some kites being tables is a possibility) follows: it is possible, for example if there are some things that are kites, tables, not nests; some things that are kites, not tables, nests."
+    },
+    {
+     "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the sister of U. N is the niece of P. J is the daughter of F. A is the sister of P. U is the grandmother of N. P is the son of F.\n\nHow is N related to F?",
+     "options": [
+      "Granddaughter",
+      "Cousin",
+      "Sister-in-law",
+      "Niece",
+      "Grandson"
+     ],
+     "answer": "A",
+     "explanation": "The family is: U (female) and F (male) are married, and their children are A (female), P (male), J (female). A (female) and S (male) are married, and their child is N (female). T (female) is the sister of U (female). So N is the granddaughter of F."
+    },
+    {
+     "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the sister of U. N is the niece of P. J is the daughter of F. A is the sister of P. U is the grandmother of N. P is the son of F.\n\nHow is U related to S?",
+     "options": [
+      "Aunt",
+      "Grandson",
+      "Father-in-law",
+      "Wife",
+      "Mother-in-law"
+     ],
+     "answer": "E",
+     "explanation": "The family is: U (female) and F (male) are married, and their children are A (female), P (male), J (female). A (female) and S (male) are married, and their child is N (female). T (female) is the sister of U (female). So U is the mother-in-law of S."
+    },
+    {
+     "text": "There are eight members in a three-generation family. No single parent is there in the family. T is the sister of U. N is the niece of P. J is the daughter of F. A is the sister of P. U is the grandmother of N. P is the son of F.\n\nHow is F related to T?",
+     "options": [
+      "Sister-in-law",
+      "Mother-in-law",
+      "Brother",
+      "Brother-in-law",
+      "Granddaughter"
+     ],
+     "answer": "D",
+     "explanation": "The family is: U (female) and F (male) are married, and their children are A (female), P (male), J (female). A (female) and S (male) are married, and their child is N (female). T (female) is the sister of U (female). So F is the brother-in-law of T."
+    },
+    {
+     "text": "Find the odd one out.",
+     "options": [
+      "STV",
+      "NOS",
+      "EFH",
+      "TUW",
+      "GHJ"
+     ],
+     "answer": "B",
+     "explanation": "In every group except NOS the letters move 1 place and then 2 places. In NOS they move 1 and then 4, so NOS is the odd one out."
+    },
+    {
+     "text": "In the number '381493639', every digit in an odd place (counting from the left) is decreased by 1 and every digit in an even place is increased by 1. In the new number formed, which digits appear only once?",
+     "options": [
+      "5 and 8",
+      "0, 4 and 9",
+      "4, 5 and 8",
+      "2",
+      "0, 2 and 9"
+     ],
+     "answer": "E",
+     "explanation": "Odd places go down by 1 and even places go up by 1, so 381493639 becomes 290584548. Counting the digits: 0 appears 1 time, 2 appears 1 time, 4 appears 2 times, 5 appears 2 times, 8 appears 2 times, 9 appears 1 time. Only 0, 2 and 9 appear once."
+    },
+    {
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a circular table, but not in the same order as given. Some of them face inside (towards the centre) and some face outside. H sits second to the left of C. A and B face the same direction. D sits third to the right of E. D sits third to the right of A. A sits third to the left of H. Exactly two persons face outside. G sits third to the right of B.\n\nWhat is the position of D with respect to A?",
+     "options": [
+      "Second to the left",
+      "Third to the right",
+      "Immediate right",
+      "Immediate left",
+      "Third to the left"
+     ],
+     "answer": "B",
+     "explanation": "Going clockwise from A, the seats hold A (faces inside), C (faces inside), E (faces outside), H (faces outside), G (faces inside), D (faces inside), F (faces inside), B (faces inside). A person who faces inside has the left hand on the clockwise side, and one who faces outside has it on the anticlockwise side. A faces inside, and D sits third to the right of A."
+    },
+    {
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a circular table, but not in the same order as given. Some of them face inside (towards the centre) and some face outside. H sits second to the left of C. A and B face the same direction. D sits third to the right of E. D sits third to the right of A. A sits third to the left of H. Exactly two persons face outside. G sits third to the right of B.\n\nFour of the following five persons are alike in a certain manner and form a group. Who among the following does not belong to the group?",
+     "options": [
+      "A",
+      "E",
+      "F",
+      "B",
+      "G"
+     ],
+     "answer": "B",
+     "explanation": "Going clockwise from A, the seats hold A (faces inside), C (faces inside), E (faces outside), H (faces outside), G (faces inside), D (faces inside), F (faces inside), B (faces inside). A person who faces inside has the left hand on the clockwise side, and one who faces outside has it on the anticlockwise side. E faces outside, while A, B, F, G all face inside."
+    },
+    {
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a circular table, but not in the same order as given. Some of them face inside (towards the centre) and some face outside. H sits second to the left of C. A and B face the same direction. D sits third to the right of E. D sits third to the right of A. A sits third to the left of H. Exactly two persons face outside. G sits third to the right of B.\n\nHow many persons sit between H and C when counted from the left of C?",
+     "options": [
+      "Six",
+      "None",
+      "Two",
+      "Four",
+      "One"
+     ],
+     "answer": "E",
+     "explanation": "Going clockwise from A, the seats hold A (faces inside), C (faces inside), E (faces outside), H (faces outside), G (faces inside), D (faces inside), F (faces inside), B (faces inside). A person who faces inside has the left hand on the clockwise side, and one who faces outside has it on the anticlockwise side. C faces inside, so the left of C is the clockwise side. Counting from there, 1 persons come before H."
+    },
+    {
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a circular table, but not in the same order as given. Some of them face inside (towards the centre) and some face outside. H sits second to the left of C. A and B face the same direction. D sits third to the right of E. D sits third to the right of A. A sits third to the left of H. Exactly two persons face outside. G sits third to the right of B.\n\nWho sits immediate right of E?",
+     "options": [
+      "H",
+      "C",
+      "G",
+      "A",
+      "F"
+     ],
+     "answer": "A",
+     "explanation": "Going clockwise from A, the seats hold A (faces inside), C (faces inside), E (faces outside), H (faces outside), G (faces inside), D (faces inside), F (faces inside), B (faces inside). A person who faces inside has the left hand on the clockwise side, and one who faces outside has it on the anticlockwise side. E faces outside, so right of E is H."
+    },
+    {
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a circular table, but not in the same order as given. Some of them face inside (towards the centre) and some face outside. H sits second to the left of C. A and B face the same direction. D sits third to the right of E. D sits third to the right of A. A sits third to the left of H. Exactly two persons face outside. G sits third to the right of B.\n\nWhich of the following statements is correct?",
+     "options": [
+      "B and E sit adjacent to each other",
+      "F and C sit adjacent to each other",
+      "G and B sit adjacent to each other",
+      "A and B face the same direction",
+      "D and E sit adjacent to each other"
+     ],
+     "answer": "D",
+     "explanation": "Going clockwise from A, the seats hold A (faces inside), C (faces inside), E (faces outside), H (faces outside), G (faces inside), D (faces inside), F (faces inside), B (faces inside). A person who faces inside has the left hand on the clockwise side, and one who faces outside has it on the anticlockwise side. Only \"A and B face the same direction\" matches the seating. Each of the other statements contradicts it."
+    },
+    {
+     "text": "If we form a four-letter meaningful word using the 2nd, 4th, 5th and 8th letters from the left end of the word 'TRIANGLE', then what would be the second letter from the left end of that meaningful word? If no meaningful word can be formed, mark the answer as X. If more than one meaningful word can be formed, mark the answer as Z.",
+     "options": [
+      "A",
+      "R",
+      "N",
+      "X",
+      "Z"
+     ],
+     "answer": "E",
+     "explanation": "The 2nd, 4th, 5th, 8th letters of TRIANGLE are R, A, N, E. Rearranged, the letters make more than one word (EARN, NEAR), so the answer is Z."
+    }
+   ]
+  },
+  {
+   "name": "Quantitative Aptitude",
+   "questions": [
+    {
+     "text": "The table shows the total number of books sold and the percentage sold to females by four shops. Shop A: total 200, 90% to females; Shop B: total 580, 55% to females; Shop C: total 660, 70% to females; Shop D: total 220, 30% to females.\n\nFind the difference between the total number of books sold to males by shops B and C together and the total number sold to females by shops D and A together.",
+     "options": [
+      "607",
+      "705",
+      "213",
+      "459",
+      "246"
+     ],
+     "answer": "C",
+     "explanation": "Males: B 261, C 198, total 459. Females: D 66, A 180, total 246. The difference is 213."
+    },
+    {
+     "text": "The table shows the total number of books sold and the percentage sold to females by four shops. Shop A: total 200, 90% to females; Shop B: total 580, 55% to females; Shop C: total 660, 70% to females; Shop D: total 220, 30% to females.\n\nThe total number of books sold to females by shop B is what percentage more than the total number sold to males by shop A?",
+     "options": [
+      "6%",
+      "94%",
+      "1555%",
+      "1595%",
+      "1495%"
+     ],
+     "answer": "E",
+     "explanation": "Females in shop B = 319. Males in shop A = 20. Percentage more = (319 - 20) / 20 x 100 = 1495%."
+    },
+    {
+     "text": "The table shows the total number of books sold and the percentage sold to females by four shops. Shop A: total 200, 90% to females; Shop B: total 580, 55% to females; Shop C: total 660, 70% to females; Shop D: total 220, 30% to females.\n\nFind the average number of books sold to males by shops A, B and D.",
+     "options": [
+      "145",
+      "435",
+      "333",
+      "188",
+      "151"
+     ],
+     "answer": "A",
+     "explanation": "Males: A 20, B 261, D 154. Their sum is 435, so the average is 435 / 3 = 145."
+    },
+    {
+     "text": "The table shows the total number of books sold and the percentage sold to females by four shops. Shop A: total 200, 90% to females; Shop B: total 580, 55% to females; Shop C: total 660, 70% to females; Shop D: total 220, 30% to females.\n\nShop D sold its books to males at 25% profit and to females at 50% profit. If the cost price of each book is Rs 20, find the overall profit earned by the shop (in Rs).",
+     "options": [
+      "660",
+      "1430",
+      "1870",
+      "770",
+      "1650"
+     ],
+     "answer": "B",
+     "explanation": "Males = 154, females = 66. Profit on males = 154 x 20 x 25% = 770. Profit on females = 66 x 20 x 50% = 660. Overall profit = 1430."
+    },
+    {
+     "text": "The table shows the total number of books sold and the percentage sold to females by four shops. Shop A: total 200, 90% to females; Shop B: total 580, 55% to females; Shop C: total 660, 70% to females; Shop D: total 220, 30% to females.\n\nThe total number of books sold by shop E is 50% more than that of shop A. If shop E sold 50% of its books to females, find the number sold to females by shop E.",
+     "options": [
+      "300",
+      "100",
+      "150",
+      "156",
+      "50"
+     ],
+     "answer": "C",
+     "explanation": "Shop A sold 200. Shop E sold 50% more, which is 300. Females = 50% of 300 = 150."
+    },
+    {
+     "text": "Find the missing number in the following number series. 3, 4, 12, 45, 196, ?",
+     "options": [
+      "854",
+      "1005",
+      "347",
+      "1006",
+      "1015"
+     ],
+     "answer": "B",
+     "explanation": "Each term is the previous term multiplied by k and then k squared is added, for k = 1, 2, 3, 4, 5. So the missing number is 1005. The complete series is 3, 4, 12, 45, 196, 1005."
+    },
+    {
+     "text": "Find the missing number in the following number series. 7, 26, 102, 406, 1622, ?",
+     "options": [
+      "6487",
+      "6496",
+      "2838",
+      "6480",
+      "6486"
+     ],
+     "answer": "E",
+     "explanation": "Each term is 4 times the previous term minus 2. So the missing number is 6486. The complete series is 7, 26, 102, 406, 1622, 6486."
+    },
+    {
+     "text": "Find the missing number in the following number series. 34, ?, 64, 83, 106, 135",
+     "options": [
+      "57",
+      "46",
+      "47",
+      "49",
+      "48"
+     ],
+     "answer": "C",
+     "explanation": "The differences are consecutive prime numbers: 13, 17, 19, 23, 29. So the missing number is 47. The complete series is 34, 47, 64, 83, 106, 135."
+    },
+    {
+     "text": "Find the missing number in the following number series. 188, ?, 176, 185, 164, 173",
+     "options": [
+      "198",
+      "197",
+      "207",
+      "196",
+      "182"
+     ],
+     "answer": "B",
+     "explanation": "Two series alternate. The 1st, 3rd and 5th terms fall by 12 each time, and the 2nd, 4th and 6th terms fall by 12 each time. So the missing number is 197. The complete series is 188, 197, 176, 185, 164, 173."
+    },
+    {
+     "text": "Find the missing number in the following number series. 5, ?, 96, 221, 437, 780",
+     "options": [
+      "31",
+      "42",
+      "51",
+      "33",
+      "32"
+     ],
+     "answer": "E",
+     "explanation": "The differences are the cubes of 3, 4, 5, 6, 7 (27, 64, 125, 216, 343). So the missing number is 32. The complete series is 5, 32, 96, 221, 437, 780."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? 45.04% of 879.95 - 9.95% of 299.94 = ? + 3/4 of 47.97",
+     "options": [
+      "330",
+      "366",
+      "340",
+      "390",
+      "402"
+     ],
+     "answer": "A",
+     "explanation": "Round each number: 45% of 880 = 396, 10% of 300 = 30, 3/4 of 48 = 36. So ? = 396 - 30 - 36 = 330."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? ? + 370.02 - 229.95 = (15.02)² + 29.98% of 80.09",
+     "options": [
+      "113",
+      "119",
+      "61",
+      "389",
+      "109"
+     ],
+     "answer": "E",
+     "explanation": "Round: (15)² = 225 and 30% of 80 = 24. So ? = 225 + 24 - 370 + 230 = 109."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? √2915.99 + (11.01)² = 7 × (?)²",
+     "options": [
+      "5",
+      "4",
+      "13",
+      "6",
+      "25"
+     ],
+     "answer": "A",
+     "explanation": "Round: √2916 = 54 and (11)² = 121, so the left side is 175. Then (?)² = 175 / 7 = 25 and ? = 5."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? 30.05% of 1159.93 - 14.98% of 900.08 + 1.99 × 38.01 = (?)²",
+     "options": [
+      "289",
+      "17",
+      "24",
+      "16",
+      "18"
+     ],
+     "answer": "B",
+     "explanation": "Round: 30% of 1160 = 348, 15% of 900 = 135 and 2 × 38 = 76. The left side is 348 - 135 + 76 = 289, so (?)² = 289 and ? = 17."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? 1617.05 / ? = ∛342.99 - 36.01 × 10.99 + 619.98",
+     "options": [
+      "6",
+      "9",
+      "8",
+      "7",
+      "2"
+     ],
+     "answer": "D",
+     "explanation": "Round: ∛343 = 7 and 36 × 11 = 396. The right side is 7 - 396 + 620 = 231. So ? = 1617 / 231 = 7."
+    },
+    {
+     "text": "What approximate value should come in place of the question mark (?) in the following question? ?/6 + 219.99 + 139.98 = 459.97 + 177.02 - 180.05",
+     "options": [
+      "576",
+      "97",
+      "582",
+      "594",
+      "588"
+     ],
+     "answer": "C",
+     "explanation": "Round: the left side has 220 + 140 = 360 and the right side is 460 + 177 - 180 = 457. So ?/6 = 457 - 360 = 97 and ? = 6 × 97 = 582."
+    },
+    {
+     "text": "The speed of a boat in still water is 6.6 km/hr and the ratio of downstream to upstream speed of the boat is 2:1, respectively. Find the time taken by the boat to cover 88 km downstream (in hours).",
+     "options": [
+      "12",
+      "20",
+      "10",
+      "8",
+      "13"
+     ],
+     "answer": "C",
+     "explanation": "Let the stream speed be s km/hr. Then (6.6 + s) : (6.6 - s) = 2:1, so s = 6.6 x (2 - 1) / (2 + 1) = 2.2. Downstream speed = 8.8 km/hr and upstream speed = 4.4 km/hr. Time = 88 / 8.8 = 10 hours."
+    },
+    {
+     "text": "A and B together can complete a work in 36 days, and B alone can complete the same work in 63 days. If 75% of the work is completed by A in (X + 11) days, then find X.",
+     "options": [
+      "84",
+      "11",
+      "63",
+      "52",
+      "54"
+     ],
+     "answer": "D",
+     "explanation": "A's one-day work = 1/36 - 1/63 = 1/84, so A alone needs 84 days. 75% of the work takes A 84 x 75/100 = 63 days. So X + 11 = 63 and X = 52."
+    },
+    {
+     "text": "The ratio of the cost price to the selling price of an article is 9:10. The marked price of the article is Rs 6700, and it is sold after allowing a discount of 50%. Find the profit (in Rs).",
+     "options": [
+      "348",
+      "3350",
+      "3015",
+      "369",
+      "335"
+     ],
+     "answer": "E",
+     "explanation": "Selling price = 6700 x (100 - 50)/100 = 3350. Cost price : selling price = 9:10, so the cost price = 3350 x 9/10 = 3015. Profit = 3350 - 3015 = 335."
+    },
+    {
+     "text": "The age of Akash 2 years hence will be one-third of the present age of Ayush, and the present age of Akash is 50% less than the present age of Adarsh. If Adarsh is 22 years younger than Ayush, find the age of Akash 6 years ago.",
+     "options": [
+      "16",
+      "10",
+      "26",
+      "22",
+      "54"
+     ],
+     "answer": "B",
+     "explanation": "Let Ayush be y years. Akash = y/3 - 2 and Adarsh = y - 22. Akash is 50% of Adarsh, so y/3 - 2 = 50/100 x (y - 22). Solving gives y = 54, so Akash is 54/3 - 2 = 16 years now, so 6 years ago he was 10 years old."
+    },
+    {
+     "text": "The length of train A is 25% more than the length of train B, and the speed of train A is 90 km/hr. Train A crosses a pole in 9 seconds, and train B, running in the same direction, overtakes train A in 81 seconds. Find the time taken by train B to cross a 150 metre long platform (in seconds).",
+     "options": [
+      "66",
+      "5",
+      "15",
+      "13",
+      "11"
+     ],
+     "answer": "E",
+     "explanation": "Speed of A = 90 x 5/18 = 25 m/s, so its length is 25 x 9 = 225 m. Length of B = 225 x 100/125 = 180 m. B overtakes A, so the relative speed = (225 + 180)/81 = 5 m/s and B's speed = 25 + 5 = 30 m/s. To cross the platform B covers 180 + 150 = 330 m, which takes 330/30 = 11 seconds."
+    },
+    {
+     "text": "I. x² + 7x - 18 = 0  II. y² + 3y - 88 = 0. Solve both equations and select the correct relation between x and y.",
+     "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "x = y or no relation can be established"
+     ],
+     "answer": "E",
+     "explanation": "I. x² + 7x - 18 = 0 gives (x + 9)(x - 2) = 0, so x = -9 or 2. II. y² + 3y - 88 = 0 gives (y - 8)(y + 11) = 0, so y = 8 or -11. The values overlap (x runs from -9 to 2, y from -11 to 8), so no single relation always holds: x = y or no relation can be established."
+    },
+    {
+     "text": "I. 2x² - 25x + 77 = 0  II. y² + 12y + 35 = 0. Solve both equations and select the correct relation between x and y.",
+     "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "x = y or no relation can be established"
+     ],
+     "answer": "A",
+     "explanation": "I. 2x² - 25x + 77 = 0 gives (x - 7)(2x - 11) = 0, so x = 7 or 11/2. II. y² + 12y + 35 = 0 gives (y + 7)(y + 5) = 0, so y = -7 or -5. Every x is bigger than every y (smallest x is 11/2, largest y is -5), so x > y. This is stronger than x ≥ y, so x > y is the answer."
+    },
+    {
+     "text": "I. 3x² + 19x + 6 = 0  II. 2y² - 9y + 7 = 0. Solve both equations and select the correct relation between x and y.",
+     "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "x = y or no relation can be established"
+     ],
+     "answer": "C",
+     "explanation": "I. 3x² + 19x + 6 = 0 gives (3x + 1)(x + 6) = 0, so x = -1/3 or -6. II. 2y² - 9y + 7 = 0 gives (y - 1)(2y - 7) = 0, so y = 1 or 7/2. Every x is smaller than every y (largest x is -1/3, smallest y is 1), so x < y."
+    },
+    {
+     "text": "I. 9x² + 48x + 64 = 0  II. 3y² - 25y - 88 = 0. Solve both equations and select the correct relation between x and y.",
+     "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "x = y or no relation can be established"
+     ],
+     "answer": "D",
+     "explanation": "I. 9x² + 48x + 64 = 0 gives (3x + 8)(3x + 8) = 0, so x = -8/3 (both roots). II. 3y² - 25y - 88 = 0 gives (3y + 8)(y - 11) = 0, so y = -8/3 or 11. The largest x (-8/3) equals the smallest y (-8/3) and no x is bigger, so x ≤ y but not x < y."
+    },
+    {
+     "text": "I. x² - 4 = 0  II. y² + 6y + 8 = 0. Solve both equations and select the correct relation between x and y.",
+     "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "x = y or no relation can be established"
+     ],
+     "answer": "B",
+     "explanation": "I. x² - 4 = 0 gives (x - 2)(x + 2) = 0, so x = 2 or -2. II. y² + 6y + 8 = 0 gives (y + 2)(y + 4) = 0, so y = -2 or -4. The smallest x (-2) equals the largest y (-2) and no x is smaller, so x ≥ y but not x > y."
+    },
+    {
+     "text": "There are two halls, A and B. The total number of chairs in A is 28 and 4 of them are vacant. The number of males who occupy chairs in A is 10 more than the number of females who occupy them. The vacant chairs in B are 25% less than those in A. The ratio of males to females among the occupied chairs in B is 7:5. The total number of occupied chairs in B is 100% more than in A.\n\nFind the sum of the total number of chairs in A and B.",
+     "options": [
+      "76",
+      "83",
+      "79",
+      "72",
+      "31"
+     ],
+     "answer": "C",
+     "explanation": "Occupied in A = 28 - 4 = 24, so females = (24 - 10) / 2 = 7 and males = 17. In B: vacant = 3, occupied = 48, total = 51, males = 28, females = 20. The sum is 28 + 51 = 79."
+    },
+    {
+     "text": "There are two halls, A and B. The total number of chairs in A is 28 and 4 of them are vacant. The number of males who occupy chairs in A is 10 more than the number of females who occupy them. The vacant chairs in B are 25% less than those in A. The ratio of males to females among the occupied chairs in B is 7:5. The total number of occupied chairs in B is 100% more than in A.\n\nFind the ratio of the occupied chairs in B to the vacant chairs in both halls together.",
+     "options": [
+      "48:7",
+      "16:1",
+      "7:1",
+      "24:7",
+      "7:48"
+     ],
+     "answer": "A",
+     "explanation": "Occupied in A = 28 - 4 = 24, so females = (24 - 10) / 2 = 7 and males = 17. In B: vacant = 3, occupied = 48, total = 51, males = 28, females = 20. Occupied in B = 48. Vacant in both = 4 + 3 = 7. The ratio is 48:7 = 48:7."
+    },
+    {
+     "text": "There are two halls, A and B. The total number of chairs in A is 28 and 4 of them are vacant. The number of males who occupy chairs in A is 10 more than the number of females who occupy them. The vacant chairs in B are 25% less than those in A. The ratio of males to females among the occupied chairs in B is 7:5. The total number of occupied chairs in B is 100% more than in A.\n\nThe total number of chairs occupied by males in both halls is what percentage of the total number of occupied chairs in both?",
+     "options": [
+      "37.5%",
+      "65%",
+      "187.5%",
+      "62.5%",
+      "56.96%"
+     ],
+     "answer": "D",
+     "explanation": "Occupied in A = 28 - 4 = 24, so females = (24 - 10) / 2 = 7 and males = 17. In B: vacant = 3, occupied = 48, total = 51, males = 28, females = 20. Males in both = 45. Occupied in both = 72. 45 / 72 x 100 = 62.5%."
+    },
+    {
+     "text": "There are two halls, A and B. The total number of chairs in A is 28 and 4 of them are vacant. The number of males who occupy chairs in A is 10 more than the number of females who occupy them. The vacant chairs in B are 25% less than those in A. The ratio of males to females among the occupied chairs in B is 7:5. The total number of occupied chairs in B is 100% more than in A.\n\nFind the difference between the number of chairs occupied by males in B and by females in A.",
+     "options": [
+      "35",
+      "11",
+      "27",
+      "3",
+      "21"
+     ],
+     "answer": "E",
+     "explanation": "Occupied in A = 28 - 4 = 24, so females = (24 - 10) / 2 = 7 and males = 17. In B: vacant = 3, occupied = 48, total = 51, males = 28, females = 20. Males in B = 28, females in A = 7. The difference is 21."
+    },
+    {
+     "text": "A vessel contains milk and water in the ratio of 5:3, respectively. If 16 litres of the mixture are taken out and 2 litres of milk are added to the rest, then the ratio of milk to water becomes 2:1, respectively. Find the initial quantity of water (in litres).",
+     "options": [
+      "9",
+      "15",
+      "32",
+      "20",
+      "12"
+     ],
+     "answer": "E",
+     "explanation": "Let the initial water be w litres, so the milk is 5w/3. Taking out 16 litres removes milk and water in the ratio 5:3: 10 litres of milk and 6 litres of water. After adding 2 litres of milk, milk : water = 2:1. Solving gives w = 12. Check: milk = 20, after taking out = 10, after adding = 12; water left = 6; 12:6 = 2:1."
+    },
+    {
+     "text": "A man invested a sum of money in simple interest at 12% per annum for two years and received interest of Rs 900. If he invests Rs 1000 more than the first sum in compound interest at the same rate for the same period, find the compound interest he receives (in Rs).",
+     "options": [
+      "1208.4",
+      "954",
+      "1154.4",
+      "1308.4",
+      "1140"
+     ],
+     "answer": "A",
+     "explanation": "Simple interest for two years at 12% is 2 x 12 = 24% of the sum, so the first sum = 900 x 100/24 = 3750. The new sum = 3750 + 1000 = 4750. Compound interest for two years = 4750 x ((1 + 12/100)^2 - 1) = 4750 x 0.2544 = 1208.4."
+    },
+    {
+     "text": "A started a business with an investment of Rs 4500. After a few months, B joined the partnership with an investment of Rs 5000. At the end of the year, the total profit was Rs 4700, out of which B's share was Rs 2000. Find the number of months for which B invested his money in the business.",
+     "options": [
+      "10",
+      "7",
+      "4",
+      "8",
+      "12"
+     ],
+     "answer": "D",
+     "explanation": "A's share = 4700 - 2000 = 2700. Profit is shared in the ratio of investment x time: 4500 x 12 : 5000 x t = 2700 : 2000. So t = 4500 x 12 x 2000 / (5000 x 2700) = 8 months."
+    },
+    {
+     "text": "The speed of a boat in still water is 12.8 km/hr and the ratio of downstream to upstream speed of the boat is 5:3, respectively. Find the time taken by the boat to cover 64 km downstream (in hours).",
+     "options": [
+      "5",
+      "8",
+      "6",
+      "4",
+      "7"
+     ],
+     "answer": "D",
+     "explanation": "Let the stream speed be s km/hr. Then (12.8 + s) : (12.8 - s) = 5:3, so s = 12.8 x (5 - 3) / (5 + 3) = 3.2. Downstream speed = 16 km/hr and upstream speed = 9.6 km/hr. Time = 64 / 16 = 4 hours."
+    },
+    {
+     "text": "A and B together can complete a work in 6 days, and B alone can complete the same work in 24 days. If 75% of the work is completed by A in (X + 2) days, then find X.",
+     "options": [
+      "6",
+      "4",
+      "2",
+      "8",
+      "1"
+     ],
+     "answer": "B",
+     "explanation": "A's one-day work = 1/6 - 1/24 = 1/8, so A alone needs 8 days. 75% of the work takes A 8 x 75/100 = 6 days. So X + 2 = 6 and X = 4."
+    },
+    {
+     "text": "The first pie chart shows the share of the 1600 students of four colleges: college A 24%, college B 19%, college C 25%, college D 32%. The second pie chart shows the number of females in these colleges (770 in all): college A 210, college B X, college C 120, college D 300, where X is the number of females in college B.\n\nFind the average number of males in colleges A, C and D.",
+     "options": [
+      "333",
+      "666",
+      "222",
+      "210",
+      "432"
+     ],
+     "answer": "C",
+     "explanation": "Total students: A 384, B 304, C 400, D 512. X = 770 - 210 - 120 - 300 = 140. Males: A 174, B 164, C 280, D 212. Males in A, C and D: 174 + 280 + 212 = 666, so the average is 666 / 3 = 222."
+    },
+    {
+     "text": "The first pie chart shows the share of the 1600 students of four colleges: college A 24%, college B 19%, college C 25%, college D 32%. The second pie chart shows the number of females in these colleges (770 in all): college A 210, college B X, college C 120, college D 300, where X is the number of females in college B.\n\nFind the ratio of the males in colleges A and C together to the females in colleges B and C together.",
+     "options": [
+      "196:65",
+      "55:74",
+      "227:130",
+      "227:352",
+      "130:227"
+     ],
+     "answer": "C",
+     "explanation": "Total students: A 384, B 304, C 400, D 512. X = 770 - 210 - 120 - 300 = 140. Males: A 174, B 164, C 280, D 212. Males in A and C = 454. Females in B and C = 260. The ratio is 454:260 = 227:130."
+    },
+    {
+     "text": "The first pie chart shows the share of the 1600 students of four colleges: college A 24%, college B 19%, college C 25%, college D 32%. The second pie chart shows the number of females in these colleges (770 in all): college A 210, college B X, college C 120, college D 300, where X is the number of females in college B.\n\nThe total number of females in colleges B and D together is what percentage of the total number of students in college C?",
+     "options": [
+      "114.58%",
+      "94%",
+      "56.12%",
+      "90.91%",
+      "110%"
+     ],
+     "answer": "E",
+     "explanation": "Total students: A 384, B 304, C 400, D 512. X = 770 - 210 - 120 - 300 = 140. Males: A 174, B 164, C 280, D 212. Females in B and D = 440. Students in C = 400. 440 / 400 x 100 = 110%."
+    },
+    {
+     "text": "The first pie chart shows the share of the 1600 students of four colleges: college A 24%, college B 19%, college C 25%, college D 32%. The second pie chart shows the number of females in these colleges (770 in all): college A 210, college B X, college C 120, college D 300, where X is the number of females in college B.\n\nIn college E the total number of students is 4X, and 30% of them are females. The number of males in college E is what percentage more or less than the total number of students in college C?",
+     "options": [
+      "6%",
+      "8%",
+      "4%",
+      "98%",
+      "2%"
+     ],
+     "answer": "E",
+     "explanation": "Total students: A 384, B 304, C 400, D 512. X = 770 - 210 - 120 - 300 = 140. Males: A 174, B 164, C 280, D 212. College E has 4 x 140 = 560 students, of whom 70% are males: 392. College C has 400. The males in E are less by (8 / 400) x 100 = 2%."
+    },
+    {
+     "text": "The first pie chart shows the share of the 1600 students of four colleges: college A 24%, college B 19%, college C 25%, college D 32%. The second pie chart shows the number of females in these colleges (770 in all): college A 210, college B X, college C 120, college D 300, where X is the number of females in college B.\n\nFind the difference between the total number of students in colleges C and B together and twice the number of males in college C.",
+     "options": [
+      "560",
+      "1264",
+      "424",
+      "704",
+      "144"
+     ],
+     "answer": "E",
+     "explanation": "Total students: A 384, B 304, C 400, D 512. X = 770 - 210 - 120 - 300 = 140. Males: A 174, B 164, C 280, D 212. Students in C and B = 704. Twice the males in C = 560. The difference is 144."
+    }
+   ]
+  }
+ ]
+}
