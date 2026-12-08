@@ -106,7 +106,7 @@
   "topic": "Para jumbles",
   "difficulty": "HARD",
   "seconds": 75,
-  "text": "A. Against that loss, a city survey found that the number of women commuters had risen by a third, and many were taking up work that had been out of reach. B. Critics warned at once that the scheme would drain the transport department's finances. C. Last year the city made municipal buses free for women, hoping to widen their access to jobs and education. D. Whether such gains justify the cost is a question that the budget alone cannot answer. E. The department did lose fare revenue, as the critics had predicted.\n\nRearrange the five sentences into a meaningful paragraph. Which of the following is the correct order?",
+  "text": "A. Against that loss of fare revenue, a city survey found that the number of women commuters had risen by a third, and many were taking up work that had been out of reach. B. Critics warned at once that the scheme would drain the transport department's finances. C. Last year the city made municipal buses free for women, hoping to widen their access to jobs and education. D. Whether such gains justify the cost is a question that the budget alone cannot answer. E. The department did lose fare revenue, as the critics had predicted.\n\nRearrange the five sentences into a meaningful paragraph. Which of the following is the correct order?",
   "options": [
    "CBEAD",
    "CBAED",
@@ -115,7 +115,7 @@
    "CBEDA"
   ],
   "correctIndex": 0,
-  "explanation": "C introduces the scheme, so the scheme in B has an antecedent. E (as the critics had predicted) can only follow the critics' warning in B, and A (Against that loss) needs the loss named in E. D (such gains, the cost) refers back to the gains in A and the loss in E, so it comes last.",
+  "explanation": "C introduces the scheme, so the scheme in B has an antecedent. E (as the critics had predicted) can only follow the critics' warning in B, and A (Against that loss of fare revenue) needs the fare revenue named in E. D (such gains, the cost) refers back to the gains in A and the loss in E, so it comes last.",
   "source": "original, bank-exam style, not yet calibrated against a real paper"
  },
  {
