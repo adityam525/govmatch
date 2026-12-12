@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ClipboardList, FileText, BookOpen, Calculator, Image as ImageIcon, Keyboard } from 'lucide-react';
+import { ClipboardList, FileText, BookOpen, Calculator, Image as ImageIcon, Keyboard, BarChart3, ListChecks } from 'lucide-react';
 import Card from '@/components/ui/Card';
 
 // Full class names, so Tailwind can see them.
@@ -20,6 +20,8 @@ const cards = [
   { icon: Calculator, title: 'GATE Score Estimator', description: 'Estimate where your GATE score stands for PSU recruitment and M.Tech admission', href: '/resources/gate-calculator', tone: 'orange' },
   { icon: ImageIcon, title: 'Photo and signature resizer', description: 'Fit your photo or signature to the exact size an application form asks for', href: '/tools/photo-resizer', tone: 'pink' },
   { icon: Keyboard, title: 'Typing speed test', description: 'Check your English typing speed and accuracy, and save it to your profile', href: '/tools/typing-test', tone: 'blue' },
+  { icon: BarChart3, title: 'Your practice results', description: 'See which topics you are strong and weak in, and how fast you answer', href: '/study-zone/analytics', tone: 'violet' },
+  { icon: ListChecks, title: 'Your mistakes', description: 'Review the questions you got wrong or skipped, with explanations', href: '/study-zone/mistakes', tone: 'orange' },
 ] as const;
 
 export default function StudyZonePage() {
