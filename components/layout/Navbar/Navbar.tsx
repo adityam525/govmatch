@@ -66,23 +66,25 @@ export default function Navbar() {
         <nav className="hidden lg:flex items-center gap-6">
           <NavLink href="/">Home</NavLink>
           <NavLink href="/jobs">Jobs</NavLink>
+          <NavLink href="/study-zone">Study Zone</NavLink>
+
           {/* <NavLink href="/jobs?updates=exams">Upcoming Exams</NavLink>
           <NavLink href="/jobs?updates=admit-cards">Admit Cards</NavLink>
           <NavLink href="/jobs?updates=results">Results</NavLink> */}
-          <NavDropdown
+          {/* <NavDropdown
             label="Study Zone"
             items={[
               { label: "Mock Tests", href: "/study-zone/mock-tests" },
               { label: "Study Material", href: "/study-zone" },
             ]}
-          />
-          <NavDropdown
+          /> */}
+          {/* <NavDropdown
             label="Resources"
             items={[
               { label: "GATE Calculator", href: "/resources/gate-calculator" },
               { label: "All Resources", href: "/resources" },
             ]}
-          />
+          /> */}
           <NavLink href="/blog">Blog</NavLink>
         </nav>
 
