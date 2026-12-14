@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Shield, Search, User, Menu, X, ChevronDown } from "lucide-react";
+import { User, Menu, X, ChevronDown } from "lucide-react";
 import NavLink from "./NavLink";
 import NavDropdown from "./NavDropdown";
 import Button from "@/components/ui/Button";
 import { useAuth } from "@/features/auth/hooks";
 import PerfectMatchBadge from "@/components/layout/PerfectMatchBadge";
+import Image from "next/image";
 
 const MOBILE_LINKS = [
   { label: "Home", href: "/" },
@@ -49,20 +50,17 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
         <Link
           href="/"
-          className="flex items-center gap-2 shrink-0" aria-label="GovMatch home"
+          className="flex items-center gap-2 shrink-0"
+          aria-label="GovMatch home"
           onClick={closeMobile}
         >
-          <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-primary-600 text-white shrink-0">
-            <Shield size={20} />
-          </div>
-          <div className="hidden xs:block">
-            <p className="text-base md:text-lg font-bold text-neutral-900 leading-none">
-              GovMatch
-            </p>
-            <p className="text-3xs text-neutral-500 leading-none mt-0.5 hidden sm:block">
-              Your Career. Our Mission
-            </p>
-          </div>
+          <Image
+            src="/jobliya-logo.png"
+            alt="Jobliya - Government Job Matching Portal"
+            width={125}
+            height={40}
+            priority
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-6">

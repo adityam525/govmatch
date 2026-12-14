@@ -1,5 +1,6 @@
 import Link from "next/link";
 import DisclaimerBar from "./DisclaimerBar";
+import Image from "next/image";
 
 const footerLinks = {
   Platform: [
@@ -27,8 +28,13 @@ export default function Footer() {
     <footer className="bg-neutral-900 text-neutral-300">
       <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
         <div className="col-span-2 md:col-span-1">
-          <p className="text-white font-bold text-lg mb-2">GovMatch</p>
-          <p className="text-sm">Your Career. Our Mission.</p>
+          <Image
+            src="/jobliya-logo.png"
+            alt="Jobliya - Government Job Matching Portal"
+            width={180}
+            height={80}
+            style={{ width: "160px", height: "auto" }}
+          />
         </div>
         {Object.entries(footerLinks).map(([section, links]) => (
           <div key={section}>
