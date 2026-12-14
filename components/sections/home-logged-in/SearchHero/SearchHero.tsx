@@ -44,7 +44,7 @@ export default function SearchHero({
         {/* RIGHT: Existing illustration — unchanged */}
         <div className="relative order-1 flex min-w-0 justify-center md:justify-center lg:order-2 lg:justify-end">
           <Image
-            src="/illustrations/government-building.png"
+            src="/hero-A-match-network.svg"
             alt="Government building"
             width={700}
             height={600}
