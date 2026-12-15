@@ -355,7 +355,7 @@ export default function MyMockTestsPage() {
 
       try {
         const response = await fetch(
-          `/api/users/${encodeURIComponent(user.id)}/mock-history`,
+          `/api/users/${encodeURIComponent(user?.id)}/mock-history`,
           {
             method: "GET",
             cache: "no-store",

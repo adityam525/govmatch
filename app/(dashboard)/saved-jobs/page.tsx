@@ -157,7 +157,7 @@ export default function SavedJobsPage() {
 
       try {
         const response = await fetch(
-          `/api/users/${encodeURIComponent(user.id)}/saved-jobs`,
+          `/api/users/${encodeURIComponent(user?.id)}/saved-jobs`,
           {
             method: "GET",
             cache: "no-store",
