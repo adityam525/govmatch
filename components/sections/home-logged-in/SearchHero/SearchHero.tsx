@@ -35,7 +35,7 @@ export default function SearchHero({
           </p>
 
           {/* Keep existing search bar width and functionality */}
-          <div className="hero-search mx-auto mt-5 w-full max-w-xl lg:mx-0">
+          <div className="hero-search mx-auto mt-5 w-full max-w-2xl lg:mx-0">
             <SearchBar />
             <PopularSearchTags />
           </div>
