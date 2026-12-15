@@ -16,9 +16,9 @@ export default function SearchHero({
 }: SearchHeroProps) {
   return (
     <section className="w-full py-8 sm:py-10 lg:py-16">
-      <div className="grid w-full grid-cols-1 items-center gap-6 md:gap-8 lg:grid-cols-2">
+      <div className="grid w-full grid-cols-1 items-center gap-6 md:gap-12 lg:grid-cols-2">
         {/* LEFT: Animated gradient heading and search */}
-        <div className="hero-content order-2 mx-auto w-full max-w-xl px-4 text-center md:max-w-2xl lg:order-1 lg:mx-0 lg:max-w-none lg:px-0 lg:text-left">
+        <div className="hero-content order-2 mx-auto w-full max-w-xl px-4 text-center md:max-w-3xl lg:order-1 lg:mx-0 lg:max-w-none lg:px-0 lg:text-left">
           <h1 className="hero-heading text-2xl font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl md:text-4xl xl:text-5xl">
             {title}{" "}
             <span className="hero-highlight hero-design-gradient">
@@ -30,7 +30,7 @@ export default function SearchHero({
             </span>
           </h1>
 
-          <p className="hero-subtitle mx-auto mt-3 max-w-lg text-sm leading-6 text-neutral-600 sm:text-base sm:leading-7 md:max-w-2xl lg:mx-0 lg:max-w-none">
+          <p className="hero-subtitle mx-auto mt-3 max-w-lg text-sm leading-6 text-neutral-600 sm:text-base sm:leading-7 md:max-w-3xl lg:mx-0 lg:max-w-none">
             {subtitle}
           </p>
 
@@ -50,7 +50,7 @@ export default function SearchHero({
             height={600}
             priority
             sizes="(max-width: 640px) 75vw, (max-width: 1023px) 100vw, 50vw"
-            className="h-auto w-3/4 max-w-sm object-contain sm:w-2/3 md:w-full md:max-w-lg lg:max-w-none"
+            className="h-auto max-w-sm object-contain sm:w-full md:w-full md:max-w-2xl lg:max-w-none w-full"
           />
         </div>
       </div>
