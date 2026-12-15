@@ -39,13 +39,13 @@ export const features = [
     icon: GraduationCap,
     title: "Mock Tests",
     description:
-      "Practice with exam-specific mock tests and previous year papers.",
+      "Practice with exam-style mock tests and topic-wise question practice.",
   },
   {
     icon: BookOpen,
     title: "Study Resources",
     description:
-      "Current affairs, syllabus, books and preparation material in one place.",
+      "Practice questions, mock tests and study tools in one place.",
   },
   {
     icon: CalendarDays,
