@@ -627,6 +627,7 @@ async function createJob(job: PreparedJob) {
               ageRelaxation: p.rules.relaxationRules.length ? (p.rules.ageRelaxation as unknown as Prisma.InputJsonValue) : undefined,
               minMarksByCategory: Object.keys(p.rules.minMarksByCategory).length ? (p.rules.minMarksByCategory as unknown as Prisma.InputJsonValue) : undefined,
               typingOptions: p.rules.typingOptions.length ? (p.rules.typingOptions as unknown as Prisma.InputJsonValue) : undefined,
+              physicalRules: p.rules.physicalRules.length ? (p.rules.physicalRules as unknown as Prisma.InputJsonValue) : undefined,
             })),
           }
         : undefined,

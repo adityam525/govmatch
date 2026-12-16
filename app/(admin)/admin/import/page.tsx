@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import Card from '@/components/ui/Card';
 import Button from '@/components/ui/Button';
+import { buildExample } from '@/lib/import/example';
 
 interface RowResult {
   index: number;
@@ -17,52 +18,6 @@ interface ImportResponse {
   dryRun: boolean;
   summary: { created: number; valid: number; duplicate: number; error: number };
   results: RowResult[];
-}
-
-function buildExample(): string {
-  const day = (offset: number) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);
-  return JSON.stringify(
-    {
-      jobs: [
-        {
-          title: 'EXAMPLE Recruitment 2026 (replace every value before use)',
-          organization: 'SSC',
-          officialLink: 'https://example.com/notification',
-          advertisementNo: 'EXAMPLE-01/2026',
-          applicationMode: 'ONLINE',
-          status: 'LIVE',
-          state: 'Bihar',
-          notificationDate: day(0),
-          applicationStartDate: day(1),
-          applicationEndDate: day(30),
-          examDate: day(60),
-          howToApply: 'Replace with the real application steps.',
-          selectionProcess: ['Written Exam', 'Document Verification'],
-          fees: [
-            { category: 'General/OBC/EWS', amount: 'Rs 100' },
-            { category: 'SC/ST/PwD', amount: 'Rs 0' },
-          ],
-          links: [{ label: 'Apply Online', url: 'https://example.com/apply', type: 'APPLY_ONLINE' }],
-          importantDates: [{ label: 'Admit Card Release', date: day(55) }],
-          faqs: [{ question: 'Replace this question?', answer: 'Replace this answer.' }],
-          posts: [
-            {
-              title: 'Example Post',
-              vacancies: 10,
-              minAge: 18,
-              maxAge: 27,
-              payScale: 'Level 2',
-              employmentType: 'PERMANENT',
-              qualifications: [{ name: 'Diploma', branches: ['Civil'] }, { name: 'B.Tech / B.E', branches: ['Mechanical'] }],
-              role: 'Clerk',
-            },
-          ],
-        },
-      ],
-    },
-    null,
-    2,
-  );
 }
 
 const badge: Record<RowResult['status'], string> = {
@@ -144,6 +99,9 @@ export default function AdminImportPage() {
             <li>applicationMode: ONLINE, OFFLINE or BOTH. status: UPCOMING, LIVE, CLOSED or CANCELLED.</li>
             <li>Lists: selectionProcess (text), fees (category + amount), links (label, url, type), importantDates (label + date), faqs (question + answer).</li>
             <li>Each post needs a title and a qualification (name or slug, or a qualifications list). Optional: vacancies, minAge, maxAge, payScale, employmentType, branches (list), role.</li>
+            <li>Post rules, all optional: ageCutoffDate, relaxationRules (category, status, years or maxAge, note), genderRestriction, domicileStateCode, minExperienceYears, requiredCertifications, minDrivingYears, shorthandWpm, typingOptions, minMarksPercent, minMarksByCategory, maxQualificationLevel, pwdVacancies, pwdTypes.</li>
+            <li>Physical standards: physicalRules is a list of rows (gender, category, minHeightCm, minChestCm, note). Use the older minHeightCm and minChestCm only for a standard that applies to everyone (the chest figure counts for men only).</li>
+            <li>Per job, also: directEligibility, schedule (kind, date, optional 24-hour time in India, label) and importantDates. A branch written as NEW: Name creates that branch.</li>
             <li>A job with no posts should have directEligibility (for exams like PET/CET).</li>
             <li>Organization, state, qualification, branch and role must already exist - names or slugs both work. Unknown values are reported, never auto-created.</li>
           </ul>

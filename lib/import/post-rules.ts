@@ -2,6 +2,7 @@ import { CERT_CODES } from '../eligibility-options';
 import { DISABILITY_CODES, legacyRelaxationMap, parseRules, type RelaxationRule } from '../special-categories';
 import { parsePwdVacancies } from '../pwd-vacancies';
 import { parseCategoryMarks, parseTypingOptions, type TypingOption } from '../skill-rules';
+import { parsePhysicalRows, validatePhysical, type PhysicalRow } from '../physical-rules';
 
 export interface PostRules {
   genderRestriction: 'MALE' | 'FEMALE' | null;
@@ -21,6 +22,7 @@ export interface PostRules {
   minMarksPercent: number | null;
   minMarksByCategory: Record<string, number>;
   typingOptions: TypingOption[];
+  physicalRules: PhysicalRow[];
 }
 
 const blank = (v: unknown) => v === '' || v === null || v === undefined;
@@ -99,6 +101,8 @@ export function readPostRules(p: any): { rules: PostRules; errors: string[] } {
     errors.push('minMarksByCategory has a value that is not a percentage from 0 to 100');
   }
 
+  const phys = parsePhysicalRows(src.physicalRules);
+  for (const m of validatePhysical({ minHeightCm: height ?? null, minChestCm: chest ?? null, physicalRules: src.physicalRules })) errors.push(m);
   const rawTyping = list(src.typingOptions);
   const typing = parseTypingOptions(rawTyping);
   if (typing.length < rawTyping.length) errors.push('typingOptions entries must look like { "lang": "EN" or "HI", "wpm": 5 to 200 }');
@@ -109,7 +113,7 @@ export function readPostRules(p: any): { rules: PostRules; errors: string[] } {
       genderRestriction, minExperienceYears: exp ?? null, requiredCertifications: [...new Set(certs)], domicileStateCode: domicile,
       minHeightCm: height ?? null, minChestCm: chest ?? null, maxQualificationLevel: maxLevel ?? null, shorthandWpm: shorthand ?? null, minDrivingYears: driving ?? null, pwdVacancies: pv.value, pwdTypes: [...new Set(pwd)], relaxationRules,
       ageRelaxation: relaxationRules.length ? legacyRelaxationMap(relaxationRules) : {}, ageCutoffDate: cutoff,
-      minMarksPercent: marksBase, minMarksByCategory: byCategory, typingOptions: typing,
+      minMarksPercent: marksBase, minMarksByCategory: byCategory, typingOptions: typing, physicalRules: phys.rows,
     },
   };
 }

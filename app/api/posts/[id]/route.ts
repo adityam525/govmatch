@@ -8,7 +8,7 @@ interface Params { params: Promise<{ id: string }> }
 const RULE_KEYS = [
   'genderRestriction', 'minExperienceYears', 'requiredCertifications', 'domicileStateCode', 'minHeightCm', 'minChestCm',
   'pwdTypes', 'ageCutoffDate', 'minMarksPercent', 'minMarksByCategory', 'typingOptions', 'maxQualificationLevel',
-  'shorthandWpm', 'minDrivingYears', 'pwdVacancies', 'relaxationRules',
+  'shorthandWpm', 'minDrivingYears', 'pwdVacancies', 'relaxationRules', 'physicalRules',
 ] as const;
 
 const bad = (message: string) => NextResponse.json({ message }, { status: 400 });
@@ -51,6 +51,7 @@ export async function PATCH(request: Request, { params }: Params) {
       minMarksByCategory: json(rules.minMarksByCategory, Object.keys(rules.minMarksByCategory).length === 0),
       typingOptions: json(rules.typingOptions, rules.typingOptions.length === 0),
       relaxationRules: json(rules.relaxationRules, rules.relaxationRules.length === 0),
+      physicalRules: json(rules.physicalRules, rules.physicalRules.length === 0),
     };
     for (const k of present) ruleData[k] = pick[k];
     if (present.includes('relaxationRules')) ruleData.ageRelaxation = json(rules.ageRelaxation, rules.relaxationRules.length === 0);

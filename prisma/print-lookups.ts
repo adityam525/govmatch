@@ -9,7 +9,7 @@ async function main() {
   const [orgs, states, quals, branches, roles] = await Promise.all([
     prisma.organization.findMany({ select: { name: true, shortName: true }, orderBy: { name: 'asc' } }),
     prisma.state.findMany({ select: { name: true, code: true }, orderBy: { name: 'asc' } }),
-    prisma.qualification.findMany({ select: { id: true, name: true }, orderBy: { name: 'asc' } }),
+    prisma.qualification.findMany({ select: { id: true, name: true, level: true }, orderBy: { name: 'asc' } }),
     prisma.branch.findMany({ select: { name: true, qualificationId: true }, orderBy: { name: 'asc' } }),
     prisma.role.findMany({ select: { name: true }, orderBy: { name: 'asc' } }),
   ]);
@@ -22,7 +22,7 @@ async function main() {
   const lines = [
     'ORGANISATIONS (short name = full name)', ...orgs.map((o) => (o.shortName ? o.shortName + ' = ' + o.name : o.name)),
     '', 'STATES (name, code)', ...states.map((s) => s.name + ' (' + s.code + ')'),
-    '', 'QUALIFICATIONS AND THEIR BRANCHES', ...quals.map((q) => q.name + ': ' + (byQual.get(q.name) ?? []).join(', ')),
+    '', 'QUALIFICATIONS AND THEIR BRANCHES', ...quals.map((q) => q.name + ' [level ' + q.level + ']: ' + (byQual.get(q.name) ?? []).join(', ')),
     '', 'ROLES', ...roles.map((r) => r.name),
   ];
   const file = path.join(os.homedir(), 'Desktop', 'importer-lookups.txt');

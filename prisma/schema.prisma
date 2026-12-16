@@ -221,6 +221,7 @@ model Post {
   ageRelaxationNotes String?
   ageRelaxation      Json?
   physicalCriteria   Json?
+  physicalRules      Json?
   educationDetails   String?
   payScale           String?
 
