@@ -6,9 +6,10 @@ export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
-  const pages: MetadataRoute.Sitemap = ['', '/jobs', '/blog', '/about', '/contact', '/pricing'].map((path) => ({
+  // Static pages have no real "last changed" date, so none is given. A date that is always "now" teaches search engines to ignore the field.
+  const STATIC_PAGES = ['', '/jobs', '/blog', '/about', '/contact', '/pricing', '/study-zone', '/tools/typing-test', '/tools/photo-resizer', '/resources/gate-calculator'];
+  const pages: MetadataRoute.Sitemap = STATIC_PAGES.map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: path === '' || path === '/jobs' ? 'daily' : 'monthly',
     priority: path === '' ? 1 : path === '/jobs' ? 0.9 : 0.5,
   }));
