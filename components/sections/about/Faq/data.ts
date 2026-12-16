@@ -32,7 +32,7 @@ export const faqs = [
   {
     question: "Will GovMatch have mock tests?",
     answer:
-      "Yes. We are building a comprehensive preparation platform with mock tests, previous year papers, current affairs, and study resources.",
+      "Yes. You can already practise with mock tests and topic-wise question sets, and we are adding more study tools over time.",
   },
   {
     question: "Is my personal information secure?",

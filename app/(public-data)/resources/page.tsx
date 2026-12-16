@@ -7,6 +7,7 @@ import Card from '@/components/ui/Card';
 import Container from '@/components/layout/Container';
 import PageHeader from '@/components/layout/PageHeader';
 import EmptyState from '@/components/ui/EmptyState';
+import { enabledFeatures } from '@/lib/features';
 
 interface DocumentItem {
   id: string;
@@ -26,6 +27,8 @@ const docTypeConfig: Record<string, { icon: any; label: string; tone: string }> 
 };
 
 export default function ResourcesPage() {
+  const features = enabledFeatures(process.env.NEXT_PUBLIC_FEATURES);
+  const docsOn = features.has('previousYearPapers') || features.has('syllabus');
   const [documents, setDocuments] = useState<DocumentItem[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -39,7 +42,7 @@ export default function ResourcesPage() {
 
   return (
     <Container width="default" className="py-8">
-      <PageHeader title="Resources" subtitle="Syllabus, exam patterns, previous papers and more." />
+      <PageHeader title="Resources" subtitle={docsOn ? "Syllabus, exam patterns, previous papers and more." : "Tools to help you prepare."} />
 
       <Link href="/resources/gate-calculator" className="block">
         <Card hoverable padding="md" className="flex items-center gap-3">
@@ -52,7 +55,7 @@ export default function ResourcesPage() {
       </Link>
 
       <div className="mt-6">
-        {loading ? (
+        {!docsOn ? null : loading ? (
           <p className="py-8 text-center text-sm text-neutral-600">Loading...</p>
         ) : documents.length === 0 ? (
           <EmptyState title="No documents published yet" description="Check back soon for syllabus, exam patterns and previous papers." />
