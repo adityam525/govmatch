@@ -1,17 +1,23 @@
 name: ci
-on: [pull_request, push]
+on:
+  pull_request:
+  push:
+    branches: [main, dev, stage]
 jobs:
   checks:
     runs-on: ubuntu-latest
     env:
       DATABASE_URL: postgresql://user:pass@localhost:5432/db
       DIRECT_URL: postgresql://user:pass@localhost:5432/db
+      NEXTAUTH_URL: http://localhost:3000
+      NEXTAUTH_SECRET: ci-only-value-not-a-real-secret
+      ADMIN_PASSWORD: ci-only-value-not-a-real-secret
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update && sudo apt-get install -y wamerican
       - run: npm ci
       - run: npx prisma generate
       - run: npx tsc --noEmit
-      - run: |
-          for t in qb qb-input qb-starters qb-compose csrf calendar skills age-decimal import-rules obc; do npx tsx prisma/check-$t.ts; done
+      - run: bash prisma/check-all.sh
