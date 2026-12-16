@@ -1,9 +1,6 @@
 import Link from "next/link";
 import {
   ClipboardList,
-  FileText,
-  BookOpen,
-  Calculator,
   Image as ImageIcon,
   Keyboard,
   ArrowUpRight,
@@ -90,12 +87,16 @@ const cards = [
 ] as const;
 
 export default function StudyZonePage() {
+  // const shown = visibleItems(
+  //   cards,
+  //   enabledFeatures(process.env.NEXT_PUBLIC_FEATURES),
+  // );
   return (
     <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-8">
       {/* Hero Section */}
       <section className="relative isolate mb-9 overflow-hidden py-9  sm:py-12  lg:py-14">
         {/* Decorative background elements */}
-        <div className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full border-[35px] border-primary-100/70" />
+        <div className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full border-35 border-primary-100/70" />
         <div className="pointer-events-none absolute -bottom-28 right-44 h-64 w-64 rounded-full bg-primary-100/60 blur-3xl" />
 
         <div className="relative grid items-center gap-10 lg:grid-cols-[1.5fr_0.8fr]">

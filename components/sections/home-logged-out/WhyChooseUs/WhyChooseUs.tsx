@@ -41,7 +41,7 @@ const features = [
     tone: TONES.purple,
     title: "Complete Preparation",
     description:
-      "Practice with mock tests, previous papers and useful study resources.",
+      "Practice with mock tests and topic-wise question practice.",
     eyebrow: "PREPARE SMARTER",
   },
   {

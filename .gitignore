@@ -8,3 +8,9 @@ prisma/org-logos.csv
 exports/
 next-env.d.ts
 mobile/.expo/
+
+# secrets and backups
+.env*
+!.env.example
+*.backup
+*.pem
