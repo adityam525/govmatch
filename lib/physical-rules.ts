@@ -5,7 +5,7 @@ import type { RuleCheck, RuleResult } from './skill-rules';
 // The most specific row for a candidate applies as a whole. A blank figure means no requirement for that group.
 
 export type PhysicalGender = 'MALE' | 'FEMALE' | 'ANY';
-export interface PhysicalRow { gender: PhysicalGender; category: string; minHeightCm: number | null; minChestCm: number | null; note: string | null }
+export interface PhysicalRow { gender: PhysicalGender; category: string; minHeightCm: number | null; minChestCm: number | null; note: string | null; legacy?: boolean }
 export interface PhysicalPost { minHeightCm?: number | null; minChestCm?: number | null; physicalRules?: unknown }
 export interface PhysicalWho { gender?: string | null; category?: string | null; layer?: string | null; heightCm?: number | null; chestCm?: number | null }
 
@@ -63,7 +63,7 @@ export function physicalRowsOf(post: PhysicalPost): { rows: PhysicalRow[]; error
   const parsed = parsePhysicalRows(post.physicalRules);
   const h = post.minHeightCm ?? null;
   const c = post.minChestCm ?? null;
-  const base: PhysicalRow[] = h !== null || c !== null ? [{ gender: 'ANY', category: 'ANY', minHeightCm: h, minChestCm: c, note: null }] : [];
+  const base: PhysicalRow[] = h !== null || c !== null ? [{ gender: 'ANY', category: 'ANY', minHeightCm: h, minChestCm: c, note: null, legacy: true }] : [];
   return { rows: [...base, ...parsed.rows], errors: parsed.errors };
 }
 
@@ -133,19 +133,22 @@ function line(label: string, need: number | null, have: number | null | undefine
 export function evaluatePhysical(post: PhysicalPost, who: PhysicalWho): RuleResult {
   const { rows } = physicalRowsOf(post);
   if (rows.length === 0) return { status: 'yes', checks: [] };
-  const picked = worldsOf(who).map(([g, c]) => winnerFor(rows, g, c));
-  const states = picked.map((r): State => {
+  const worlds = worldsOf(who);
+  const picked = worlds.map(([g, c]) => winnerFor(rows, g, c));
+  // The single chest figure on older posts has always applied to men only.
+  const chestNeed = (r: PhysicalRow, g: Gender2) => (r.legacy && g === 'FEMALE' ? null : r.minChestCm);
+  const states = picked.map((r, i): State => {
     if (!r) return 'yes';
     const h = dim(r.minHeightCm, who.heightCm);
-    const c = dim(r.minChestCm, who.chestCm);
+    const c = dim(chestNeed(r, worlds[i][0]), who.chestCm);
     return h === 'no' || c === 'no' ? 'no' : h === 'unknown' || c === 'unknown' ? 'unknown' : 'yes';
   });
   const status: State = states.every((s) => s === 'yes') ? 'yes' : states.every((s) => s === 'no') ? 'no' : 'unknown';
-  const distinct = Array.from(new Set(picked.map((r) => (r ? r.gender + '/' + r.category : 'none'))));
+  const distinct = Array.from(new Set(picked.map((r, i) => (r ? r.gender + '/' + r.category + '/' + chestNeed(r, worlds[i][0]) : 'none'))));
   const checks: RuleCheck[] = [];
   if (distinct.length === 1 && picked[0]) {
     const r = picked[0];
-    for (const c of [line('Height', r.minHeightCm, who.heightCm), line('Chest', r.minChestCm, who.chestCm)]) if (c) checks.push(c);
+    for (const c of [line('Height', r.minHeightCm, who.heightCm), line('Chest', chestNeed(r, worlds[0][0]), who.chestCm)]) if (c) checks.push(c);
   } else if (distinct.length > 1) {
     checks.push({
       label: 'Physical standard',
@@ -167,6 +170,6 @@ export function physicalLines(post: PhysicalPost): string[] {
       const who = r.gender === 'ANY' && r.category === 'ANY' ? 'All candidates'
         : [r.gender !== 'ANY' ? GENDER_LABEL[r.gender] : '', r.category !== 'ANY' ? labelOf(r.category) : ''].filter(Boolean).join(', ');
       const parts = [r.minHeightCm !== null ? 'height ' + r.minHeightCm + ' cm' : '', r.minChestCm !== null ? 'chest ' + r.minChestCm + ' cm' : ''].filter(Boolean);
-      return who + ': ' + (parts.length ? parts.join(', ') : 'no physical standard') + (r.note ? ' (' + r.note + ')' : '');
+      return who + ': ' + (parts.length ? parts.join(', ') : 'no physical standard') + (r.note ? ' (' + r.note + ')' : r.legacy && r.minChestCm !== null ? ' (chest for men only)' : '');
     });
 }

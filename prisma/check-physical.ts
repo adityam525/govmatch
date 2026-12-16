@@ -35,6 +35,12 @@ check('a post with only the old fields still works', status(base, { gender: 'MAL
 check('the failing line says what is needed', evaluatePhysical(base, { gender: 'MALE', category: 'GENERAL', heightCm: 160, chestCm: 80 }).checks.some((c) => c.state === 'fail' && c.text === 'Needs at least 165 cm height; you have 160 cm.'));
 check('a post with no standard lets everyone through', (() => { const r = evaluatePhysical({}, { gender: 'MALE', category: 'GENERAL', heightCm: 150, chestCm: 70 }); return r.status === 'yes' && r.checks.length === 0; })());
 
+check('older posts never ask a woman for a chest figure', status(base, { gender: 'Female', category: 'GENERAL', heightCm: 166, chestCm: null }) === 'yes');
+check('older posts still check height for women', status(base, { gender: 'FEMALE', category: 'GENERAL', heightCm: 160, chestCm: null }) === 'no');
+check('older posts with an unknown gender and no chest figure are not certain', status(base, { gender: null, category: 'GENERAL', heightCm: 170, chestCm: null }) === 'unknown');
+check('older posts with an unknown gender are met when height and chest are enough', status(base, { gender: null, category: 'GENERAL', heightCm: 170, chestCm: 80 }) === 'yes');
+check('a woman is shown only the height line on an older post', (() => { const c = evaluatePhysical(base, { gender: 'Female', category: 'GENERAL', heightCm: 166, chestCm: null }).checks; return c.length === 1 && c[0].label === 'Height'; })());
+
 const mixed: PhysicalPost = { minHeightCm: 168, minChestCm: 81, physicalRules: [{ gender: 'FEMALE', minHeightCm: 152 }] };
 check('a female row replaces the general figures for women only', status(mixed, { gender: 'FEMALE', category: 'GENERAL', heightCm: 153, chestCm: null }) === 'yes' && status(mixed, { gender: 'FEMALE', category: 'GENERAL', heightCm: 150, chestCm: null }) === 'no' && status(mixed, { gender: 'MALE', category: 'GENERAL', heightCm: 170, chestCm: 82 }) === 'yes' && status(mixed, { gender: 'MALE', category: 'GENERAL', heightCm: 165, chestCm: 82 }) === 'no');
 check('rows plus the old fields raise no problems', validatePhysical(mixed).length === 0);
@@ -65,7 +71,7 @@ check('anything but a list is refused', parsePhysicalRows({}).errors.length === 
 check('nothing given means no rows and no errors', [undefined, '', null].every((v) => { const r = parsePhysicalRows(v); return r.rows.length === 0 && r.errors.length === 0; }));
 
 check('the summary lists each group in a readable order', JSON.stringify(physicalLines(police)) === JSON.stringify(['Male: height 168 cm, chest 81 cm', 'Male, ST: height 160 cm, chest 77 cm', 'Female: height 152 cm', 'Female, ST: height 147 cm']));
-check('a post with only the old fields reads as one line for everyone', JSON.stringify(physicalLines(base)) === JSON.stringify(['All candidates: height 165 cm, chest 79 cm']));
+check('a post with only the old fields reads as one line for everyone, with chest for men only', JSON.stringify(physicalLines(base)) === JSON.stringify(['All candidates: height 165 cm, chest 79 cm (chest for men only)']));
 check('a note is shown after the figures', physicalLines({ physicalRules: [{ gender: 'FEMALE', minHeightCm: 150, note: 'relaxed for hill areas' }] })[0] === 'Female: height 150 cm (relaxed for hill areas)');
 
 let failed = 0;
